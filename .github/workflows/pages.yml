@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -53,9 +54,31 @@ jobs:
           path: _site
           overwrite: true
 
+      - name: Wait for the artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const name = 'github-pages';
+            for (let i = 0; i < 30; i++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId,
+              });
+              const found = (data.artifacts || []).filter(a => a.name === name);
+              if (found.length === 1) {
+                console.log(`artifact ready: ${(found[0].size_in_bytes / 1048576).toFixed(0)} MB`);
+                return;
+              }
+              if (found.length > 1) throw new Error(`multiple artifacts named ${name}`);
+              console.log(`waiting for ${name}... (${i + 1}/30)`);
+              await new Promise(r => setTimeout(r, 5000));
+            }
+            throw new Error(`artifact ${name} never appeared`);
+
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          timeout: 900000
+          timeout: 600000
           error_count: 20
