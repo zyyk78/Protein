@@ -742,7 +742,7 @@ async function main(){
       };
     })()`);
     assert(cachePolicy.baseURI.startsWith(BASE),`the page loaded from the wrong deployment base: ${JSON.stringify(cachePolicy)}`);
-    assert(cachePolicy.game.includes('/js/game.js?v=20261210-10'),`the boot script has no versioned game URL: ${JSON.stringify(cachePolicy)}`);
+    assert(cachePolicy.game.includes('/js/game.js?v=20261210-11'),`the boot script has no versioned game URL: ${JSON.stringify(cachePolicy)}`);
     assert(cachePolicy.art.startsWith(new URL('assets/protein-cards/',BASE).href),
       `card art escaped the deployment subpath: ${JSON.stringify(cachePolicy)}`);
     await evaluate(`document.getElementById('binderButton').click()`);

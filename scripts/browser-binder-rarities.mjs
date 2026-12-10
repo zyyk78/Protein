@@ -223,6 +223,10 @@ async function main(){
           imageZ:img?getComputedStyle(img).zIndex:'',
           artReady:Boolean(thumb?.classList.contains('art-ready')),
           placeholderDisplay:placeholder?getComputedStyle(placeholder).display:null,
+          fieldDecorationZ:before.zIndex,
+          fieldDecoration:before.backgroundImage,
+          urRingZ:after.zIndex,
+          urRingAnimation:after.animationName,
           patternCount:card.querySelectorAll('.binder-pattern').length,
           effectCount:card.querySelectorAll('.ur-card-art,.ur-art-fx,.twinkles,.ur-motes,.foil-skin,.tc-holo,.tc-glow').length,
           beforeContent:before.content,
@@ -259,18 +263,25 @@ async function main(){
       assert(card.artReady,`${card.grade} ${card.name} artwork never became ready: ${JSON.stringify(card)}`);
       assert(card.placeholderDisplay==='none',
         `${card.grade} ${card.name} loading canvas still covers the card material: ${JSON.stringify(card)}`);
-      assert(card.patternCount===0,`${card.grade} ${card.name} still has a stripe layer: ${JSON.stringify(card)}`);
+      assert(card.patternCount===0,`${card.grade} ${card.name} still has an old stripe layer: ${JSON.stringify(card)}`);
       assert(card.effectCount===0,`${card.grade} ${card.name} still has an effect layer: ${JSON.stringify(card)}`);
+      assert(card.fieldDecorationZ==='1'&&Number(card.imageZ)>Number(card.fieldDecorationZ),
+        `${card.grade} ${card.name} field decoration is not below the protein: ${JSON.stringify(card)}`);
+      assert(/radial-gradient/.test(card.fieldDecoration||'')&&/repeating-linear-gradient/.test(card.fieldDecoration||''),
+        `${card.grade} ${card.name} lost the original stripe/star field texture: ${JSON.stringify(card)}`);
       assert(/repeating-linear-gradient/.test(card.cardTexture||''),
         `${card.grade} ${card.name} lost the printed-paper texture: ${JSON.stringify(card)}`);
       assert(card.cardTextureZ==='0',`${card.grade} ${card.name} texture is not on the background layer: ${JSON.stringify(card)}`);
       assert(card.openZ==='1',`${card.grade} ${card.name} content is not above its texture: ${JSON.stringify(card)}`);
     }
     for(const card of result.cards){
-      assert(card.beforeContent==='none'||card.beforeContent==='normal',
-        `${card.grade} ${card.name} still renders a halo pseudo-element: ${JSON.stringify(card)}`);
-      assert(card.afterDisplay==='none'||card.afterContent==='normal',
-        `${card.grade} ${card.name} still renders a face pseudo-element: ${JSON.stringify(card)}`);
+      if(card.grade==='UR'){
+        assert(card.afterContent==='""'&&card.afterZ==='2'&&Number(card.imageZ)>Number(card.afterZ)&&card.urRingAnimation==='ur-ring-glow',
+          `UR orbit ring is missing or above the protein: ${JSON.stringify(card)}`);
+      }else{
+        assert(card.afterDisplay==='none',
+          `${card.grade} ${card.name} has an unexpected orbit ring: ${JSON.stringify(card)}`);
+      }
     }
     const byTier=Object.fromEntries(result.cards.map(card=>[card.grade,card]));
     assert(/75,\s*130,\s*220|42,\s*86,\s*168|23,\s*52,\s*111/.test(byTier.R.thumbBackground),
@@ -324,6 +335,10 @@ async function main(){
         display:img?getComputedStyle(img).display:'',
         rect:img?(()=>{const r=img.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};})():null,
         canvasDisplay:canvas?getComputedStyle(canvas).display:'',
+        fieldDecorationZ:(()=>{const box=portrait,name=box?getComputedStyle(box,'::before'):null;return name?.zIndex||'';})(),
+        fieldDecoration:(()=>{const box=portrait,name=box?getComputedStyle(box,'::before'):null;return name?.backgroundImage||'';})(),
+        urRingZ:(()=>{const box=portrait,name=box?getComputedStyle(box,'::after'):null;return name?.zIndex||'';})(),
+        urRingAnimation:(()=>{const box=portrait,name=box?getComputedStyle(box,'::after'):null;return name?.animationName||'';})(),
         effectCount:portrait?.querySelectorAll('.ur-card-art,.ur-art-fx,.twinkles,.ur-motes,.foil-skin,.binder-pattern,.tc-holo,.tc-glow').length||0,
         frameEffects:document.querySelectorAll('#personCard .twinkles,#personCard .ur-motes,#personCard .foil-skin').length
       };
@@ -340,7 +355,13 @@ async function main(){
       `UR detail structure is not foremost: ${JSON.stringify(detail)}`);
     assert(detail.canvasDisplay==='none',`UR detail loading canvas still covers the structure: ${JSON.stringify(detail)}`);
     assert(detail.effectCount===0&&detail.frameEffects===0,
-      `UR detail still has a decorative layer: ${JSON.stringify(detail)}`);
+      `UR detail still has an old DOM decorative layer: ${JSON.stringify(detail)}`);
+    assert(detail.fieldDecorationZ==='1'&&detail.urRingZ==='2'&&Number(detail.imageZ)>Number(detail.urRingZ),
+      `UR field decorations are not below the protein: ${JSON.stringify(detail)}`);
+    assert(/radial-gradient/.test(detail.fieldDecoration||'')&&/repeating-linear-gradient/.test(detail.fieldDecoration||''),
+      `UR detail lost its stripe/star field texture: ${JSON.stringify(detail)}`);
+    assert(detail.urRingAnimation==='ur-ring-glow',
+      `UR detail orbit ring animation is missing: ${JSON.stringify(detail)}`);
     assert(Math.abs(detail.portraitRatio-.75)<.02,
       `UR detail structure field is not landscape 4:3: ${JSON.stringify(detail)}`);
     assert(/repeating-linear-gradient/.test(detail.texture||''),
@@ -396,6 +417,10 @@ async function main(){
         display:img?getComputedStyle(img).display:'',
         rect:img?(()=>{const r=img.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};})():null,
         canvasDisplay:canvas?getComputedStyle(canvas).display:'',
+        fieldDecorationZ:(()=>{const box=portrait,name=box?getComputedStyle(box,'::before'):null;return name?.zIndex||'';})(),
+        fieldDecoration:(()=>{const box=portrait,name=box?getComputedStyle(box,'::before'):null;return name?.backgroundImage||'';})(),
+        urRingZ:(()=>{const box=portrait,name=box?getComputedStyle(box,'::after'):null;return name?.zIndex||'';})(),
+        urRingAnimation:(()=>{const box=portrait,name=box?getComputedStyle(box,'::after'):null;return name?.animationName||'';})(),
         effectCount:portrait?.querySelectorAll('.ur-card-art,.ur-art-fx,.twinkles,.ur-motes,.foil-skin,.binder-pattern,.tc-holo,.tc-glow').length||0,
         frameEffects:document.querySelectorAll('#personCard .twinkles,#personCard .ur-motes,#personCard .foil-skin').length
       };
@@ -412,7 +437,11 @@ async function main(){
       `R detail structure is not foremost: ${JSON.stringify(rDetail)}`);
     assert(rDetail.canvasDisplay==='none',`R detail loading canvas still covers the structure: ${JSON.stringify(rDetail)}`);
     assert(rDetail.effectCount===0&&rDetail.frameEffects===0,
-      `R detail still has a decorative layer: ${JSON.stringify(rDetail)}`);
+      `R detail still has an old DOM decorative layer: ${JSON.stringify(rDetail)}`);
+    assert(rDetail.fieldDecorationZ==='1'&&Number(rDetail.imageZ)>Number(rDetail.fieldDecorationZ),
+      `R field decoration is not below the protein: ${JSON.stringify(rDetail)}`);
+    assert(/radial-gradient/.test(rDetail.fieldDecoration||'')&&/repeating-linear-gradient/.test(rDetail.fieldDecoration||''),
+      `R detail lost its stripe/star field texture: ${JSON.stringify(rDetail)}`);
     assert(Math.abs(rDetail.portraitRatio-.75)<.02,
       `R detail structure field is not landscape 4:3: ${JSON.stringify(rDetail)}`);
     assert(/repeating-linear-gradient/.test(rDetail.texture||''),

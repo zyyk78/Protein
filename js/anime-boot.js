@@ -18,7 +18,7 @@
     AnimeFace.setArt([]);
     AnimeFace.setVariants(variantMap);
     const script=document.createElement('script');
-    script.src=url('js/game.js?v=20261210-10');
+    script.src=url('js/game.js?v=20261210-11');
     script.onload=()=>{note.remove();root.classList.remove('anime-loading');};
     script.onerror=()=>{note.textContent='卡池加载失败，请刷新重试';};
     document.body.appendChild(script);

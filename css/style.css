@@ -1884,8 +1884,9 @@ body[data-screen=grid] #frame>main,body[data-screen=result] #frame>main{flex:1 1
 
 /* ---------- unified card faces: rarity field + protein structure ----------
    Every view (binder, result, ten-pull, close-up, picker and share image) uses the same
-   static treatment. Rarity changes the field colour only; there are no stripes, halos,
-   rings, particles or holo films. The structure is always the foremost layer. */
+   printed-stock texture. The rare field also carries quiet hairlines, an orbit and the
+   original scattered-star motif; UR adds a soft breath and slow orbit rings.
+   All decoration stays below the structure and the structure stays below the type. */
 .binder-card{
   --binder-hue:210;--binder-hue-2:250;--binder-hue-3:320;--binder-angle:135deg;
   --edge2:#b8c1d3;
@@ -1910,6 +1911,58 @@ body[data-screen=grid] #frame>main,body[data-screen=result] #frame>main{flex:1 1
   isolation:isolate;background:#303746;
   box-shadow:0 0 0 1px #ffffffc7,0 0 0 2px #afb9ca,0 5px 12px -7px #171d3566;
 }
+.binder-card .thumb:before,
+.portrait:before,
+.tc-art:before,
+.tf-art:before,
+.pick-thumb:before,
+.work-thumb:before{
+  --field-grain:radial-gradient(circle at 8% 19%,#ffffff9c 0 .7px,transparent 1.25px),radial-gradient(circle at 18% 76%,#ffffff72 0 .55px,transparent 1.1px),radial-gradient(circle at 29% 35%,#ffffffb8 0 .85px,transparent 1.45px),radial-gradient(circle at 41% 85%,#ffffff68 0 .5px,transparent 1.05px),radial-gradient(circle at 57% 15%,#ffffff88 0 .65px,transparent 1.2px),radial-gradient(circle at 66% 63%,#ffffffc2 0 .9px,transparent 1.5px),radial-gradient(circle at 79% 28%,#ffffff76 0 .55px,transparent 1.1px),radial-gradient(circle at 88% 77%,#ffffffa8 0 .75px,transparent 1.3px);
+  --field-orbit:radial-gradient(circle at 70% 40%,transparent 0 25%,#ffffff1c 25.3% 25.8%,transparent 26.2%),radial-gradient(circle at 28% 68%,transparent 0 17%,#ffffff16 17.25% 17.7%,transparent 18%);
+  --field-mask:79px 83px,97px 101px,61px 67px,109px 113px,71px 73px,89px 97px,53px 59px,101px 107px;
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;
+  --tile-lines:repeating-linear-gradient(115deg,#ffffff20 0 1.35px,transparent 1.35px 12px);
+  background:var(--field-grain),var(--field-orbit),var(--tile-lines);
+  background-size:var(--field-mask),auto,auto;
+  background-blend-mode:screen,soft-light,soft-light;
+  opacity:.76;
+}
+.binder-card.UR .thumb:before,
+.card.UR .portrait:before,
+.tc-art.UR:before,
+.tf-art.UR:before,
+.pick-thumb.UR:before,
+.work-thumb.UR:before{
+  background:
+    radial-gradient(circle at 50% 50%,#ffffff3d 0 5%,transparent 54%),
+    radial-gradient(ellipse at 24% 72%,#ff79cc55,transparent 36%),
+    radial-gradient(ellipse at 76% 23%,#65cbff55,transparent 38%),
+    conic-gradient(from 210deg at 50% 50%,#ff6faa4d,#ffc66b4d,#f4ee774d,#67dfa04d,#64c8ff52,#9e86ff4d,#ff76c94d,#ff6faa4d),
+    var(--field-grain),var(--field-orbit),var(--tile-lines);
+  background-size:auto,auto,auto,auto,var(--field-mask),auto,auto;
+  background-blend-mode:screen,screen,screen,screen,screen,soft-light,soft-light;
+  opacity:.94;
+  animation:ur-field-breathe 7s ease-in-out infinite;
+}
+.binder-card.UR .thumb:after,
+.card.UR .portrait:after,
+.tc-art.UR:after,
+.tf-art.UR:after,
+.pick-thumb.UR:after,
+.work-thumb.UR:after{
+  content:"";position:absolute;z-index:2;left:50%;top:50%;width:82%;aspect-ratio:1;
+  transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:
+    radial-gradient(circle at 50% 50%,transparent 0 23%,#fff9d680 23.3% 23.9%,transparent 24.2% 35%,#ffd7f17a 35.3% 35.9%,transparent 36.2% 47%,#c8e8ff73 47.3% 47.9%,transparent 48.2%),
+    conic-gradient(from 20deg,#ff6da642,#ffc85f3d,#e8ef7840,#6fdf9c3d,#63c5ff42,#9d82ff42,#ff76c842,#ff6da642);
+  background-blend-mode:screen,screen;
+  box-shadow:0 0 24px #ff9ad93d,inset 0 0 22px #9ccaff2e;
+  -webkit-mask:radial-gradient(circle,#000 0 72%,transparent 100%);
+  mask:radial-gradient(circle,#000 0 72%,transparent 100%);
+  animation:ur-ring-glow 6s ease-in-out infinite;
+}
+@keyframes ur-field-breathe{0%,100%{opacity:.8;filter:saturate(1) hue-rotate(0)}50%{opacity:1;filter:saturate(1.45) brightness(1.14) hue-rotate(28deg)}}
+@keyframes ur-ring-glow{0%,100%{opacity:.62;filter:hue-rotate(0) saturate(1);transform:translate(-50%,-50%) scale(.98)}50%{opacity:.92;filter:hue-rotate(40deg) saturate(1.3);transform:translate(-50%,-50%) scale(1.02)}}
 .binder-open{position:relative;z-index:1}
 /* The loading canvas occupies the full field; the transparent protein sits inside it. */
 .binder-card .thumb>.card-art{z-index:5}
@@ -1943,7 +1996,13 @@ body[data-screen=grid] #frame>main,body[data-screen=result] #frame>main{flex:1 1
 }
 /* UR: dark neutral field with enough contrast for a bright structure. */
 .binder-card.UR .thumb{background:linear-gradient(145deg,#3d3552,#191724 62%,#08080c)}
-.binder-card.UR{background:linear-gradient(145deg,#272b35,#11151c);box-shadow:0 2px 0 #4e5563,0 3px 0 #1c222d,0 14px 24px -12px hsl(var(--binder-hue) 70% 34%/.55),inset 0 0 0 1px hsl(var(--binder-hue) 88% 82%/.28)}
+.binder-card.UR{
+  background:linear-gradient(145deg,#272b35,#11151c);
+  box-shadow:
+    0 0 0 1px #ffffffd0,0 0 0 2px #afb9ca,
+    -7px -5px 22px #ff8ccf5c,7px 6px 24px #68cfff5c,
+    0 7px 16px -7px #171d3577;
+}
 .binder-card.UR .binder-meta{
   background:linear-gradient(160deg,#202631,#11151d);color:#edf2ff;
   box-shadow:0 0 0 1.5px hsl(var(--binder-hue) 68% 69%/.58),0 0 0 2.5px #0a0d14;
@@ -1962,8 +2021,10 @@ body[data-screen=grid] #frame>main,body[data-screen=result] #frame>main{flex:1 1
   flex:0 0 auto;width:calc(100% - 8cqi);align-self:center;aspect-ratio:4/3;
   margin-left:auto;margin-right:auto;
 }
+.card.UR{box-shadow:-7px -4px 20px #ff8ccf47,7px 5px 24px #6fcfff4a,0 0 24px #f3ddff42}
+.card.UR .portrait{box-shadow:0 0 22px #ffb8e766,0 0 34px #a9c8ff52,inset 0 1px 0 #ffffffb8}
 
-/* The shared rarity fields are applied by tier, wherever a card picture appears. */
+/* The shared rarity fields are applied by tier wherever a card picture appears. */
 .N{--rarity-field:linear-gradient(150deg,#9aa3b1,#596476 58%,#323c4d)}
 .R{--rarity-field:linear-gradient(160deg,#4b82dc,#2a56a8 58%,#17346f)}
 .SR{--rarity-field:linear-gradient(155deg,#8d62e0,#5631a6 58%,#34206c)}
@@ -1974,9 +2035,26 @@ body[data-screen=grid] #frame>main,body[data-screen=result] #frame>main{flex:1 1
 .work-thumb{background:var(--rarity-field,#303746)}
 .tc-art{background:var(--rarity-field,#303746)}
 .tf-art{background:var(--rarity-field,#303746)}
-/* No old decorative layer may paint over the plain rarity field. */
+/* Old DOM-based effects remain off. Decoration is painted only on the field pseudo-element. */
 .tc-glow,.tf-rays,.twinkles,.ur-motes,.ur-art-fx,.ur-card-art,.binder-pattern,.foil-skin{display:none!important}
-.portrait:after,.thumb:after,.tc-art:after,.tf-art:after,.pick-thumb:after,.work-thumb:after{display:none!important}
+.binder-card:not(.UR) .thumb:after,
+.card:not(.UR) .portrait:after,
+.tc-art:not(.UR):after,
+.tf-art:not(.UR):after,
+.pick-thumb:not(.UR):after,
+.work-thumb:not(.UR):after{display:none!important}
+@media(prefers-reduced-motion:reduce){
+  .binder-card.UR .thumb:before,.card.UR .portrait:before,
+  .tc-art.UR:before,.tf-art.UR:before,.pick-thumb.UR:before,.work-thumb.UR:before,
+  .binder-card.UR .thumb:after,.card.UR .portrait:after,
+  .tc-art.UR:after,.tf-art.UR:after,.pick-thumb.UR:after,.work-thumb.UR:after{
+    animation:none!important;
+  }
+  .binder-card.UR .thumb:after,.card.UR .portrait:after,
+  .tc-art.UR:after,.tf-art.UR:after,.pick-thumb.UR:after,.work-thumb.UR:after{
+    opacity:.42;transform:translate(-50%,-50%) scale(1);
+  }
+}
 
 /* ---------- section help: page explanations live behind the question mark ---------- */
 .section-heading,.binder-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-width:0}

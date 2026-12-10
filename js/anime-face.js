@@ -35,8 +35,8 @@ function workHue(card){return 185+hash(card.work)%160;}
 function paintPlaceholder(canvas,card){
   const g=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
   const tier=Math.max(0,Math.min(4,Number(card.tier)||0));
-  // One loading field and final field per rarity: a plain colour gradient plus the structure.
-  // Rings, particles, stripes and sheens are intentionally absent from every view.
+  // This canvas is the loading fallback. It mirrors the lightweight field beneath the
+  // structure without adding cost to the image request.
   const fields=[
     ['#9aa3b1','#596476','#323c4d'],
     ['#4b82dc','#2a56a8','#17346f'],
