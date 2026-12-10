@@ -1,0 +1,1024 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0002-1027-6516",
+      "name": "Chase, J.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Catalano, A.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "identifier_ORCID": "0000-0001-8634-2279",
+      "name": "Noble, A.J.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "identifier_ORCID": "0000-0002-8014-7269",
+      "name": "Eng, E.T.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Olinares, P.D.B.",
+      "pdbx_ordinal": 5
+    },
+    {
+      "name": "Molloy, K.",
+      "pdbx_ordinal": 6
+    },
+    {
+      "identifier_ORCID": "0000-0002-5017-8283",
+      "name": "Pakotiprapha, D.",
+      "pdbx_ordinal": 7
+    },
+    {
+      "name": "Samuels, M.",
+      "pdbx_ordinal": 8
+    },
+    {
+      "name": "Chain, B.",
+      "pdbx_ordinal": 9
+    },
+    {
+      "identifier_ORCID": "0000-0002-9704-3781",
+      "name": "des Georges, A.",
+      "pdbx_ordinal": 10
+    },
+    {
+      "identifier_ORCID": "0000-0001-5886-1370",
+      "name": "Jeruzalmi, D.",
+      "pdbx_ordinal": 11
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Elife",
+      "journal_id_ISSN": "2050-084X",
+      "journal_volume": "7",
+      "pdbx_database_id_DOI": "10.7554/eLife.41140",
+      "pdbx_database_id_PubMed": 30582519,
+      "rcsb_authors": [
+        "Chase, J.",
+        "Catalano, A.",
+        "Noble, A.J.",
+        "Eng, E.T.",
+        "Olinares, P.D.",
+        "Molloy, K.",
+        "Pakotiprapha, D.",
+        "Samuels, M.",
+        "Chait, B.",
+        "des Georges, A.",
+        "Jeruzalmi, D."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Elife",
+      "title": "Mechanisms of opening and closing of the bacterial replicative helicase.",
+      "year": 2018
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "6BBM",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb6bbm/pdb",
+      "pdbx_database_accession": "pdb_00006bbm"
+    },
+    {
+      "database_code": "D_1000230585",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-7076",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "details": "The initial fitting was done with the 2R5U and 3BH0 models onto which the E. coli amino sequence had been built.  The linker segments that connected these segments were built by hand. \n\nPHENIX real_space_refine was used to refine the complete model for the B6P5 entity.",
+      "id": "1",
+      "ref_protocol": "FLEXIBLE FIT",
+      "ref_space": "REAL"
+    }
+  ],
+  "em_3d_fitting_list": [
+    {
+      "3d_fitting_id": "1",
+      "id": "1",
+      "pdb_chain_residue_range": "1-173",
+      "pdb_entry_id": "2R5U"
+    },
+    {
+      "3d_fitting_id": "1",
+      "id": "2",
+      "pdb_chain_residue_range": "203-441",
+      "pdb_entry_id": "3BH0"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "details": "Relion was used to independently refine half sets using 0.143 gold-standard to a resolution of 4.1A. A total of 90,883 particles went into this reconstruction.",
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 90883,
+      "resolution": 4.1,
+      "resolution_method": "FSC 0.143 CUT-OFF"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "details": "CTF correction was performed before data processing on summed micrographs using Gctf.",
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "details": "pET24a containing full-length DnaB was co-expressed with pCDFDuet containing full-length LambdaP in BL21(DE3) cells. The resolution of the LambdaP portion of our EM map did not permit the unambiguous assignment of the amino acid sequence to the structure. As such, the model for LambdaP was built as a poly alanine model. Additionally, only half of LambdaP was observed in our maps due to the intrinsic flexibility of the amino and carboxy terminal domains of LambdaP. Subsequent experiments determined that the observed portion of LambdaP in our maps corresponds to the C-terminal domain.",
+      "entity_id_list": [
+        "1",
+        "2"
+      ],
+      "id": "1",
+      "name": "DnaB helicase - Lambda P helicase loader DNA replication complex",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    },
+    {
+      "details": "E coli DnaB helicase is observed as an open-spiral hexamer, in which one of the interfaces is breached. Five ADP molecules are observed at the five intact ATP binding sites. Additionally, clear density is observed for five of six linkers permitting unambiguous assignment of NTD to parent CTD domain.",
+      "entity_id_list": [
+        "1"
+      ],
+      "id": "2",
+      "name": "E coli DnaB helicase",
+      "parent_id": 1,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    },
+    {
+      "details": "Five lambda P molecules were observed bound to the five intact DnaB subunit interfaces. Unambiguous assignment of side chain density for lambda P was not possible due to the resolution of this region of the EM map. Instead, a polyalanine model was built for each lambda P molecule. Additionally, density for approximately half of the expected 233 residues of lambda P was observed owing to flexibility between domains. Subsequent experiments confirmed that the observed region of Lambda P is the C-terminal domain, which interacts with DnaB.",
+      "entity_id_list": [
+        "2"
+      ],
+      "id": "3",
+      "name": "Lambda P helicase loader",
+      "parent_id": 1,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "average_exposure_time": 10.0,
+      "avg_electron_dose_per_image": 8.0,
+      "details": "Single particle movies were recorded at a pixel size of 1.07 angstroms/pixel. Three 24-hour sessions produced 2,426 micrograph movies. In addition, five tilt series were collected from the same grids bi-directionally over a tilt range of -45 degrees to +45 degrees in 3 degree increments at a dose of 2.57 to 3.3 electrons per angstrom squared (total accumulated dose of 90 electrons per angstrom squared). Tilt series were collected at a pixel size of 1.76 angstroms and at defocus values of -2.8um, -6.1um and -9.3um.",
+      "detector_mode": "COUNTING",
+      "film_or_detector_model": "GATAN K2 SUMMIT (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1",
+      "num_grids_imaged": 3,
+      "num_real_images": 2426
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "alignment_procedure": "COMA FREE",
+      "c2_aperture_diameter": 70.0,
+      "cryogen": "NITROGEN",
+      "details": "Preliminary grid screening was performed prior to Krios data collections. All microscope alignments were completed by the New York Structural Biology SEMC team.",
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "nominal_defocus_max": -3.0,
+      "nominal_defocus_min": -1.0,
+      "nominal_magnification": 22500,
+      "recording_temperature_maximum": 70.0,
+      "recording_temperature_minimum": 70.0,
+      "specimen_holder_model": "FEI TITAN KRIOS AUTOGRID HOLDER",
+      "specimen_id": "1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "IMAGE ACQUISITION",
+      "details": "Leginon was used for automatic hole targeting during single particle movie collection.",
+      "id": "1",
+      "imaging_id": "1",
+      "name": "Leginon",
+      "version": "0.0"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "details": "Single particle micrograph movies were aligned on-the-fly using MotionCorr in Appion.",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "Appion",
+      "version": "0.0"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "details": "Tilt angle",
+      "id": "3",
+      "imaging_id": "1",
+      "name": "Appion",
+      "version": "0.0"
+    },
+    {
+      "category": "MASKING",
+      "id": "4"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "details": "Gctf was used to estimate CTF for summed micrographs.",
+      "id": "5",
+      "image_processing_id": "1",
+      "name": "Gctf"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "7"
+    },
+    {
+      "category": "MODEL FITTING",
+      "details": "Molrep was used to unambiguously assign six DnaB CTD and six DnaB NTD homology models into our BP map.",
+      "fitting_id": "1",
+      "id": "8",
+      "name": "MOLREP"
+    },
+    {
+      "category": "MODEL FITTING",
+      "details": "Coot was used to manually build 5 lambda P protomers and five DnaB NTD-CTD linkers",
+      "fitting_id": "1",
+      "id": "9",
+      "name": "Coot"
+    },
+    {
+      "category": "OTHER",
+      "id": "10"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "details": "2D and 3D classifications and auto-refinement were performed in Relion.",
+      "id": "11",
+      "image_processing_id": "1",
+      "name": "RELION"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "details": "Template-based particle picking was performed with Gautomatch.",
+      "id": "12",
+      "image_processing_id": "1",
+      "name": "Gautomatch"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "details": "EMAN2 was used to project tomography-derived initial model for templates used in auto picking procedures.",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "EMAN2"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "details": "Auto refine and post processing was performed in Relion.",
+      "id": "14",
+      "image_processing_id": "1",
+      "name": "RELION"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "15",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "details": "Tomo3D was used to reconstruct tomograms from aligned images.",
+      "id": "16",
+      "image_processing_id": "1",
+      "name": "TOMO3D"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "details": "Dynamo was used to pick and align particles from tomograms.",
+      "id": "17",
+      "image_processing_id": "1",
+      "name": "Dynamo"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "details": "EMAN2 was used to generate 2D projections of sub-tomogram average.",
+      "id": "18",
+      "image_processing_id": "1",
+      "name": "EMAN2"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "details": "Dynamo was used to generate sub-tomogram average, later used as initial model.",
+      "id": "19",
+      "image_processing_id": "1",
+      "name": "Dynamo"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "details": "Phenix real_space_refine was used to assess model validity.",
+      "fitting_id": "1",
+      "id": "20",
+      "name": "PHENIX"
+    },
+    {
+      "category": "PARTICLE SELECTION",
+      "fitting_id": "1",
+      "id": "21",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "VOLUME SELECTION",
+      "fitting_id": "1",
+      "id": "22",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "fitting_id": "1",
+      "id": "23",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "fitting_id": "1",
+      "id": "24",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "fitting_id": "1",
+      "id": "25",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MOLECULAR REPLACEMENT",
+      "fitting_id": "1",
+      "id": "26",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "LATTICE DISTORTION CORRECTION",
+      "fitting_id": "1",
+      "id": "27",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SYMMETRY DETERMINATION",
+      "fitting_id": "1",
+      "id": "28",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "CRYSTALLOGRAPHY MERGING",
+      "fitting_id": "1",
+      "id": "29",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 0.48,
+      "details": "The sample was monodisperse. Side views were more electron weak than top or bottom views creating challenges for particle picking. This issue was overcome with cryo-electron tomography techniques used for 1) initial model generation and 2) template generation for particle picking.",
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 277.15,
+      "cryogen_name": "ETHANE",
+      "details": "3uL of sample was adhered to a fresh plasma cleaned grid and allowed to adsorb for 30 seconds, blotted for 3 seconds with a blot force of 4 and plunge frozen into liquid nitrogen-cooled ethane.",
+      "humidity": 100.0,
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "6BBM"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_database_proc",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_seq_map_depositor_info",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "em_3d_reconstruction",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_ctf_correction",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_experiment",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_image_processing",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_software",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_specimen",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_audit_support",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "atom_sites",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 13,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 14,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "em_3d_fitting_list",
+      "data_content_type": "Structure model",
+      "ordinal": 15,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 16,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data processing",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Author supporting evidence",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2019-03-06T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2019-03-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2019-08-14T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2019-11-27T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2019-12-18T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2024-03-13T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_seq_map_depositor_info.one_letter_code_mod",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_experiment.reconstruction_method",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_software.image_processing_id",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_specimen.details",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_audit_support.funding_organization",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_atom_sites.fract_transf_matrix[1][1]",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_atom_sites.fract_transf_matrix[2][2]",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_atom_sites.fract_transf_matrix[3][3]",
+      "ordinal": 9,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 11,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.accession_code",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.initial_refinement_model_id",
+      "ordinal": 13,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.source_name",
+      "ordinal": 14,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.type",
+      "ordinal": 15,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "R01 GM084162",
+      "ordinal": 1
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Science Foundation (NSF, United States)",
+      "grant_number": "MCB 1818255",
+      "ordinal": 2
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute on Minority Health and Health Disparities (NIH/NIMHD)",
+      "grant_number": "5G12MD007603-30",
+      "ordinal": 3
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "P41 GM109824",
+      "ordinal": 4
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "P41 GM103314",
+      "ordinal": 5
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Other government",
+      "grant_number": "PA200A150068",
+      "ordinal": 6
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "F32GM128303",
+      "ordinal": 7
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Other private",
+      "grant_number": "SF349247 (Simons Foundation)",
+      "ordinal": 8
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "GM103310",
+      "ordinal": 9
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Other private",
+      "grant_number": "F00316 (Agouron Institute)",
+      "ordinal": 10
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/Office of the Director",
+      "grant_number": "OD019994",
+      "ordinal": 11
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Other private",
+      "grant_number": "SM-2015-289297 (Silicon Mechanics/Research Cluster Grant program)",
+      "ordinal": 12
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-7076",
+      "db_name": "EMDB",
+      "details": "Mechanisms of Opening and Closing of the Bacterial Replicative Helicase: The DnaB Helicase and Lambda P Helicase Loader Complex"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "methods_development_category": "FoldIt",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2017-10-18T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "2R5U",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    },
+    {
+      "accession_code": "3BH0",
+      "id": 2,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-10T02:29:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.381,
+      "atom_inclusion_all_atoms": 0.667,
+      "atom_inclusion_backbone": 0.786,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 4.16,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 4.38,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 4.12,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 4.37,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 4.57,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 3.57,
+      "contour_level_primary_map": 0.0276,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.69,
+      "bonds_RMSZ": 0.39,
+      "clashscore": 9.89,
+      "num_H_reduce": 21361,
+      "num_angles_RMSZ": 28450,
+      "num_bonds_RMSZ": 21044,
+      "percent_ramachandran_outliers": 0.19,
+      "percent_rotamer_outliers": 0.58
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2017-10-18T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2019-03-06T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 5,
+    "revision_date": "2024-03-13T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-7076"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "6BBM",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "3"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "pubmed_id": 30582519,
+    "rcsb_id": "6BBM"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 23956,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 3280,
+    "deposited_nonpolymer_entity_instance_count": 5,
+    "deposited_polymer_entity_instance_count": 11,
+    "deposited_polymer_monomer_count": 3991,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 711,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 432.55,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.43,
+    "nonpolymer_molecular_weight_minimum": 0.43,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 2,
+    "polymer_entity_taxonomy_count": 2,
+    "polymer_molecular_weight_maximum": 52.45,
+    "polymer_molecular_weight_minimum": 23.14,
+    "polymer_monomer_count_maximum": 471,
+    "polymer_monomer_count_minimum": 233,
+    "resolution_combined": [
+      4.1
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "APPION",
+      "COOT",
+      "DYNAMO",
+      "EMAN2",
+      "GAUTOMATCH",
+      "GCTF",
+      "LEGINON",
+      "MOLREP",
+      "PHENIX",
+      "RELION",
+      "TOMO3D"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-7076",
+      "link": "https://www.emdataresource.org/EMD-7076",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Elife",
+    "journal_id_ISSN": "2050-084X",
+    "journal_volume": "7",
+    "pdbx_database_id_DOI": "10.7554/eLife.41140",
+    "pdbx_database_id_PubMed": 30582519,
+    "rcsb_ORCID_identifiers": [
+      "0000-0002-1027-6516",
+      "?",
+      "0000-0001-8634-2279",
+      "0000-0002-8014-7269",
+      "?",
+      "?",
+      "0000-0002-5017-8283",
+      "?",
+      "?",
+      "?",
+      "0000-0001-5886-1370"
+    ],
+    "rcsb_authors": [
+      "Chase, J.",
+      "Catalano, A.",
+      "Noble, A.J.",
+      "Eng, E.T.",
+      "Olinares, P.D.",
+      "Molloy, K.",
+      "Pakotiprapha, D.",
+      "Samuels, M.",
+      "Chait, B.",
+      "des Georges, A.",
+      "Jeruzalmi, D."
+    ],
+    "rcsb_journal_abbrev": "Elife",
+    "title": "Mechanisms of opening and closing of the bacterial replicative helicase.",
+    "year": 2018
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Mechanisms of Opening and Closing of the Bacterial Replicative Helicase: The DnaB Helicase and Lambda P Helicase Loader Complex"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "REPLICATION",
+    "text": "Helicase Loader, Helicase, DNA replication, ATPase, DNA Replication Initiation, Bacteriophage Lambda, REPLICATION"
+  },
+  "rcsb_id": "6BBM"
+}

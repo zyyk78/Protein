@@ -1,0 +1,617 @@
+{
+  "audit_author": [
+    {
+      "name": "Aranko, A.S.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Oeemig, J.S.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Zhou, D.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Kajander, T.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Wlodawer, A.",
+      "pdbx_ordinal": 5
+    },
+    {
+      "name": "Iwai, H.",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "cell": {
+    "Z_PDB": 12,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 120.0,
+    "length_a": 154.442,
+    "length_b": 154.442,
+    "length_c": 48.98
+  },
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Mol Biosyst",
+      "journal_id_ISSN": "1742-206X",
+      "journal_volume": "10",
+      "page_first": "1023",
+      "page_last": "1034",
+      "pdbx_database_id_DOI": "10.1039/c4mb00021h",
+      "pdbx_database_id_PubMed": 24574026,
+      "rcsb_authors": [
+        "Aranko, A.S.",
+        "Oeemig, J.S.",
+        "Zhou, D.",
+        "Kajander, T.",
+        "Wlodawer, A.",
+        "Iwai, H."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Mol Biosyst",
+      "title": "Structure-based engineering and comparison of novel split inteins for protein ligation.",
+      "year": 2014
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "4O1S",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb4o1s/pdb",
+      "pdbx_database_accession": "pdb_00004o1s"
+    },
+    {
+      "database_code": "RCSB083933",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000083933",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "PIXEL",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2013-06-30T00:00:00.000+00:00",
+      "type": "PSI PILATUS 6M"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "monochromator": "MIRRORS",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "I04",
+      "pdbx_synchrotron_site": "Diamond",
+      "pdbx_wavelength_list": "1.0",
+      "source": "SYNCHROTRON",
+      "type": "DIAMOND BEAMLINE I04"
+    }
+  ],
+  "entry": {
+    "id": "4O1S"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 4.54,
+      "density_percent_sol": 72.93,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, SITTING DROP",
+      "pH": 7.0,
+      "pdbx_details": "0.1 M HEPES, pH7.0, 25% MPD, VAPOR DIFFUSION, SITTING DROP, temperature 293K",
+      "temp": 293.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2014-03-19T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2014-04-16T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2023-09-20T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_asym_id",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_comp_id",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_seq_id",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2013-12-16T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "2IN0",
+      "details": "PDB ENTRY 2IN0",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-08T16:56:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.1724,
+      "DCC_Rfree": 0.2226,
+      "EDS_R": 0.1714,
+      "EDS_res_high": 2.7,
+      "EDS_res_low": 45.99,
+      "Fo_Fc_correlation": 0.946,
+      "I_over_sigma": "2.60(2.69A)",
+      "Padilla_Yeates_L2_mean": 0.32,
+      "Padilla_Yeates_L_mean": 0.49,
+      "Wilson_B_aniso": "[39.055,39.055,37.582,-0.000,0.000,0.000]",
+      "Wilson_B_estimate": 38.441,
+      "acentric_outliers": 0,
+      "bulk_solvent_b": 59.592,
+      "bulk_solvent_k": 0.339,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.038,
+      "data_completeness": 89.02,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 17825,
+      "number_reflns_R_free": 908,
+      "percent_RSRZ_outliers": 2.94,
+      "percent_free_reflections": 4.86,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 4.61% of the height of the origin peak. No significant pseudotranslation is detected.",
+      "twin_fraction": "h,-h-k,-l:0.037"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.97,
+      "bonds_RMSZ": 0.65,
+      "clashscore": 11.28,
+      "num_H_reduce": 2720,
+      "num_angles_RMSZ": 3594,
+      "num_bonds_RMSZ": 2672,
+      "percent_ramachandran_outliers": 1.19,
+      "percent_rotamer_outliers": 10.21
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2013-12-16T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2014-03-19T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2023-09-20T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "entry_id": "4O1S",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2",
+      "3",
+      "4"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 24574026,
+    "rcsb_id": "4O1S"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 3,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 2814,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 340,
+    "deposited_nonpolymer_entity_instance_count": 8,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 340,
+    "deposited_solvent_atom_count": 125,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "diffrn_radiation_wavelength_maximum": 1.0,
+    "diffrn_radiation_wavelength_minimum": 1.0,
+    "disulfide_bond_count": 0,
+    "entity_count": 5,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 38.19,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 3,
+    "nonpolymer_molecular_weight_maximum": 0.24,
+    "nonpolymer_molecular_weight_minimum": 0.1,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 18.56,
+    "polymer_molecular_weight_minimum": 18.56,
+    "polymer_monomer_count_maximum": 170,
+    "polymer_monomer_count_minimum": 170,
+    "resolution_combined": [
+      2.7008
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "HKL-2000",
+      "HKL-3000",
+      "PHENIX",
+      "SCALEPACK"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.7
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Mol Biosyst",
+    "journal_id_ISSN": "1742-206X",
+    "journal_volume": "10",
+    "page_first": "1023",
+    "page_last": "1034",
+    "pdbx_database_id_DOI": "10.1039/c4mb00021h",
+    "pdbx_database_id_PubMed": 24574026,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Aranko, A.S.",
+      "Oeemig, J.S.",
+      "Zhou, D.",
+      "Kajander, T.",
+      "Wlodawer, A.",
+      "Iwai, H."
+    ],
+    "rcsb_journal_abbrev": "Mol Biosyst",
+    "title": "Structure-based engineering and comparison of novel split inteins for protein ligation.",
+    "year": 2014
+  },
+  "refine": [
+    {
+      "aniso_B_1_1": 2.0459,
+      "aniso_B_1_2": 0.0,
+      "aniso_B_1_3": -0.0,
+      "aniso_B_2_2": 2.0459,
+      "aniso_B_2_3": 0.0,
+      "aniso_B_3_3": -4.0917,
+      "ls_R_factor_R_free": 0.2295,
+      "ls_R_factor_R_work": 0.1803,
+      "ls_R_factor_all": 0.1828,
+      "ls_R_factor_obs": 0.1828,
+      "ls_d_res_high": 2.7008,
+      "ls_d_res_low": 45.993,
+      "ls_number_reflns_R_free": 908,
+      "ls_number_reflns_all": 18582,
+      "ls_number_reflns_obs": 17824,
+      "ls_percent_reflns_R_free": 5.09,
+      "ls_percent_reflns_obs": 95.52,
+      "overall_SU_ML": 0.42,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_overall_phase_error": 24.64,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_shrinkage_radii": 0.73,
+      "pdbx_solvent_vdw_probe_radii": 1.0,
+      "pdbx_starting_model": "PDB ENTRY 2IN0",
+      "pdbx_stereochemistry_target_values": "ML",
+      "solvent_model_details": "FLAT BULK SOLVENT MODEL",
+      "solvent_model_param_bsol": 47.336,
+      "solvent_model_param_ksol": 0.35
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 2.7008,
+      "d_res_low": 45.993,
+      "number_atoms_solvent": 125,
+      "number_atoms_total": 2800,
+      "pdbx_number_atoms_ligand": 63,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 2612,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.011,
+      "number": 2722,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 1.451,
+      "number": 3670,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 17.28,
+      "number": 1028,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.085,
+      "number": 410,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.006,
+      "number": 459,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_plane_restr"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 2.7,
+      "d_resolution_low": 50.0,
+      "number_all": 18676,
+      "number_obs": 18582,
+      "observed_criterion_sigma_F": 2.0,
+      "observed_criterion_sigma_I": 2.0,
+      "pdbx_Rmerge_I_obs": 0.119,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "percent_possible_obs": 99.5
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 0.589,
+      "d_res_high": 2.7,
+      "d_res_low": 2.75,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "percent_possible_all": 99.3
+    }
+  ],
+  "software": [
+    {
+      "classification": "data collection",
+      "name": "HKL-2000",
+      "pdbx_ordinal": 1
+    },
+    {
+      "classification": "phasing",
+      "name": "HKL-3000",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "refinement",
+      "name": "PHENIX",
+      "pdbx_ordinal": 3,
+      "version": "(phenix.refine: 1.7.3_928)"
+    },
+    {
+      "classification": "data reduction",
+      "name": "HKL-3000",
+      "pdbx_ordinal": 4
+    },
+    {
+      "classification": "data scaling",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "struct": {
+    "title": "Crystal structure of TvoVMA intein"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "SPLICING",
+    "text": "splicing"
+  },
+  "symmetry": {
+    "Int_Tables_number": 173,
+    "space_group_name_H_M": "P 63"
+  },
+  "rcsb_id": "4O1S"
+}

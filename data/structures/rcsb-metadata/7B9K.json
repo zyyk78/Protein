@@ -1,0 +1,799 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0002-9579-4047",
+      "name": "Skerlova, J.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0003-4777-3417",
+      "name": "Stenmark, P.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nat Commun",
+      "journal_id_ISSN": "2041-1723",
+      "journal_volume": "12",
+      "page_first": "5277",
+      "page_last": "5277",
+      "pdbx_database_id_DOI": "10.1038/s41467-021-25570-y",
+      "pdbx_database_id_PubMed": 34489474,
+      "rcsb_authors": [
+        "Skerlova, J.",
+        "Berndtsson, J.",
+        "Nolte, H.",
+        "Ott, M.",
+        "Stenmark, P."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Commun",
+      "title": "Structure of the native pyruvate dehydrogenase complex reveals the mechanism of substrate insertion.",
+      "year": 2021
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "7B9K",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb7b9k/pdb",
+      "pdbx_database_accession": "pdb_00007b9k"
+    },
+    {
+      "database_code": "D_1292112253",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-12104",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1",
+      "ref_protocol": "RIGID BODY FIT",
+      "ref_space": "REAL"
+    }
+  ],
+  "em_3d_fitting_list": [
+    {
+      "3d_fitting_id": "1",
+      "id": "1",
+      "pdb_entry_id": "4N72"
+    },
+    {
+      "3d_fitting_id": "1",
+      "id": "2",
+      "pdb_entry_id": "1QJO"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_class_averages": 1,
+      "num_particles": 29434,
+      "resolution": 3.16,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1"
+      ],
+      "id": "1",
+      "name": "dihydrolipoyl transacetylase cubic core of the pyruvate dehydrogenase complex",
+      "parent_id": 0,
+      "source": "NATURAL",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 30.0,
+      "detector_mode": "COUNTING",
+      "film_or_detector_model": "GATAN K2 QUANTUM (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1",
+      "num_grids_imaged": 1,
+      "num_real_images": 3708
+    },
+    {
+      "avg_electron_dose_per_image": 28.11,
+      "detector_mode": "COUNTING",
+      "film_or_detector_model": "GATAN K2 QUANTUM (4k x 4k)",
+      "id": "2",
+      "imaging_id": "2",
+      "num_grids_imaged": 1,
+      "num_real_images": 3558
+    },
+    {
+      "avg_electron_dose_per_image": 28.11,
+      "detector_mode": "COUNTING",
+      "film_or_detector_model": "GATAN K2 QUANTUM (4k x 4k)",
+      "id": "3",
+      "imaging_id": "3",
+      "num_grids_imaged": 1,
+      "num_real_images": 12867
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "specimen_id": "1"
+    },
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "2",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "specimen_id": "2"
+    },
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "3",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "specimen_id": "3"
+    }
+  ],
+  "em_particle_selection": [
+    {
+      "details": "automated template picking in CryoSPARC",
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles_selected": 799790
+    }
+  ],
+  "em_single_particle_entity": [
+    {
+      "id": 1,
+      "image_processing_id": "1",
+      "point_symmetry": "O"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "2.15"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "EPU"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "2.15"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "details": "dock_in_map",
+      "fitting_id": "1",
+      "id": "7",
+      "name": "PHENIX",
+      "version": "1.16"
+    },
+    {
+      "category": "OTHER",
+      "id": "8"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "9",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "2.15"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "2.15"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "11",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "2.15"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "12",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "2.15"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "13",
+      "name": "PHENIX",
+      "version": "1.16"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "details": "from CCP-EM 1.4.1",
+      "fitting_id": "1",
+      "id": "14",
+      "name": "REFMAC",
+      "version": "5.8.0232"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 0.6,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    },
+    {
+      "concentration": 1.4,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "2",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    },
+    {
+      "concentration": 0.7,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "3",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 277.0,
+      "cryogen_name": "ETHANE",
+      "details": "3 microliters of sample, blot force 0, 15 second wait time, 3 second blot time",
+      "humidity": 100.0,
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    },
+    {
+      "chamber_temperature": 277.0,
+      "cryogen_name": "ETHANE",
+      "details": "3 microliters of sample, blot force 0, 15 second wait time, 3 second blot time",
+      "humidity": 100.0,
+      "id": "2",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "2"
+    },
+    {
+      "chamber_temperature": 277.0,
+      "cryogen_name": "ETHANE",
+      "details": "2.5 microliters of sample, blot force 0, 15 second wait time, 3 second blot time",
+      "humidity": 100.0,
+      "id": "3",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "3"
+    }
+  ],
+  "entry": {
+    "id": "7B9K"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 9
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 9
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 9
+    },
+    {
+      "category": "pdbx_database_proc",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 9
+    },
+    {
+      "category": "pdbx_seq_map_depositor_info",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 9
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 16
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 16
+    },
+    {
+      "category": "em_3d_fitting_list",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 16
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 16
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 16
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 16
+    },
+    {
+      "category": "pdbx_modification_feature",
+      "data_content_type": "Structure model",
+      "ordinal": 12,
+      "revision_ordinal": 16
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 4,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 5,
+      "revision_ordinal": 16
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2021-08-11T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 9,
+      "revision_date": "2021-10-06T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 16,
+      "revision_date": "2026-03-04T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 1,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 2,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_CSD",
+      "ordinal": 3,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 4,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_volume",
+      "ordinal": 5,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_first",
+      "ordinal": 6,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_last",
+      "ordinal": 7,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_DOI",
+      "ordinal": 8,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 9,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 10,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.year",
+      "ordinal": 11,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 12,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_seq_map_depositor_info.one_letter_code",
+      "ordinal": 13,
+      "revision_ordinal": 9
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.accession_code",
+      "ordinal": 14,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.initial_refinement_model_id",
+      "ordinal": 15,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.source_name",
+      "ordinal": 16,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.type",
+      "ordinal": 17,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 18,
+      "revision_ordinal": 16
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_entry_details.has_protein_modification",
+      "ordinal": 19,
+      "revision_ordinal": 16
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "Sweden",
+      "funding_organization": "Swedish Research Council",
+      "grant_number": "2018-03406",
+      "ordinal": 1
+    },
+    {
+      "country": "European Union",
+      "funding_organization": "European Regional Development Fund",
+      "grant_number": "\"IOCB Mobility\" CZ.02.2.69/0.0/0.0/16_027/0008477",
+      "ordinal": 2
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-12104",
+      "db_name": "EMDB",
+      "details": "Cryo-EM structure of the dihydrolipoyl transacetylase cubic core of the E. coli pyruvate dehydrogenase complex including lipoyl domains"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2020-12-14T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "4N72",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    },
+    {
+      "accession_code": "1QJO",
+      "id": 2,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-23T05:42:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.522,
+      "atom_inclusion_all_atoms": 0.768,
+      "atom_inclusion_backbone": 0.817,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 3.18,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 3.41,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 3.16,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 3.4,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 3.68,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 2.94,
+      "calculated_fsc_resolution_by_cutoff_halfbit": 3.74,
+      "calculated_fsc_resolution_by_cutoff_onebit": 3.89,
+      "calculated_fsc_resolution_by_cutoff_pt_143": 3.71,
+      "calculated_fsc_resolution_by_cutoff_pt_333": 3.88,
+      "calculated_fsc_resolution_by_cutoff_pt_5": 4.06,
+      "calculated_fsc_resolution_by_cutoff_threesigma": 3.24,
+      "contour_level_primary_map": 0.3,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.42,
+      "bonds_RMSZ": 0.25,
+      "clashscore": 13.59,
+      "num_H_reduce": 61200,
+      "num_angles_RMSZ": 80376,
+      "num_bonds_RMSZ": 59568,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 1.11
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2020-12-14T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2021-08-11T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2026-03-04T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-12104"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "7B9K",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 34489474,
+    "rcsb_id": "7B9K"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 24,
+    "deposited_atom_count": 59136,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 7680,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 24,
+    "deposited_polymer_monomer_count": 15120,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 7440,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 48,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 1592.72,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 66.36,
+    "polymer_molecular_weight_minimum": 66.36,
+    "polymer_monomer_count_maximum": 630,
+    "polymer_monomer_count_minimum": 630,
+    "resolution_combined": [
+      3.16
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CRYOSPARC",
+      "EPU",
+      "PHENIX",
+      "REFMAC"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-12104",
+      "link": "https://www.emdataresource.org/EMD-12104",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nat Commun",
+    "journal_id_ISSN": "2041-1723",
+    "journal_volume": "12",
+    "page_first": "5277",
+    "page_last": "5277",
+    "pdbx_database_id_DOI": "10.1038/s41467-021-25570-y",
+    "pdbx_database_id_PubMed": 34489474,
+    "rcsb_ORCID_identifiers": [
+      "0000-0002-9579-4047",
+      "0000-0001-6627-8134",
+      "?",
+      "0000-0001-6367-3091",
+      "0000-0003-4777-3417"
+    ],
+    "rcsb_authors": [
+      "Skerlova, J.",
+      "Berndtsson, J.",
+      "Nolte, H.",
+      "Ott, M.",
+      "Stenmark, P."
+    ],
+    "rcsb_journal_abbrev": "Nat Commun",
+    "title": "Structure of the native pyruvate dehydrogenase complex reveals the mechanism of substrate insertion.",
+    "year": 2021
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Cryo-EM structure of the dihydrolipoyl transacetylase cubic core of the E. coli pyruvate dehydrogenase complex including lipoyl domains"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "Multienzyme complexes, oxoacid dehydrogenase complexes, lipoic acid, dihydrolipoyllysine, TRANSFERASE"
+  },
+  "rcsb_id": "7B9K"
+}

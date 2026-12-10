@@ -1,0 +1,531 @@
+{
+  "audit_author": [
+    {
+      "name": "Liu, Y.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Wu, J.L.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Song, J.X.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Sivaraman, J.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Hew, C.L.",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "J.Virol.",
+      "journal_id_ASTM": "JOVIAM",
+      "journal_id_CSD": "0825",
+      "journal_id_ISSN": "0022-538X",
+      "journal_volume": "80",
+      "page_first": "10419",
+      "page_last": "10427",
+      "pdbx_database_id_DOI": "10.1128/JVI.00698-06",
+      "pdbx_database_id_PubMed": 16956937,
+      "rcsb_authors": [
+        "Liu, Y.",
+        "Wu, J.L.",
+        "Song, J.X.",
+        "Sivaraman, J.",
+        "Hew, C.L."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "J Virol",
+      "title": "Identification of a Novel Nonstructural Protein, VP9, from White Spot Syndrome Virus: Its Structure Reveals a Ferredoxin Fold with Specific Metal Binding Sites",
+      "year": 2006
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2GJI",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2gji/pdb",
+      "pdbx_database_accession": "pdb_00002gji"
+    },
+    {
+      "database_code": "RCSB037195",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000037195",
+      "database_id": "WWPDB"
+    }
+  ],
+  "entry": {
+    "id": "2GJI"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_software",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_spectrometer",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2006-09-19T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-05-01T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2022-03-09T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2024-05-29T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_software.name",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_spectrometer.model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "2GJ2",
+      "db_name": "PDB",
+      "details": "Crystal Structure of the same protein"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBJ",
+    "recvd_initial_deposition_date": "2006-03-30T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_details": {
+    "text": "The structure was determined using triple-resonance NMR spectroscopy."
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "target function",
+    "conformers_calculated_total_number": 100,
+    "conformers_submitted_total_number": 10
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "3D_13C-separated_NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "1",
+      "type": "3D_15N-separated_NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "3",
+      "solution_id": "1",
+      "type": "HCCH-TOCSY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "4",
+      "solution_id": "1",
+      "type": "HNCACB"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "5",
+      "solution_id": "1",
+      "type": "CBCA(CO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "6",
+      "solution_id": "1",
+      "type": "HSQC"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "ionic_strength": "20mM phosphate buffer",
+      "pH": "6.72",
+      "pressure": "ambient",
+      "temperature": "298",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "torsion angle dynamics",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "lowest energy"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "20mM phosphate buffer, 3mM VP9; 90% H2O, 10% D2O",
+      "solution_id": "1",
+      "solvent_system": "90% H2O/10% D2O"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "Delaglio, F.",
+      "classification": "processing",
+      "name": "NMRPipe",
+      "ordinal": 1,
+      "version": "2004"
+    },
+    {
+      "authors": "Guntert, P.",
+      "classification": "structure solution",
+      "name": "CYANA",
+      "ordinal": 2,
+      "version": "2.1"
+    },
+    {
+      "authors": "Johnson, B.A.",
+      "classification": "data analysis",
+      "name": "NMRView",
+      "ordinal": 3,
+      "version": "5.2.2"
+    },
+    {
+      "authors": "Guntert, P.",
+      "classification": "refinement",
+      "name": "CYANA",
+      "ordinal": 4,
+      "version": "2.1"
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 800.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE",
+      "spectrometer_id": "1"
+    },
+    {
+      "field_strength": 500.0,
+      "manufacturer": "Bruker",
+      "model": "DRX",
+      "spectrometer_id": "2"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-08T12:35:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.62,
+      "bonds_RMSZ": 0.23,
+      "clashscore": 11.07,
+      "clashscore_full_length": 10.27,
+      "num_H_reduce": 6340,
+      "num_angles_RMSZ": 8780,
+      "num_bonds_RMSZ": 6490,
+      "percent_ramachandran_outliers": 0.4,
+      "percent_ramachandran_outliers_full_length": 0.5,
+      "percent_rotamer_outliers": 9.85,
+      "percent_rotamer_outliers_full_length": 9.46
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "cyrange_number_of_domains": 1,
+      "exp_method": "nmr",
+      "medoid_model": 4,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 2,
+      "nmrclust_number_of_models": 10,
+      "nmrclust_number_of_outliers": 2,
+      "nmrclust_representative_model": 4
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2006-03-30T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2006-09-19T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2024-05-29T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "2GJI",
+    "model_ids": [
+      1,
+      10,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 16956937,
+    "rcsb_id": "2GJI"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 642,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 632,
+    "deposited_model_count": 10,
+    "deposited_modeled_polymer_monomer_count": 82,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 85,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 3,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 9.5,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 9.5,
+    "polymer_molecular_weight_minimum": 9.5,
+    "polymer_monomer_count_maximum": 85,
+    "polymer_monomer_count_minimum": 85,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CYANA",
+      "NMRPIPE",
+      "NMRVIEW"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "7099",
+      "link": "https://bmrb.io/data_library/generate_summary.php?bmrbId=7099",
+      "type": "BMRB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "J.Virol.",
+    "journal_id_ASTM": "JOVIAM",
+    "journal_id_CSD": "0825",
+    "journal_id_ISSN": "0022-538X",
+    "journal_volume": "80",
+    "page_first": "10419",
+    "page_last": "10427",
+    "pdbx_database_id_DOI": "10.1128/JVI.00698-06",
+    "pdbx_database_id_PubMed": 16956937,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Liu, Y.",
+      "Wu, J.L.",
+      "Song, J.X.",
+      "Sivaraman, J.",
+      "Hew, C.L."
+    ],
+    "rcsb_journal_abbrev": "J Virol",
+    "title": "Identification of a Novel Nonstructural Protein, VP9, from White Spot Syndrome Virus: Its Structure Reveals a Ferredoxin Fold with Specific Metal Binding Sites",
+    "year": 2006
+  },
+  "struct": {
+    "title": "NMR solution structure of VP9 from White Spot Syndrome Virus"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "METAL BINDING PROTEIN",
+    "text": "WSSV, Ferredoxin fold, Metal binding, METAL BINDING PROTEIN"
+  },
+  "rcsb_id": "2GJI"
+}

@@ -1,0 +1,799 @@
+{
+  "audit_author": [
+    {
+      "name": "Donovan, K.A.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Dobson, R.C.J.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "cell": {
+    "Z_PDB": 16,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.14,
+    "angle_gamma": 90.0,
+    "length_a": 130.09,
+    "length_b": 74.596,
+    "length_c": 241.634
+  },
+  "citation": [
+    {
+      "id": "primary",
+      "journal_abbrev": "Acta Crystallogr D Struct Biol",
+      "journal_id_ISSN": "2059-7983",
+      "journal_volume": "72",
+      "page_first": "512",
+      "page_last": "519",
+      "pdbx_database_id_DOI": "10.1107/S205979831600142X",
+      "pdbx_database_id_PubMed": 27050130,
+      "rcsb_authors": [
+        "Donovan, K.A.",
+        "Atkinson, S.C.",
+        "Kessans, S.A.",
+        "Peng, F.",
+        "Cooper, T.F.",
+        "Griffin, M.D.",
+        "Jameson, G.B.",
+        "Dobson, R.C."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Acta Crystallogr D Struct Biol",
+      "title": "Grappling with anisotropic data, pseudo-merohedral twinning and pseudo-translational noncrystallographic symmetry: a case study involving pyruvate kinase.",
+      "year": 2016
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "4YNG",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb4yng/pdb",
+      "pdbx_database_accession": "pdb_00004yng"
+    },
+    {
+      "database_code": "D_1000207737",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 110.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2011-12-02T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 210r"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "monochromator": "double crystal Si(111)",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "MX1",
+      "pdbx_synchrotron_site": "Australian Synchrotron",
+      "pdbx_wavelength_list": "0.9537",
+      "source": "SYNCHROTRON",
+      "type": "AUSTRALIAN SYNCHROTRON BEAMLINE MX1"
+    }
+  ],
+  "entry": {
+    "id": "4YNG"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.89,
+      "density_percent_sol": 57.37,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pH": 6.2,
+      "pdbx_details": "16% w/v PEG8000, 10 mM magnesium sulfate, 10 mM potassium chloride, 100 mM MES/NaOH, 0.02% w/v sodium azide",
+      "pdbx_pH_range": "6.2",
+      "temp": 281.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "diffrn_source",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "software",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_ncs_dom_lim",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2015-03-25T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2016-03-09T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2016-04-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2017-11-22T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2018-04-18T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2024-02-28T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_diffrn_source.pdbx_synchrotron_site",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_oper_list.symmetry_operation",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ASTM",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.name",
+      "ordinal": 9,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 11,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.beg_auth_comp_id",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.beg_label_asym_id",
+      "ordinal": 13,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.beg_label_comp_id",
+      "ordinal": 14,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.beg_label_seq_id",
+      "ordinal": 15,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.end_auth_comp_id",
+      "ordinal": 16,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.end_label_asym_id",
+      "ordinal": 17,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.end_label_comp_id",
+      "ordinal": 18,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ncs_dom_lim.end_label_seq_id",
+      "ordinal": 19,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "New Zealand",
+      "funding_organization": "Royal Society Marsden Fund",
+      "grant_number": "UOC1013",
+      "ordinal": 1
+    },
+    {
+      "country": "New Zealand",
+      "funding_organization": "US Army Research Laboratory",
+      "grant_number": "W911NF-11-1-0481",
+      "ordinal": 2
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "1PKY",
+      "db_name": "PDB",
+      "details": "Pyruvate kinase from E. coli in the T-state"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2015-03-10T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_reflns_twin": [
+    {
+      "crystal_id": "1",
+      "diffrn_id": "1",
+      "domain_id": "1",
+      "fraction": 0.48,
+      "operator": "h,-k,-l"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-14T14:56:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2155,
+      "DCC_Rfree": 0.2406,
+      "EDS_R": 0.1585,
+      "EDS_res_high": 2.28,
+      "EDS_res_low": 44.13,
+      "Fo_Fc_correlation": 0.956,
+      "I_over_sigma": "0.87(2.22A)",
+      "Padilla_Yeates_L2_mean": 0.292,
+      "Padilla_Yeates_L_mean": 0.464,
+      "Wilson_B_aniso": "[17.019,23.622,21.621,0.000,-0.898,0.000]",
+      "Wilson_B_estimate": 20.627,
+      "acentric_outliers": 6,
+      "bulk_solvent_b": 24.11,
+      "bulk_solvent_k": 0.382,
+      "centric_outliers": 8,
+      "data_anisotropy": 0.318,
+      "data_completeness": 92.05,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 213569,
+      "number_reflns_R_free": 2329,
+      "percent_RSRZ_outliers": 0.0,
+      "percent_free_reflections": 1.01,
+      "trans_NCS_details": "The analyses of the Patterson function reveals a significant off-origin peak that is 41.50 % of the origin peak, indicating pseudo-translational symmetry.  The chance of finding a peak of this or larger height by random in a structure without pseudo-translational symmetry is equal to 2.3394e-04. The detected translational NCS is most likely also responsible for the elevated intensity ratio.  See the relevant section of the logfile for more details.",
+      "twin_fraction": "h,-k,-l:0.450"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.73,
+      "bonds_RMSZ": 0.32,
+      "clashscore": 2.55,
+      "num_H_reduce": 28732,
+      "num_angles_RMSZ": 38142,
+      "num_bonds_RMSZ": 28291,
+      "percent_ramachandran_outliers": 0.95,
+      "percent_rotamer_outliers": 1.11
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2015-03-10T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2015-03-25T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 5,
+    "revision_date": "2024-02-28T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1",
+      "2"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "4YNG",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 27050130,
+    "rcsb_id": "4YNG"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 2,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 2,
+    "deposited_atom_count": 30508,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 28738,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 3720,
+    "deposited_nonpolymer_entity_instance_count": 12,
+    "deposited_polymer_entity_instance_count": 8,
+    "deposited_polymer_monomer_count": 3760,
+    "deposited_solvent_atom_count": 2461,
+    "deposited_unmodeled_polymer_monomer_count": 40,
+    "diffrn_radiation_wavelength_maximum": 0.9537,
+    "diffrn_radiation_wavelength_minimum": 0.9537,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 407.49,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.1,
+    "nonpolymer_molecular_weight_minimum": 0.1,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 50.79,
+    "polymer_molecular_weight_minimum": 50.79,
+    "polymer_monomer_count_maximum": 470,
+    "polymer_monomer_count_minimum": 470,
+    "resolution_combined": [
+      2.28
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AIMLESS",
+      "COOT",
+      "PDB_EXTRACT",
+      "PHASER",
+      "PHENIX",
+      "REFMAC"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.28
+    }
+  },
+  "rcsb_primary_citation": {
+    "id": "primary",
+    "journal_abbrev": "Acta Crystallogr D Struct Biol",
+    "journal_id_ISSN": "2059-7983",
+    "journal_volume": "72",
+    "page_first": "512",
+    "page_last": "519",
+    "pdbx_database_id_DOI": "10.1107/S205979831600142X",
+    "pdbx_database_id_PubMed": 27050130,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Donovan, K.A.",
+      "Atkinson, S.C.",
+      "Kessans, S.A.",
+      "Peng, F.",
+      "Cooper, T.F.",
+      "Griffin, M.D.",
+      "Jameson, G.B.",
+      "Dobson, R.C."
+    ],
+    "rcsb_journal_abbrev": "Acta Crystallogr D Struct Biol",
+    "title": "Grappling with anisotropic data, pseudo-merohedral twinning and pseudo-translational noncrystallographic symmetry: a case study involving pyruvate kinase.",
+    "year": 2016
+  },
+  "refine": [
+    {
+      "B_iso_max": 106.03,
+      "B_iso_mean": 31.4105,
+      "B_iso_min": 9.73,
+      "ls_R_factor_R_free": 0.2445,
+      "ls_R_factor_R_work": 0.2166,
+      "ls_R_factor_obs": 0.2194,
+      "ls_d_res_high": 2.28,
+      "ls_d_res_low": 44.131,
+      "ls_number_reflns_R_free": 2253,
+      "ls_number_reflns_R_work": 186404,
+      "ls_number_reflns_obs": 201704,
+      "ls_percent_reflns_R_free": 1.12,
+      "ls_percent_reflns_obs": 95.2,
+      "pdbx_R_Free_selection_details": "Thin shells",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "FREE R-VALUE",
+      "pdbx_ls_sigma_F": 1.34,
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_overall_phase_error": 27.1,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_shrinkage_radii": 0.9,
+      "pdbx_solvent_vdw_probe_radii": 1.11,
+      "pdbx_stereochemistry_target_values": "TWIN_LSQ_F",
+      "solvent_model_details": "FLAT BULK SOLVENT MODEL"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "final",
+      "d_res_high": 2.28,
+      "d_res_low": 44.131,
+      "number_atoms_solvent": 2461,
+      "number_atoms_total": 30478,
+      "pdbx_B_iso_mean_ligand": 32.17,
+      "pdbx_B_iso_mean_solvent": 26.63,
+      "pdbx_number_atoms_ligand": 60,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 27957,
+      "pdbx_number_residues_total": 3720,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.003,
+      "number": 28317,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.802,
+      "number": 38206,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 0.032,
+      "number": 4610,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.003,
+      "number": 4933,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_plane_restr"
+    },
+    {
+      "dev_ideal": 10.938,
+      "number": 10645,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_dihedral_angle_d"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 2.28,
+      "d_resolution_low": 44.32,
+      "number_obs": 201780,
+      "pdbx_CC_half": 0.994,
+      "pdbx_Rmerge_I_obs": 0.094,
+      "pdbx_Rpim_I_all": 0.06,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 9.7,
+      "pdbx_number_measured_all": 671834,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 3.3,
+      "pdbx_scaling_rejects": 428,
+      "percent_possible_obs": 95.2
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 0.33,
+      "d_res_high": 2.28,
+      "d_res_low": 2.32,
+      "meanI_over_sigI_obs": 3.0,
+      "number_measured_all": 21868,
+      "number_unique_all": 8896,
+      "pdbx_CC_half": 0.812,
+      "pdbx_Rpim_I_all": 0.256,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.5,
+      "pdbx_rejects": 0,
+      "percent_possible_all": 85.6
+    },
+    {
+      "Rmerge_I_obs": 0.035,
+      "d_res_high": 12.49,
+      "d_res_low": 44.32,
+      "meanI_over_sigI_obs": 17.2,
+      "number_measured_all": 4358,
+      "number_unique_all": 1327,
+      "pdbx_CC_half": 0.997,
+      "pdbx_Rpim_I_all": 0.022,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 2,
+      "pdbx_redundancy": 3.3,
+      "pdbx_rejects": 0,
+      "percent_possible_all": 95.2
+    }
+  ],
+  "software": [
+    {
+      "classification": "data scaling",
+      "name": "Aimless",
+      "pdbx_ordinal": 1,
+      "version": "0.3.11"
+    },
+    {
+      "classification": "phasing",
+      "name": "PHASER",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "refinement",
+      "name": "PHENIX",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "data extraction",
+      "name": "PDB_EXTRACT",
+      "pdbx_ordinal": 4,
+      "version": "3.15"
+    },
+    {
+      "classification": "refinement",
+      "name": "REFMAC",
+      "pdbx_ordinal": 5
+    },
+    {
+      "classification": "model building",
+      "name": "Coot",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "struct": {
+    "title": "Twinned pyruvate kinase from E. coli in the T-state"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "allostery, T-state, tetramer, TRANSFERASE"
+  },
+  "symmetry": {
+    "Int_Tables_number": 4,
+    "space_group_name_H_M": "P 1 21 1"
+  },
+  "rcsb_id": "4YNG"
+}

@@ -1,0 +1,602 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0009-0005-4458-3193",
+      "name": "Roth, P.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0001-9682-7931",
+      "name": "Fotiadis, D.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "identifier_ORCID": "0000-0001-9973-2700",
+      "name": "Jeckelmann, J.-M.",
+      "pdbx_ordinal": 3
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nat Commun",
+      "journal_id_ISSN": "2041-1723",
+      "journal_volume": "15",
+      "page_first": "7992",
+      "page_last": "7992",
+      "pdbx_database_id_DOI": "10.1038/s41467-024-52100-3",
+      "pdbx_database_id_PubMed": 39266522,
+      "rcsb_authors": [
+        "Roth, P.",
+        "Jeckelmann, J.M.",
+        "Fender, I.",
+        "Ucurum, Z.",
+        "Lemmin, T.",
+        "Fotiadis, D."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Commun",
+      "title": "Structure and mechanism of a phosphotransferase system glucose transporter.",
+      "year": 2024
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "8QSR",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb8qsr/pdb",
+      "pdbx_database_accession": "pdb_00008qsr"
+    },
+    {
+      "database_code": "D_1292133924",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-18640",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1",
+      "ref_protocol": "OTHER",
+      "ref_space": "REAL"
+    }
+  ],
+  "em_3d_fitting_list": [
+    {
+      "3d_fitting_id": "1",
+      "id": "1"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 237565,
+      "resolution": 2.56,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1"
+      ],
+      "id": "1",
+      "name": "Homo-dimeric complex",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "average_exposure_time": 1.232,
+      "avg_electron_dose_per_image": 60.4,
+      "film_or_detector_model": "GATAN K3 BIOQUANTUM (6k x 4k)",
+      "id": "1",
+      "imaging_id": "1",
+      "num_grids_imaged": 1,
+      "num_real_images": 12348
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "c2_aperture_diameter": 50.0,
+      "cryogen": "NITROGEN",
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "nominal_defocus_max": 1800.0,
+      "nominal_defocus_min": 800.0,
+      "nominal_magnification": 130000,
+      "specimen_holder_model": "FEI TITAN KRIOS AUTOGRID HOLDER",
+      "specimen_id": "1"
+    }
+  ],
+  "em_particle_selection": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles_selected": 4474138
+    }
+  ],
+  "em_single_particle_entity": [
+    {
+      "id": 1,
+      "image_processing_id": "1",
+      "point_symmetry": "C2"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "3.2.0"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "SerialEM"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "7",
+      "name": "Coot"
+    },
+    {
+      "category": "OTHER",
+      "id": "8"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "9",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "11",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "12",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "3.2.0"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "13",
+      "name": "PHENIX"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 1.0,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 277.15,
+      "cryogen_name": "ETHANE",
+      "humidity": 100.0,
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "8QSR"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2024-09-25T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2025-01-22T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_CSD",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_volume",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_first",
+      "ordinal": 6,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_last",
+      "ordinal": 7,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_DOI",
+      "ordinal": 8,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 9,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 10,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.year",
+      "ordinal": 11,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 12,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_entry_details.has_protein_modification",
+      "ordinal": 13,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "Switzerland",
+      "funding_organization": "Swiss National Science Foundation",
+      "grant_number": "184980",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-18640",
+      "db_name": "EMDB",
+      "details": "Cryo-EM structure of the glucose-specific PTS transporter IICB from E. coli in the inward-open state"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2023-10-11T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "AF-P69786-F1",
+      "id": 1,
+      "source_name": "AlphaFold",
+      "type": "in silico model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-08T07:49:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.486,
+      "atom_inclusion_all_atoms": 0.861,
+      "atom_inclusion_backbone": 0.857,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 2.62,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 2.82,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 2.58,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 2.8,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 2.98,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 2.18,
+      "calculated_fsc_resolution_by_cutoff_halfbit": 3.03,
+      "calculated_fsc_resolution_by_cutoff_onebit": 3.15,
+      "calculated_fsc_resolution_by_cutoff_pt_143": 2.99,
+      "calculated_fsc_resolution_by_cutoff_pt_333": 3.15,
+      "calculated_fsc_resolution_by_cutoff_pt_5": 3.3,
+      "calculated_fsc_resolution_by_cutoff_threesigma": 2.63,
+      "contour_level_primary_map": 0.05,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.32,
+      "bonds_RMSZ": 0.23,
+      "clashscore": 4.67,
+      "num_H_reduce": 5962,
+      "num_angles_RMSZ": 8108,
+      "num_bonds_RMSZ": 5952,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 0.34
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2023-10-11T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2024-09-25T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2025-01-22T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-18640"
+    ],
+    "entity_ids": [
+      "1",
+      "2"
+    ],
+    "entry_id": "8QSR",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 39266522,
+    "rcsb_id": "8QSR"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 5808,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 5938,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 766,
+    "deposited_nonpolymer_entity_instance_count": 2,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 998,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 232,
+    "disulfide_bond_count": 0,
+    "entity_count": 2,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 107.24,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.18,
+    "nonpolymer_molecular_weight_minimum": 0.18,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 53.44,
+    "polymer_molecular_weight_minimum": 53.44,
+    "polymer_monomer_count_maximum": 499,
+    "polymer_monomer_count_minimum": 499,
+    "resolution_combined": [
+      2.56
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "COOT",
+      "CRYOSPARC",
+      "PHENIX",
+      "SERIALEM"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-18640",
+      "link": "https://www.emdataresource.org/EMD-18640",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nat Commun",
+    "journal_id_ISSN": "2041-1723",
+    "journal_volume": "15",
+    "page_first": "7992",
+    "page_last": "7992",
+    "pdbx_database_id_DOI": "10.1038/s41467-024-52100-3",
+    "pdbx_database_id_PubMed": 39266522,
+    "rcsb_ORCID_identifiers": [
+      "0009-0005-4458-3193",
+      "?",
+      "?",
+      "?",
+      "0000-0001-5705-4964",
+      "0000-0001-9682-7931"
+    ],
+    "rcsb_authors": [
+      "Roth, P.",
+      "Jeckelmann, J.M.",
+      "Fender, I.",
+      "Ucurum, Z.",
+      "Lemmin, T.",
+      "Fotiadis, D."
+    ],
+    "rcsb_journal_abbrev": "Nat Commun",
+    "title": "Structure and mechanism of a phosphotransferase system glucose transporter.",
+    "year": 2024
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Cryo-EM structure of the glucose-specific PTS transporter IICB from E. coli in the inward-facing conformation"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSPORT PROTEIN",
+    "text": "glucose transport protein, membrane protein, TRANSPORT PROTEIN"
+  },
+  "rcsb_id": "8QSR"
+}

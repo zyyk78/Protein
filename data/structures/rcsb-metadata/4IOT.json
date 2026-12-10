@@ -1,0 +1,690 @@
+{
+  "audit_author": [
+    {
+      "name": "Vinaik, R.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Kozlov, G.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Gehring, K.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Montreal-Kingston Bacterial Structural Genomics Initiative (BSGI)",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "cell": {
+    "Z_PDB": 8,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 90.0,
+    "length_a": 46.47,
+    "length_b": 67.452,
+    "length_c": 150.354
+  },
+  "citation": [
+    {
+      "country": "DK",
+      "id": "primary",
+      "journal_abbrev": "Acta Crystallogr.,Sect.F",
+      "journal_id_ISSN": "1744-3091",
+      "journal_volume": "69",
+      "page_first": "499",
+      "page_last": "502",
+      "pdbx_database_id_DOI": "10.1107/S1744309113010841",
+      "pdbx_database_id_PubMed": 23695562,
+      "rcsb_authors": [
+        "Kozlov, G.",
+        "Vinaik, R.",
+        "Gehring, K."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Acta Crystallogr Sect F Struct Biol Cryst Commun",
+      "title": "Triosephosphate isomerase is a common crystallization contaminant of soluble His-tagged proteins produced in Escherichia coli.",
+      "year": 2013
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "4IOT",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb4iot/pdb",
+      "pdbx_database_accession": "pdb_00004iot"
+    },
+    {
+      "database_code": "RCSB077020",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000077020",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2012-03-18T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 210"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "monochromator": "Si 111 CHANNEL",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "A1",
+      "pdbx_synchrotron_site": "CHESS",
+      "pdbx_wavelength_list": "0.97670",
+      "source": "SYNCHROTRON",
+      "type": "CHESS BEAMLINE A1"
+    }
+  ],
+  "entry": {
+    "id": "4IOT"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.18,
+      "density_percent_sol": 43.62,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pH": 6.5,
+      "pdbx_details": "0.1 M Bis-Tris and 20% PEG5000 MME, pH 6.5, VAPOR DIFFUSION, HANGING DROP, temperature 294K",
+      "temp": 294.0
+    }
+  ],
+  "pdbx_SG_project": [
+    {
+      "full_name_of_center": "Montreal-Kingston Bacterial Structural Genomics Initiative",
+      "id": 1,
+      "initial_of_center": "BSGI"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2013-01-23T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2013-06-05T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2023-09-20T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_asym_id",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_comp_id",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_seq_id",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "Y",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2013-01-08T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "1TRE",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-05T12:58:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.1732,
+      "DCC_Rfree": 0.209,
+      "EDS_R": 0.1737,
+      "EDS_res_high": 1.85,
+      "EDS_res_low": 75.16,
+      "Fo_Fc_correlation": 0.953,
+      "I_over_sigma": "2.58(1.85A)",
+      "Padilla_Yeates_L2_mean": 0.319,
+      "Padilla_Yeates_L_mean": 0.486,
+      "Wilson_B_aniso": "[18.161,16.988,17.137,0.000,0.000,0.000]",
+      "Wilson_B_estimate": 17.428,
+      "acentric_outliers": 0,
+      "bulk_solvent_b": 42.769,
+      "bulk_solvent_k": 0.351,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.067,
+      "data_completeness": 99.37,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 40803,
+      "number_reflns_R_free": 2062,
+      "percent_RSRZ_outliers": 2.36,
+      "percent_free_reflections": 5.02,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 5.08% of the height of the origin peak. No significant pseudotranslation is detected."
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.75,
+      "bonds_RMSZ": 0.5,
+      "clashscore": 3.24,
+      "num_H_reduce": 3886,
+      "num_angles_RMSZ": 5290,
+      "num_bonds_RMSZ": 3915,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 1.86
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2013-01-08T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2013-01-23T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2023-09-20T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "4IOT",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 23695562,
+    "rcsb_id": "4IOT"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 4306,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 508,
+    "deposited_nonpolymer_entity_instance_count": 1,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 510,
+    "deposited_solvent_atom_count": 474,
+    "deposited_unmodeled_polymer_monomer_count": 2,
+    "diffrn_radiation_wavelength_maximum": 0.9767,
+    "diffrn_radiation_wavelength_minimum": 0.9767,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 54.1,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.1,
+    "nonpolymer_molecular_weight_minimum": 0.1,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 27.0,
+    "polymer_molecular_weight_minimum": 27.0,
+    "polymer_monomer_count_maximum": 255,
+    "polymer_monomer_count_minimum": 255,
+    "resolution_combined": [
+      1.85
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "ADSC",
+      "HKL-2000",
+      "PHASER",
+      "REFMAC"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 1.85
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "DK",
+    "id": "primary",
+    "journal_abbrev": "Acta Crystallogr.,Sect.F",
+    "journal_id_ISSN": "1744-3091",
+    "journal_volume": "69",
+    "page_first": "499",
+    "page_last": "502",
+    "pdbx_database_id_DOI": "10.1107/S1744309113010841",
+    "pdbx_database_id_PubMed": 23695562,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Kozlov, G.",
+      "Vinaik, R.",
+      "Gehring, K."
+    ],
+    "rcsb_journal_abbrev": "Acta Crystallogr Sect F Struct Biol Cryst Commun",
+    "title": "Triosephosphate isomerase is a common crystallization contaminant of soluble His-tagged proteins produced in Escherichia coli.",
+    "year": 2013
+  },
+  "refine": [
+    {
+      "B_iso_mean": 21.267,
+      "aniso_B_1_1": -0.45,
+      "aniso_B_1_2": 0.0,
+      "aniso_B_1_3": 0.0,
+      "aniso_B_2_2": 1.01,
+      "aniso_B_2_3": 0.0,
+      "aniso_B_3_3": -0.56,
+      "correlation_coeff_Fo_to_Fc": 0.954,
+      "correlation_coeff_Fo_to_Fc_free": 0.935,
+      "ls_R_factor_R_free": 0.20633,
+      "ls_R_factor_R_work": 0.172,
+      "ls_R_factor_all": 0.173,
+      "ls_R_factor_obs": 0.1737,
+      "ls_d_res_high": 1.85,
+      "ls_d_res_low": 75.16,
+      "ls_number_reflns_R_free": 2049,
+      "ls_number_reflns_all": 38988,
+      "ls_number_reflns_obs": 38754,
+      "ls_percent_reflns_R_free": 5.0,
+      "ls_percent_reflns_obs": 99.4,
+      "overall_SU_B": 5.195,
+      "overall_SU_ML": 0.082,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "THROUGHOUT",
+      "pdbx_ls_sigma_F": 1.0,
+      "pdbx_ls_sigma_I": 1.0,
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_overall_ESU_R": 0.145,
+      "pdbx_overall_ESU_R_Free": 0.13,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_ion_probe_radii": 0.8,
+      "pdbx_solvent_shrinkage_radii": 0.8,
+      "pdbx_solvent_vdw_probe_radii": 1.2,
+      "pdbx_starting_model": "1TRE",
+      "pdbx_stereochemistry_target_values": "MAXIMUM LIKELIHOOD",
+      "solvent_model_details": "BABINET MODEL WITH MASK"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 1.85,
+      "d_res_low": 75.16,
+      "number_atoms_solvent": 474,
+      "number_atoms_total": 4253,
+      "pdbx_number_atoms_ligand": 5,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 3774,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.008,
+      "dev_ideal_target": 0.022,
+      "number": 3899,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_bond_refined_d"
+    },
+    {
+      "dev_ideal": 1.037,
+      "dev_ideal_target": 1.951,
+      "number": 5286,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_angle_refined_deg"
+    },
+    {
+      "dev_ideal": 4.698,
+      "dev_ideal_target": 5.0,
+      "number": 526,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_1_deg"
+    },
+    {
+      "dev_ideal": 38.879,
+      "dev_ideal_target": 25.337,
+      "number": 163,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_2_deg"
+    },
+    {
+      "dev_ideal": 12.912,
+      "dev_ideal_target": 15.0,
+      "number": 676,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_3_deg"
+    },
+    {
+      "dev_ideal": 18.431,
+      "dev_ideal_target": 15.0,
+      "number": 17,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_4_deg"
+    },
+    {
+      "dev_ideal": 0.067,
+      "dev_ideal_target": 0.2,
+      "number": 606,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.003,
+      "dev_ideal_target": 0.02,
+      "number": 2921,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_gen_planes_refined"
+    },
+    {
+      "dev_ideal": 0.182,
+      "dev_ideal_target": 0.2,
+      "number": 1877,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbd_refined"
+    },
+    {
+      "dev_ideal": 0.297,
+      "dev_ideal_target": 0.2,
+      "number": 2686,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbtor_refined"
+    },
+    {
+      "dev_ideal": 0.12,
+      "dev_ideal_target": 0.2,
+      "number": 398,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_xyhbond_nbd_refined"
+    },
+    {
+      "dev_ideal": 0.161,
+      "dev_ideal_target": 0.2,
+      "number": 56,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_vdw_refined"
+    },
+    {
+      "dev_ideal": 0.131,
+      "dev_ideal_target": 0.2,
+      "number": 31,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_hbond_refined"
+    },
+    {
+      "dev_ideal": 0.426,
+      "dev_ideal_target": 1.5,
+      "number": 2634,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcbond_it"
+    },
+    {
+      "dev_ideal": 0.656,
+      "dev_ideal_target": 2.0,
+      "number": 4038,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcangle_it"
+    },
+    {
+      "dev_ideal": 1.273,
+      "dev_ideal_target": 3.0,
+      "number": 1443,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scbond_it"
+    },
+    {
+      "dev_ideal": 2.056,
+      "dev_ideal_target": 4.5,
+      "number": 1238,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scangle_it"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 1.85,
+      "d_resolution_low": 75.16,
+      "number_all": 38988,
+      "number_obs": 38754,
+      "observed_criterion_sigma_F": 1.0,
+      "observed_criterion_sigma_I": 1.0,
+      "pdbx_Rsym_value": 0.085,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 20.56,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 5.2,
+      "percent_possible_obs": 99.4
+    }
+  ],
+  "reflns_shell": [
+    {
+      "d_res_high": 1.85,
+      "d_res_low": 1.88,
+      "meanI_over_sigI_obs": 2.29,
+      "number_unique_all": 2612,
+      "pdbx_Rsym_value": 0.404,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 3.1,
+      "percent_possible_all": 93.06
+    }
+  ],
+  "software": [
+    {
+      "classification": "data collection",
+      "name": "ADSC",
+      "pdbx_ordinal": 1,
+      "version": "Quantum"
+    },
+    {
+      "classification": "phasing",
+      "name": "PHASER",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "refinement",
+      "name": "REFMAC",
+      "pdbx_ordinal": 3,
+      "version": "5.2.0019"
+    },
+    {
+      "classification": "data reduction",
+      "name": "HKL-2000",
+      "pdbx_ordinal": 4
+    },
+    {
+      "classification": "data scaling",
+      "name": "HKL-2000",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "struct": {
+    "title": "High-resolution Structure of Triosephosphate isomerase from E. coli"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "ISOMERASE",
+    "text": "Structural Genomics, Montreal-Kingston Bacterial Structural Genomics Initiative, BSGI, TIM Barrel, Conversion of dihydroxyacetone phosphate to D-glyceraldehyde-3-phosphate, cytosol, isomerase"
+  },
+  "symmetry": {
+    "Int_Tables_number": 19,
+    "space_group_name_H_M": "P 21 21 21"
+  },
+  "rcsb_id": "4IOT"
+}

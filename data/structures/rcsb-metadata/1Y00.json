@@ -1,0 +1,529 @@
+{
+  "audit_author": [
+    {
+      "name": "Gutierrez, P.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Li, Y.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Osborne, M.J.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Liu, Q.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Gehring, K.",
+      "pdbx_ordinal": 5
+    },
+    {
+      "name": "Montreal-Kingston Bacterial Structural Genomics Initiative (BSGI)",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "J.Bacteriol.",
+      "journal_id_ASTM": "JOBAAY",
+      "journal_id_CSD": "0767",
+      "journal_id_ISSN": "0021-9193",
+      "journal_volume": "187",
+      "page_first": "3496",
+      "page_last": "3501",
+      "pdbx_database_id_DOI": "10.1128/JB.187.10.3496-3501.2005",
+      "pdbx_database_id_PubMed": 15866937,
+      "rcsb_authors": [
+        "Gutierrez, P.",
+        "Li, Y.",
+        "Osborne, M.J.",
+        "Pomerantseva, E.",
+        "Liu, Q.",
+        "Gehring, K."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "J Bacteriol",
+      "title": "Solution structure of the carbon storage regulator protein CsrA from Escherichia coli.",
+      "year": 2005
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "1Y00",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb1y00/pdb",
+      "pdbx_database_accession": "pdb_00001y00"
+    },
+    {
+      "database_code": "RCSB030943",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000030943",
+      "database_id": "WWPDB"
+    }
+  ],
+  "entry": {
+    "id": "1Y00"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "id": "1"
+    }
+  ],
+  "pdbx_SG_project": [
+    {
+      "full_name_of_center": "Montreal-Kingston Bacterial Structural Genomics Initiative",
+      "id": 1,
+      "initial_of_center": "BSGI"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_software",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2005-06-21T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-04-30T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2022-03-02T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2024-05-22T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_software.name",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "CSRA_ECOLI",
+      "db_name": "TargetDB"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "Y",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2004-11-13T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "structures with the lowest energy",
+    "conformers_calculated_total_number": 100,
+    "conformers_submitted_total_number": 20
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "HNCACB"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "1",
+      "type": "CBCACONH"
+    },
+    {
+      "conditions_id": "2",
+      "experiment_id": "3",
+      "solution_id": "2",
+      "type": "3D-edited Noesy"
+    },
+    {
+      "conditions_id": "2",
+      "experiment_id": "4",
+      "solution_id": "2",
+      "type": "3D-edited Tocsy"
+    },
+    {
+      "conditions_id": "3",
+      "experiment_id": "5",
+      "solution_id": "3",
+      "type": "13C filter edited 3d NOESY"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "ionic_strength": "300 mM NaCl",
+      "pH": "4.5",
+      "pressure": "1",
+      "pressure_units": "atm",
+      "temperature": "303",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "torsion angle dynamics",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "lowest energy"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "2mM CsrA 15N, 13C, 50mM Na-Acetate buffer, 300mM NaCl, 10% d20, 90% H20",
+      "solution_id": "1",
+      "solvent_system": "10% d20, 90% H20"
+    },
+    {
+      "contents": "2mM CsrA 15N, 50mM Na-Acetate buffer, 300mM NaCl, 10% d20, 90% H20",
+      "solution_id": "2",
+      "solvent_system": "10% d20, 90% H20"
+    },
+    {
+      "contents": "2mM mixed 15N,13C/Unlabelled CsrA, 50mM Na-Acetate buffer, 300mM NaCl, 10% d20, 90% H20",
+      "solution_id": "3",
+      "solvent_system": "10% d20, 90% H20"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "brunger, A.T.",
+      "classification": "structure solution",
+      "name": "CNS",
+      "ordinal": 1,
+      "version": "1.1"
+    },
+    {
+      "authors": "Johnson, B.A.",
+      "classification": "data analysis",
+      "name": "NMRView",
+      "ordinal": 2
+    },
+    {
+      "authors": "delaglio, F.",
+      "classification": "processing",
+      "name": "NMRPipe",
+      "ordinal": 3
+    },
+    {
+      "authors": "brunger, A.T.",
+      "classification": "refinement",
+      "name": "CNS",
+      "ordinal": 4,
+      "version": "1.1"
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 600.0,
+      "manufacturer": "Bruker",
+      "model": "UNITY",
+      "spectrometer_id": "1"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-29T17:08:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.64,
+      "bonds_RMSZ": 0.3,
+      "clashscore": 26.18,
+      "clashscore_full_length": 24.06,
+      "num_H_reduce": 20040,
+      "num_angles_RMSZ": 25920,
+      "num_bonds_RMSZ": 19320,
+      "percent_ramachandran_outliers": 11.2,
+      "percent_ramachandran_outliers_full_length": 11.27,
+      "percent_rotamer_outliers": 30.42,
+      "percent_rotamer_outliers_full_length": 30.51
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "cyrange_number_of_domains": 1,
+      "exp_method": "nmr",
+      "medoid_model": 17,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 3,
+      "nmrclust_number_of_models": 20,
+      "nmrclust_number_of_outliers": 1,
+      "nmrclust_representative_model": 6
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2004-11-13T00:00:00.000+00:00",
+    "has_released_experimental_data": "N",
+    "initial_release_date": "2005-06-21T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2024-05-22T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "1Y00",
+    "model_ids": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      2,
+      20,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 15866937,
+    "rcsb_id": "1Y00"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 960,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 1002,
+    "deposited_model_count": 20,
+    "deposited_modeled_polymer_monomer_count": 122,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 122,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 13.73,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 6.86,
+    "polymer_molecular_weight_minimum": 6.86,
+    "polymer_monomer_count_maximum": 61,
+    "polymer_monomer_count_minimum": 61,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CNS",
+      "NMRPIPE",
+      "NMRVIEW"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "6402",
+      "link": "https://bmrb.io/data_library/generate_summary.php?bmrbId=6402",
+      "type": "BMRB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "J.Bacteriol.",
+    "journal_id_ASTM": "JOBAAY",
+    "journal_id_CSD": "0767",
+    "journal_id_ISSN": "0021-9193",
+    "journal_volume": "187",
+    "page_first": "3496",
+    "page_last": "3501",
+    "pdbx_database_id_DOI": "10.1128/JB.187.10.3496-3501.2005",
+    "pdbx_database_id_PubMed": 15866937,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Gutierrez, P.",
+      "Li, Y.",
+      "Osborne, M.J.",
+      "Pomerantseva, E.",
+      "Liu, Q.",
+      "Gehring, K."
+    ],
+    "rcsb_journal_abbrev": "J Bacteriol",
+    "title": "Solution structure of the carbon storage regulator protein CsrA from Escherichia coli.",
+    "year": 2005
+  },
+  "struct": {
+    "title": "Solution structure of the Carbon Storage Regulator protein CsrA"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "RNA BINDING PROTEIN",
+    "text": "Carbon storage regulation, Montreal-Kingston Bacterial Structural Genomics Initiative, BSGI, Structural Genomics, RNA BINDING PROTEIN"
+  },
+  "rcsb_id": "1Y00"
+}

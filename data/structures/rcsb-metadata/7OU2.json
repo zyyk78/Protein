@@ -1,0 +1,640 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0002-4205-1338",
+      "name": "Lamers, M.H.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0003-2163-6051",
+      "name": "Borsellini, A.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Friedhoff, P.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Kunetsky, V.",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Nat.Struct.Mol.Biol.",
+      "journal_id_ISSN": "1545-9985",
+      "journal_volume": "29",
+      "page_first": "59",
+      "page_last": "66",
+      "pdbx_database_id_DOI": "10.1038/s41594-021-00707-1",
+      "pdbx_database_id_PubMed": 35013597,
+      "rcsb_authors": [
+        "Borsellini, A.",
+        "Kunetsky, V.",
+        "Friedhoff, P.",
+        "Lamers, M.H."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Struct Mol Biol",
+      "title": "Cryogenic electron microscopy structures reveal how ATP and DNA binding in MutS coordinates sequential steps of DNA mismatch repair.",
+      "year": 2022
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "7OU2",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb7ou2/pdb",
+      "pdbx_database_accession": "pdb_00007ou2"
+    },
+    {
+      "database_code": "D_1292116448",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-13073",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1",
+      "overall_b_value": 70.0,
+      "ref_protocol": "FLEXIBLE FIT",
+      "ref_space": "RECIPROCAL"
+    }
+  ],
+  "em_3d_fitting_list": [
+    {
+      "3d_fitting_id": "1",
+      "id": "1",
+      "pdb_entry_id": "1E3M"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 41730,
+      "resolution": 4.8,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "details": "MutS bound to two molecules of ADP",
+      "entity_id_list": [
+        "1"
+      ],
+      "id": "1",
+      "name": "DNA mismatch repair protein MutS",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "ORGANELLE OR CELLULAR COMPONENT"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 57.0,
+      "detector_mode": "COUNTING",
+      "film_or_detector_model": "GATAN K2 SUMMIT (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1",
+      "num_real_images": 4835
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "alignment_procedure": "COMA FREE",
+      "cryogen": "NITROGEN",
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "nominal_defocus_max": 2000.0,
+      "nominal_defocus_min": 500.0,
+      "nominal_magnification": 105000,
+      "specimen_holder_model": "FEI TITAN KRIOS AUTOGRID HOLDER",
+      "specimen_id": "1"
+    }
+  ],
+  "em_particle_selection": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles_selected": 110730
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.1"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "EPU"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1",
+      "name": "Gctf",
+      "version": "1.06"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "7",
+      "name": "Coot",
+      "version": "0.9.2"
+    },
+    {
+      "category": "OTHER",
+      "id": "8"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "9",
+      "name": "REFMAC",
+      "version": "refmac5"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "REFMAC"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 0.95,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 277.15,
+      "cryogen_name": "ETHANE",
+      "humidity": 76.0,
+      "id": "1",
+      "instrument": "LEICA PLUNGER",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "7OU2"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_3d_fitting_list",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2022-01-12T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2022-10-26T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2024-07-17T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_CSD",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_volume",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_first",
+      "ordinal": 6,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_last",
+      "ordinal": 7,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_DOI",
+      "ordinal": 8,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 9,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 10,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.year",
+      "ordinal": 11,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.identifier_ORCID",
+      "ordinal": 12,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.name",
+      "ordinal": 13,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.accession_code",
+      "ordinal": 14,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.initial_refinement_model_id",
+      "ordinal": 15,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.source_name",
+      "ordinal": 16,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_3d_fitting_list.type",
+      "ordinal": 17,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 18,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "European Union",
+      "funding_organization": "Marie Sklodowska-Curie Actions, FragNET ITN",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-13073",
+      "db_name": "EMDB",
+      "details": "The structure of MutS bound to two molecules of ADP"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2021-06-11T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "1E3M",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-27T05:49:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.18,
+      "atom_inclusion_all_atoms": 0.933,
+      "atom_inclusion_backbone": 0.988,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 5.62,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 6.83,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 4.64,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 6.48,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 7.77,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 3.79,
+      "contour_level_primary_map": 0.0665,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2021-06-11T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2022-01-12T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2024-07-17T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-13073"
+    ],
+    "entity_ids": [
+      "1",
+      "2"
+    ],
+    "entry_id": "7OU2",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 35013597,
+    "rcsb_id": "7OU2"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 10798,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 1371,
+    "deposited_nonpolymer_entity_instance_count": 2,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 1718,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 347,
+    "disulfide_bond_count": 0,
+    "entity_count": 2,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 193.17,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.43,
+    "nonpolymer_molecular_weight_minimum": 0.43,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 96.16,
+    "polymer_molecular_weight_minimum": 96.16,
+    "polymer_monomer_count_maximum": 859,
+    "polymer_monomer_count_minimum": 859,
+    "resolution_combined": [
+      4.8
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "COOT",
+      "EPU",
+      "GCTF",
+      "REFMAC",
+      "RELION"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-13073",
+      "link": "https://www.emdataresource.org/EMD-13073",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Nat.Struct.Mol.Biol.",
+    "journal_id_ISSN": "1545-9985",
+    "journal_volume": "29",
+    "page_first": "59",
+    "page_last": "66",
+    "pdbx_database_id_DOI": "10.1038/s41594-021-00707-1",
+    "pdbx_database_id_PubMed": 35013597,
+    "rcsb_ORCID_identifiers": [
+      "0000-0003-2163-6051",
+      "0000-0002-6753-909X",
+      "?",
+      "0000-0002-4205-1338"
+    ],
+    "rcsb_authors": [
+      "Borsellini, A.",
+      "Kunetsky, V.",
+      "Friedhoff, P.",
+      "Lamers, M.H."
+    ],
+    "rcsb_journal_abbrev": "Nat Struct Mol Biol",
+    "title": "Cryogenic electron microscopy structures reveal how ATP and DNA binding in MutS coordinates sequential steps of DNA mismatch repair.",
+    "year": 2022
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "The structure of MutS bound to two molecules of ADP"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "DNA BINDING PROTEIN",
+    "text": "DNA mismatch repair protein, DNA BINDING PROTEIN"
+  },
+  "rcsb_id": "7OU2"
+}

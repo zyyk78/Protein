@@ -1,0 +1,568 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0003-3002-3695",
+      "name": "Mueller, A.U.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0002-2311-003X",
+      "name": "Chen, J.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "identifier_ORCID": "0000-0002-8241-3153",
+      "name": "Darst, S.A.",
+      "pdbx_ordinal": 3
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+      "journal_id_ASTM": "PNASA6",
+      "journal_id_CSD": "0040",
+      "journal_id_ISSN": "1091-6490",
+      "journal_volume": "120",
+      "page_first": "e2220874120",
+      "page_last": "e2220874120",
+      "pdbx_database_id_DOI": "10.1073/pnas.2220874120",
+      "pdbx_database_id_PubMed": 36972428,
+      "rcsb_authors": [
+        "Mueller, A.U.",
+        "Chen, J.",
+        "Wu, M.",
+        "Chiu, C.",
+        "Nixon, B.T.",
+        "Campbell, E.A.",
+        "Darst, S.A."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+      "title": "A general mechanism for transcription bubble nucleation in bacteria.",
+      "year": 2023
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "8F1I",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb8f1i/pdb",
+      "pdbx_database_accession": "pdb_00008f1i"
+    },
+    {
+      "database_code": "D_1000269846",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-28797",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "details": "Particle number and FSC resolution estimate of the full map provided",
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 602287,
+      "resolution": 3.0,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "id": "1",
+      "name": "EsN-dhsU36mm1",
+      "parent_id": 0,
+      "source": "MULTIPLE SOURCES",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "average_exposure_time": 2.0,
+      "avg_electron_dose_per_image": 51.0,
+      "details": "dose-fractionation, 0.05 seconds/frame (=40 frames total)",
+      "film_or_detector_model": "GATAN K3 (6k x 4k)",
+      "id": "1",
+      "imaging_id": "1",
+      "num_real_images": 12294
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_defocus_max": 2500.0,
+      "nominal_defocus_min": 1000.0,
+      "specimen_id": "1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "Leginon"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "id": "7"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "id": "8"
+    },
+    {
+      "category": "OTHER",
+      "id": "9"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "details": "NU refinement (legacy)",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "v2.15"
+    },
+    {
+      "category": "VOLUME SELECTION",
+      "id": "14",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "id": "15",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MOLECULAR REPLACEMENT",
+      "id": "16",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "LATTICE DISTORTION CORRECTION",
+      "id": "17",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SYMMETRY DETERMINATION",
+      "id": "18",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "CRYSTALLOGRAPHY MERGING",
+      "id": "19",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_specimen": [
+    {
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 295.0,
+      "cryogen_name": "ETHANE",
+      "humidity": 100.0,
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "8F1I"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2023-04-05T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2024-06-19T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "R35 GM118130",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "other EM volume",
+      "db_id": "EMD-28792",
+      "db_name": "EMDB",
+      "details": "full map"
+    },
+    {
+      "content_type": "other EM volume",
+      "db_id": "EMD-28794",
+      "db_name": "EMDB",
+      "details": "local map"
+    },
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-28797",
+      "db_name": "EMDB"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2022-11-05T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-24T13:17:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.485,
+      "atom_inclusion_all_atoms": 0.666,
+      "atom_inclusion_backbone": 0.725,
+      "contour_level_primary_map": 6.0,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.32,
+      "bonds_RMSZ": 0.13,
+      "clashscore": 5.6,
+      "num_H_reduce": 30178,
+      "num_angles_RMSZ": 42682,
+      "num_bonds_RMSZ": 31304,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 0.89
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2022-11-05T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2023-04-05T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2024-06-19T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-28797"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "entry_id": "8F1I",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "8",
+      "9"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "pubmed_id": 36972428,
+    "rcsb_id": "8F1I",
+    "related_emdb_ids": [
+      "EMD-28792",
+      "EMD-28794"
+    ]
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 5,
+    "deposited_atom_count": 30670,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 3769,
+    "deposited_nonpolymer_entity_instance_count": 3,
+    "deposited_polymer_entity_instance_count": 10,
+    "deposited_polymer_monomer_count": 4145,
+    "deposited_solvent_atom_count": 8,
+    "deposited_unmodeled_polymer_monomer_count": 376,
+    "disulfide_bond_count": 0,
+    "entity_count": 10,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 11,
+    "molecular_weight": 491.09,
+    "na_polymer_entity_types": "Other",
+    "ndb_struct_conf_na_feature_combined": [
+      "b-form double helix",
+      "double helix"
+    ],
+    "nonpolymer_bound_components": [
+      "MG",
+      "ZN"
+    ],
+    "nonpolymer_entity_count": 2,
+    "nonpolymer_molecular_weight_maximum": 0.07,
+    "nonpolymer_molecular_weight_minimum": 0.02,
+    "polymer_composition": "protein/NA",
+    "polymer_entity_count": 7,
+    "polymer_entity_count_DNA": 2,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 2,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 5,
+    "polymer_entity_taxonomy_count": 7,
+    "polymer_molecular_weight_maximum": 158.11,
+    "polymer_molecular_weight_minimum": 10.25,
+    "polymer_monomer_count_maximum": 1430,
+    "polymer_monomer_count_minimum": 36,
+    "resolution_combined": [
+      3.0
+    ],
+    "selected_polymer_entity_types": "Protein/NA",
+    "software_programs_combined": [
+      "CRYOSPARC",
+      "LEGINON"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "8F1I",
+      "link": "https://nakb.org/atlas=8F1I",
+      "type": "NAKB"
+    },
+    {
+      "id": "EMD-28797",
+      "link": "https://www.emdataresource.org/EMD-28797",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+    "journal_id_ASTM": "PNASA6",
+    "journal_id_CSD": "0040",
+    "journal_id_ISSN": "1091-6490",
+    "journal_volume": "120",
+    "page_first": "e2220874120",
+    "page_last": "e2220874120",
+    "pdbx_database_id_DOI": "10.1073/pnas.2220874120",
+    "pdbx_database_id_PubMed": 36972428,
+    "rcsb_ORCID_identifiers": [
+      "0000-0003-3002-3695",
+      "0000-0002-2311-003X",
+      "0000-0002-2248-9383",
+      "?",
+      "0000-0002-3568-5703",
+      "0000-0002-1332-128X",
+      "0000-0002-8241-3153"
+    ],
+    "rcsb_authors": [
+      "Mueller, A.U.",
+      "Chen, J.",
+      "Wu, M.",
+      "Chiu, C.",
+      "Nixon, B.T.",
+      "Campbell, E.A.",
+      "Darst, S.A."
+    ],
+    "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+    "title": "A general mechanism for transcription bubble nucleation in bacteria.",
+    "year": 2023
+  },
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.002,
+      "number": 31304,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.478,
+      "number": 42682,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 15.532,
+      "number": 12118,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.041,
+      "number": 4894,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.004,
+      "number": 5264,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_plane_restr"
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "SigN RNA polymerase early-melted intermediate bound to mismatch fragment dhsU36mm1 (-12T)"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSCRIPTION/DNA",
+    "text": "promoter-bound, initiation, DNA melting, transcription bubble nucleation, TRANSCRIPTION, TRANSCRIPTION-DNA complex"
+  },
+  "rcsb_id": "8F1I"
+}

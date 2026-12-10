@@ -1,0 +1,126 @@
+{
+  "source": "KEGG + AlphaFold Protein Structure Database",
+  "renderer": "3Dmol.js 2x, Chrome headless, ImageMagick WebP",
+  "cards": [
+    {
+      "id": 344,
+      "symbol": "lacZ",
+      "uniprot": "P00722",
+      "entry": "AF-P00722-F1",
+      "version": 6,
+      "plddt": 97.88,
+      "length": 1024,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P00722-F1"
+    },
+    {
+      "id": 3404,
+      "symbol": "envZ",
+      "uniprot": "P0AEJ4",
+      "entry": "AF-P0AEJ4-F1",
+      "version": 6,
+      "plddt": 81.31,
+      "length": 450,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0AEJ4-F1"
+    },
+    {
+      "id": 1882,
+      "symbol": "cheY",
+      "uniprot": "P0AE67",
+      "entry": "AF-P0AE67-F1",
+      "version": 6,
+      "plddt": 97,
+      "length": 129,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0AE67-F1"
+    },
+    {
+      "id": 1888,
+      "symbol": "cheA",
+      "uniprot": "P07363",
+      "entry": "AF-P07363-F1",
+      "version": 6,
+      "plddt": 81.19,
+      "length": 654,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P07363-F1"
+    },
+    {
+      "id": 3405,
+      "symbol": "ompR",
+      "uniprot": "P0AA16",
+      "entry": "AF-P0AA16-F1",
+      "version": 6,
+      "plddt": 86.12,
+      "length": 239,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0AA16-F1"
+    },
+    {
+      "id": 3357,
+      "symbol": "crp",
+      "uniprot": "P0ACJ8",
+      "entry": "AF-P0ACJ8-F1",
+      "version": 6,
+      "plddt": 94.06,
+      "length": 210,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0ACJ8-F1"
+    },
+    {
+      "id": 14,
+      "symbol": "dnaK",
+      "uniprot": "P0A6Y8",
+      "entry": "AF-P0A6Y8-F1",
+      "version": 6,
+      "plddt": 92.25,
+      "length": 638,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0A6Y8-F1"
+    },
+    {
+      "id": 3734,
+      "symbol": "atpA",
+      "uniprot": "P0ABB0",
+      "entry": "AF-P0ABB0-F1",
+      "version": 6,
+      "plddt": 92.56,
+      "length": 513,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0ABB0-F1"
+    },
+    {
+      "id": 1779,
+      "symbol": "gapA",
+      "uniprot": "P0A9B2",
+      "entry": "AF-P0A9B2-F1",
+      "version": 6,
+      "plddt": 98.31,
+      "length": 331,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0A9B2-F1"
+    },
+    {
+      "id": 98,
+      "symbol": "secA",
+      "uniprot": "P10408",
+      "entry": "AF-P10408-F1",
+      "version": 6,
+      "plddt": 85.94,
+      "length": 901,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P10408-F1"
+    },
+    {
+      "id": 723,
+      "symbol": "sdhA",
+      "uniprot": "P0AC41",
+      "entry": "AF-P0AC41-F1",
+      "version": 6,
+      "plddt": 96.69,
+      "length": 588,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0AC41-F1"
+    },
+    {
+      "id": 720,
+      "symbol": "gltA",
+      "uniprot": "P0ABH7",
+      "entry": "AF-P0ABH7-F1",
+      "version": 6,
+      "plddt": 94.19,
+      "length": 427,
+      "reel": "https://alphafold.ebi.ac.uk/entry/AF-P0ABH7-F1"
+    }
+  ]
+}

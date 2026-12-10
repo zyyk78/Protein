@@ -1,0 +1,505 @@
+{
+  "audit_author": [
+    {
+      "name": "Skarzynski, T.",
+      "pdbx_ordinal": 1
+    }
+  ],
+  "cell": {
+    "Z_PDB": 6,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 120.0,
+    "length_a": 110.66,
+    "length_b": 110.66,
+    "length_c": 67.55
+  },
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Structure",
+      "journal_id_ASTM": "STRUE6",
+      "journal_id_CSD": "2005",
+      "journal_id_ISSN": "0969-2126",
+      "journal_volume": "4",
+      "page_first": "1465",
+      "page_last": "1474",
+      "pdbx_database_id_DOI": "10.1016/S0969-2126(96)00153-0",
+      "pdbx_database_id_PubMed": 8994972,
+      "rcsb_authors": [
+        "Skarzynski, T.",
+        "Mistry, A.",
+        "Wonacott, A.",
+        "Hutchinson, S.E.",
+        "Kelly, V.A.",
+        "Duncan, K."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Structure",
+      "title": "Structure of UDP-N-acetylglucosamine enolpyruvyl transferase, an enzyme essential for the synthesis of bacterial peptidoglycan, complexed with substrate UDP-N-acetylglucosamine and the drug fosfomycin.",
+      "year": 1996
+    },
+    {
+      "country": "US",
+      "id": "1",
+      "journal_abbrev": "J.Bacteriol.",
+      "journal_id_ASTM": "JOBAAY",
+      "journal_id_CSD": "0767",
+      "journal_id_ISSN": "0021-9193",
+      "journal_volume": "174",
+      "page_first": "5748",
+      "rcsb_authors": [
+        "Marquardt, J.L.",
+        "Siegele, D.A.",
+        "Kolter, R.",
+        "Walsh, C.T."
+      ],
+      "rcsb_is_primary": "N",
+      "rcsb_journal_abbrev": "J Bacteriol",
+      "title": "Cloning and Sequencing of Escherichia Coli Murz and Purification of its Product, a Udp-N-Acetylglucosamine Enolpyruvyl Transferase",
+      "year": 1992
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "1UAE",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb1uae/pdb",
+      "pdbx_database_accession": "pdb_00001uae"
+    },
+    {
+      "database_code": "D_1000176900",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "IMAGE PLATE",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "1994-12-09T00:00:00.000+00:00",
+      "type": "MARRESEARCH"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "PX9.6",
+      "pdbx_synchrotron_site": "SRS",
+      "pdbx_wavelength": "0.87",
+      "source": "SYNCHROTRON",
+      "type": "SRS BEAMLINE PX9.6"
+    }
+  ],
+  "entry": {
+    "id": "1UAE"
+  },
+  "exptl": [
+    {
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.66,
+      "density_percent_sol": 55.0,
+      "id": "1"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Non-polymer description",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "1997-09-04T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-03-24T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2011-09-28T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2024-02-14T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.process_site",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_asym_id",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_comp_id",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_seq_id",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_database_status": {
+    "pdb_format_compatible": "Y",
+    "process_site": "BNL",
+    "recvd_initial_deposition_date": "1996-09-30T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,mogul,buster-report,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-05T04:49:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 2.01,
+      "bonds_RMSZ": 1.31,
+      "clashscore": 4.98,
+      "num_H_reduce": 3243,
+      "num_angles_RMSZ": 4303,
+      "num_bonds_RMSZ": 3177,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 5.44
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "1996-09-30T00:00:00.000+00:00",
+    "has_released_experimental_data": "N",
+    "initial_release_date": "1997-09-04T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2024-02-14T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "entry_id": "1UAE",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2",
+      "3"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 8994972,
+    "rcsb_id": "1UAE"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 2,
+    "deposited_atom_count": 3602,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 418,
+    "deposited_nonpolymer_entity_instance_count": 2,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 419,
+    "deposited_solvent_atom_count": 422,
+    "deposited_unmodeled_polymer_monomer_count": 1,
+    "diffrn_radiation_wavelength_maximum": 0.87,
+    "diffrn_radiation_wavelength_minimum": 0.87,
+    "disulfide_bond_count": 0,
+    "entity_count": 4,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 45.62,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 2,
+    "nonpolymer_molecular_weight_maximum": 0.61,
+    "nonpolymer_molecular_weight_minimum": 0.14,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 44.87,
+    "polymer_molecular_weight_minimum": 44.87,
+    "polymer_monomer_count_maximum": 419,
+    "polymer_monomer_count_minimum": 419,
+    "resolution_combined": [
+      1.8
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "MOSFLM",
+      "X-PLOR"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "From refinement resolution cutoff",
+      "value": 1.8
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Structure",
+    "journal_id_ASTM": "STRUE6",
+    "journal_id_CSD": "2005",
+    "journal_id_ISSN": "0969-2126",
+    "journal_volume": "4",
+    "page_first": "1465",
+    "page_last": "1474",
+    "pdbx_database_id_DOI": "10.1016/S0969-2126(96)00153-0",
+    "pdbx_database_id_PubMed": 8994972,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Skarzynski, T.",
+      "Mistry, A.",
+      "Wonacott, A.",
+      "Hutchinson, S.E.",
+      "Kelly, V.A.",
+      "Duncan, K."
+    ],
+    "rcsb_journal_abbrev": "Structure",
+    "title": "Structure of UDP-N-acetylglucosamine enolpyruvyl transferase, an enzyme essential for the synthesis of bacterial peptidoglycan, complexed with substrate UDP-N-acetylglucosamine and the drug fosfomycin.",
+    "year": 1996
+  },
+  "refine": [
+    {
+      "B_iso_mean": 21.19,
+      "ls_R_factor_R_work": 0.185,
+      "ls_R_factor_obs": 0.185,
+      "ls_d_res_high": 1.8,
+      "ls_d_res_low": 6.0,
+      "ls_number_reflns_obs": 40374,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_sigma_F": 0.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 1.8,
+      "d_res_low": 6.0,
+      "number_atoms_solvent": 422,
+      "number_atoms_total": 3602,
+      "pdbx_number_atoms_ligand": 47,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 3133,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "reflns": [
+    {
+      "number_obs": 41471,
+      "observed_criterion_sigma_I": 0.0,
+      "pdbx_Rmerge_I_obs": 0.08,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 1.8,
+      "percent_possible_obs": 95.0
+    }
+  ],
+  "software": [
+    {
+      "classification": "model building",
+      "name": "X-PLOR",
+      "pdbx_ordinal": 1,
+      "version": "3.1"
+    },
+    {
+      "classification": "refinement",
+      "name": "X-PLOR",
+      "pdbx_ordinal": 2,
+      "version": "3.1"
+    },
+    {
+      "classification": "data reduction",
+      "name": "MOSFLM",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "phasing",
+      "name": "X-PLOR",
+      "pdbx_ordinal": 4,
+      "version": "3.1"
+    }
+  ],
+  "struct": {
+    "title": "STRUCTURE OF UDP-N-ACETYLGLUCOSAMINE ENOLPYRUVYL TRANSFERASE"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "PEPTIDOGLYCAN, TRANSFERASE, UDP-N-ACETYLGLUCOSAMINE, FOSFOMYCIN"
+  },
+  "symmetry": {
+    "Int_Tables_number": 150,
+    "space_group_name_H_M": "P 3 2 1"
+  },
+  "rcsb_id": "1UAE"
+}

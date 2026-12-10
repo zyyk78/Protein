@@ -1,0 +1,529 @@
+{
+  "audit_author": [
+    {
+      "name": "Abe, Y.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Katayama, T.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Ueda, T.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "RIKEN Structural Genomics/Proteomics Initiative (RSGI)",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "citation": [
+    {
+      "id": "primary",
+      "journal_abbrev": "To be Published",
+      "journal_id_CSD": "0353",
+      "rcsb_authors": [
+        "Abe, Y.",
+        "Jo, T.",
+        "Matsuda, Y.",
+        "Matsunaga, C.",
+        "Katayama, T.",
+        "Ueda, T."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "To be published",
+      "title": "Structure and Function of DnaA N-Terminal Domains: Specific  Sites and Mechanisms in Inter-DnaA Interaction and in DnaB Helicase Loading on oriC"
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2E0G",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2e0g/pdb",
+      "pdbx_database_accession": "pdb_00002e0g"
+    },
+    {
+      "database_code": "RCSB026070",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000026070",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "10027",
+      "database_id": "BMRB",
+      "pdbx_DOI": "10.13018/BMR10027"
+    }
+  ],
+  "entry": {
+    "id": "2E0G"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_SG_project": [
+    {
+      "full_name_of_center": "RIKEN Structural Genomics/Proteomics Initiative",
+      "id": 1,
+      "initial_of_center": "RSGI",
+      "project_name": "NPPSFA, National Project on Protein Structural and Functional Analyses"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2007-05-01T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-04-30T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2020-02-26T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2023-06-14T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2024-05-15T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.status_code_cs",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.status_code_nmr_data",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 5,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "10027",
+      "db_name": "BMRB",
+      "details": "chemical shift assignment"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "Y",
+    "deposit_site": "PDBJ",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBJ",
+    "recvd_initial_deposition_date": "2006-10-07T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_cs": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "structures with the lowest energy",
+    "conformers_calculated_total_number": 200,
+    "conformers_submitted_total_number": 25
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "2",
+      "type": "3D_13C-separated_NOESY"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "pH": "6.5",
+      "pressure": "AMBIENT",
+      "temperature": "298",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "torsion angle dynamics",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "closest to the average"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "0.8mM DnaA N-terminal domain U-15N, 13C, 50mM phospate buffer (pH6.5), 20mM EDTA, 40mM KCl, 2mM DTT, 10% sucrose; 90% H2O, 10% D2O",
+      "solution_id": "1",
+      "solvent_system": "90% H2O/10% D2O"
+    },
+    {
+      "contents": "0.8mM DnaA N-terminal domain U-13C, 50mM phospate buffer (pH6.5), 20mM EDTA, 40mM KCl, 2mM DTT, 10% sucrose; 100% D2O",
+      "solution_id": "2",
+      "solvent_system": "100% D2O"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "P.GUNTERT ET AL.",
+      "classification": "refinement",
+      "name": "CYANA",
+      "ordinal": 1,
+      "version": "2.1"
+    },
+    {
+      "classification": "structure solution",
+      "name": "CYANA",
+      "ordinal": 2,
+      "version": "2.1"
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 600.0,
+      "manufacturer": "Varian",
+      "model": "INOVA",
+      "spectrometer_id": "1"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,restraintsanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-06T19:31:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.65,
+      "bonds_RMSZ": 0.24,
+      "clashscore": 23.22,
+      "clashscore_full_length": 21.04,
+      "num_H_reduce": 20800,
+      "num_angles_RMSZ": 29375,
+      "num_bonds_RMSZ": 21450,
+      "percent_ramachandran_outliers": 2.15,
+      "percent_ramachandran_outliers_full_length": 2.25,
+      "percent_rotamer_outliers": 30.07,
+      "percent_rotamer_outliers_full_length": 30.46
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "chemical_shift_completeness": 89.88,
+      "chemical_shift_completeness_full_length": 88.71,
+      "cyrange_number_of_domains": 2,
+      "exp_method": "nmr",
+      "medoid_model": 2,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 5,
+      "nmrclust_number_of_models": 25,
+      "nmrclust_number_of_outliers": 1,
+      "nmrclust_representative_model": 12
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2006-10-07T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2007-05-01T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 5,
+    "revision_date": "2024-05-15T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "2E0G",
+    "model_ids": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      2,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "rcsb_id": "2E0G"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 839,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 830,
+    "deposited_model_count": 25,
+    "deposited_modeled_polymer_monomer_count": 107,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 107,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 11.92,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 11.92,
+    "polymer_molecular_weight_minimum": 11.92,
+    "polymer_monomer_count_maximum": 107,
+    "polymer_monomer_count_minimum": 107,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CYANA"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "10027",
+      "link": "https://bmrb.io/data_library/generate_summary.php?bmrbId=10027",
+      "type": "BMRB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "id": "primary",
+    "journal_abbrev": "To be Published",
+    "journal_id_CSD": "0353",
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Abe, Y.",
+      "Jo, T.",
+      "Matsuda, Y.",
+      "Matsunaga, C.",
+      "Katayama, T.",
+      "Ueda, T."
+    ],
+    "rcsb_journal_abbrev": "To be published",
+    "title": "Structure and Function of DnaA N-Terminal Domains: Specific  Sites and Mechanisms in Inter-DnaA Interaction and in DnaB Helicase Loading on oriC"
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "DnaA N-terminal domain"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "REPLICATION",
+    "text": "domain structure, Structural Genomics, NPPSFA, National Project on Protein Structural and Functional Analyses, RIKEN Structural Genomics/Proteomics Initiative, RSGI, REPLICATION"
+  },
+  "rcsb_id": "2E0G"
+}

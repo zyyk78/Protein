@@ -1,0 +1,412 @@
+{
+  "audit_author": [
+    {
+      "name": "Clore, G.M.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Wang, G.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "EMBO J.",
+      "journal_id_ASTM": "EMJODG",
+      "journal_id_CSD": "0897",
+      "journal_id_ISSN": "0261-4189",
+      "journal_volume": "19",
+      "page_first": "5635",
+      "page_last": "5649",
+      "pdbx_database_id_DOI": "10.1093/emboj/19.21.5635",
+      "pdbx_database_id_PubMed": 11060015,
+      "rcsb_authors": [
+        "Wang, G.",
+        "Louis, J.M.",
+        "Sondej, M.",
+        "Seok, Y.J.",
+        "Peterkofsky, A.",
+        "Clore, G.M."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "EMBO J",
+      "title": "Solution structure of the phosphoryl transfer complex between the signal transducing proteins HPr and IIA(glucose) of the Escherichia coli phosphoenolpyruvate:sugar phosphotransferase system.",
+      "year": 2000
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "1GGR",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb1ggr/pdb",
+      "pdbx_database_accession": "pdb_00001ggr"
+    },
+    {
+      "database_code": "RCSB001499",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000001499",
+      "database_id": "WWPDB"
+    }
+  ],
+  "entry": {
+    "id": "1GGR"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2000-11-15T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-04-26T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2022-02-23T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2023-12-27T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "3EZA",
+      "db_name": "PDB"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2000-09-18T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_nmr_details": {
+    "text": "THE FOLLOWING EXPERIMENTS WERE CONDUCTED: (1) TRIPLE RESONANCE FOR ASSIGNMENT OF PROTEIN; (2) QUANTITATIVE J CORRELATION FOR COUPLING CONSTANTS; (3) 3D AND 4D HETERONUCLEAR SEPARATED AND FILTERED NOE EXPERIMENTS; (4) IPAP EXPERIMENTS FOR DIPOLAR COUPLINGS. DIPOLAR COUPLINGS WERE MEASURED IN A NEMATIC PHASE OF A COLLOIDAL SUSPENSION OF TMV (CLORE ET AL. 1998 J.AM.CHEM.SOC. 120, 105-106)."
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "REGULARIZED MEAN STRUCTURES",
+    "conformers_calculated_total_number": 30,
+    "conformers_submitted_total_number": 3
+  },
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "ionic_strength": "10 mM SODIUM PHOSPHATE",
+      "pH": "7.1",
+      "temperature": "308",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "details": "THE STRUCTURES WERE CALCULATED BY RIGID BODY MINIMIZATION (CLORE (2000) PROC.NATL.ACAD. SCI. 97, 9021-9025; BEWLEY AND CLORE (2000) J.AM.CHEM.SOC. 122, 6009-6016) FOLLOWED BY CONSTRAINED/RESTRAINED SIMULATED ANNEALING TO REFINE THE INTERFACIAL SIDECHAIN POSITIONS AND FINE TUNE THE RELATIVE ORIENTATION OF THE TWO PROTEINS (WANG ET AL. (2000) EMBO J. IN PRESS). THE TARGET FUNCTIONS COMPRISES TERMS FOR THE NOE RESTRAINTS, THE DIPOLAR COUPLING RESTRAINTS (CLORE ET AL. J.MAGN.RESON. 131, 159-162 (1998); J.MAGN.RESON. 133, 216-221(1998)), THE RADIUS OF GYRATION (KUSZEWSKI ET AL. (1999), AND A QUARTIC VAN DER WAALS REPULSION TERM (NILGES ET AL. (1988) FEBS LETT. 229, 129-136). THE STARTING COORDINATES COME FROM THE X-RAY STRUCTURES (WITH PROTONS ADDED) OF E. COLI HPR (1POH, JIA ET AL. (1993) J.BIOL.CHEM. 268, 22940-22501; RESOLUTION 1.5 A) AND IIAGLC (MOLECULE 2 OF 2F3G, FEESE ET AL. BIOCHEMISTRY 36, 16087-16096; RESOLUTION 2.0 A) IN SEVERAL DIFFERENT ORIENTATIONS WITH THE CA-CA DISTANCE BETWEEN THE ACTIVE SITE HISTIDINES RANGING FROM 28 TO 95 A, INCLUDING ORIENTATIONS WHERE THE TWO ACTIVE SITE HISTIDINES ARE NOT OPPOSED AND WHERE HPR IS DIRECTED TOWARDS THE FACE OF IIAGLC OPPOSITE TO THE IIAGLC ACTIVE SITE. ONLY THE INTERFACIAL SIDECHAINS ARE ALLOWED TO ALTER THEIR CONFORMATION; THE BACKBONE AND NON-INTERFACIAL SIDECHAINS OF ONE MOLECULE (IIAGLC) ARE HELD COMPLETELY FIXED; THE SECOND MOLECULE (HPR) CAN ROTATE AND TRANSLATE BUT THE RELATIVE COORDINATES OF ITS BACKBONE AND NON-INTERFACIAL SIDECHAINS ARE HELD FIXED.\n\nIN THIS ENTRY THE LAST COLUMN REPRESENTS THE AVERAGE RMS\nDIFFERENCE BETWEEN THE INDIVIDUAL SIMULATED ANNEALING\nSTRUCTURES AND THE MEAN COORDINATE POSITIONS. IT IS\nIMPORTANT TO NOTE THAT THE VALUES GIVEN FOR THE BACKBONE\nATOMS AND NON-INTERFACIAL SIDECHAINS PROVIDE ONLY A\nMEASURE OF THE PRECISION WITH WHICH THE RELATIVE\nOF THE TWO PROTEINS HAVE BEEN DETERMINED AND DOES\nNOT TAKE INTO ACCOUNT THE ERRORS IN THE X-RAY COORDINATES\nOF HPR AND IIAGLC.\n\nTHREE SETS OF COORDINATES ARE GIVEN:\n\nMODEL 1: RESTRAINED MINIMIZED MEAN\nCOORDINATES OF THE UNPHOSPHORYLATED HPR-IIAGLC COMPLEX\nSOLVED ON THE BASIS OF 82 INTERMOLECULAR DISTANCE\nRESTRAINTS (74 NOE DERIVED INTERPROTON DISTANCE\nAND 8 AMBIGUOUS INTERMOLECULAR SALT BRIDGE RESTRAINTS),\n12 INTRAMOLECULAR INTERPROTON DISTANCE RESTRAINTS\n(RELATED SPECIFICALLY TO NOES INVOLVING RESIDUES\n315 AND 317 OF HPR), 61 NMR DERIVED SIDECHAIN TORSION\nANGLE RESTRAINTS, AND 195 1DNH DIPOLAR COUPLINGS\n(118 FOR IIAGLC AND 77 FOR HPR). CROSS-VALIDATION\nWAS USED FOR THE DIPOLAR COUPLINGS (CLORE AND GARRETT\n(1999) J. AM. CHEM. SOC. 121, 9008-9012).\n\nMODEL 2: RESTRAINED MINIMIZED MEAN COORDINATES FOR THE\nMODEL OF THE DISSOCIATIVE PHOSPHORYL TRANSITION STATE\nHPR-IIAGLC COMPLEX. EXPERIMENTAL RESTRAINTS ARE\nTO THOSE USED FOR MODEL 1, EXCEPT THAT ONE\nINTRAMOLECULAR INTERPROTON DISTANCE RESTRAINT\nINVOLVING HIS15 WAS REMOVED TO PERMIT A TRANSITION STATE\nTO FORM. IN ADDITION, COVALENT GEOMETRY RESTRAINTS\nARE INCLUDED RELATING TO THE TRIGONAL BIPYRAMIDAL\nAT THE PHOSPHORUS. NO DISTANCE RESTRAINT IS INCLUDED\nFOR THE N-P BOND LENGTHS. THE CA-CA DISTANCE BETWEEN\nHIS315 (HPR) and HIS90 (IIAGLC) REMAINS UNCHANGED FROM\nMODEL 1, BUT THE ND1-NE2 DISTANCE BETWEEN HIS315 AND\nHIS90 IS REDUCED TO 6 A, WITH ESSENTIALLY IDEALIZED\nGEOMETRY OF THE PHOSPHORYL TRANSITION STATE.\nTHE ND1-NE2 DISTANCE CORRESPONDS TO A DISSOCIATIVE\nTRANSITION STATE. THE RMS DIFFERENCE BETWEEN THE MEAN\nSTRUCTURES OF THE UNPHOSPHORYLATED COMPLEX (MODEL 1)\nAND THE TRANSITION STATE COMPLEX IS 0.03 A FOR THE\nBACKBONE ATOMS AND 0.2 A FOR THE INTERFACIAL\nSIDECHAINS (EXCLUDING HIS315 AND HIS90).\n\nMODEL 3: RESTRAINED MINIMIZED MEAN COORDINATES FOR THE\nMODEL OF THE ASSOCIATIVE PHOSPHORYL TRANSITION STATE\nHPR-IIAGLC COMPLEX. MODEL 3 IS DERIVED FROM MODEL 2\nBY CONSTRAINED/RESTRAINED MINIMIZATION IN WHICH\nTHE COORDINATES OF ALL BACKBONE ATOMS, WITH THE\nOF RESIDUES 313-317 OF HPR AND RESIDUES 89-91 OF IIAGLC,\nAND ALL NON-INTERFACIAL SIDECHAINS ARE HELD COMPLETELY\nFIXED, AND IN WHICH THE N-P DISTANCES ARE RESTRAINED\nTO CA. 2 A, CORRESPONDING TO AN SN2 ASSOCIATIVE\nTRANSITION STATE.\n\nHPR-IIAGLC COMPLEX\nDEVIATIONS FROM IDEALIZED GEOMETRY:\nBONDS 0.014 A, ANGLES 1.74 A, IMPROPER TORSIONS 1.66 A\nRMS DEVIATIONS FROM NOE DISTANCE RESTRAINTS: 0.057 A\nRMS DEVIATIONS FROM SIDECHAIN TORSION ANGLE RESTRAINTS:\n    0.16 DEG.\nDIPOLAR COUPLING R-FACTORS (CLORE AND GARRETT (1999)\n    J. AM. CHEM. SOC. 121, 9008-9012):\n    16.9% FOR HPR and 15.2% FOR IIAGLC\n(NOTE ONLY ONE ALIGNMENT TENSOR IS USED FOR BOTH HPR\nAND IIAGLC; FOR REFERENCE THE DIPOLAR COUPLING R-FACTORS\nFOR THE FREE X-RAY STRUCTURES OF HPR AND IIAGLC\n(USING INDIVIDUAL ALIGNMENT TENSORS FOR THE TWO PROTEINS)\nARE 16.7% and 15.0%, RESPECTIVELY).",
+      "method": "RIGID BODY MINIMIZATION AND CONSTRAINED/RESTRAINED SIMULATED ANNEALING",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "Brunger",
+      "classification": "refinement",
+      "name": "X-PLOR",
+      "ordinal": 1,
+      "version": "NIH"
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 500.0,
+      "manufacturer": "Bruker",
+      "model": "DMX500",
+      "spectrometer_id": "1"
+    },
+    {
+      "field_strength": 600.0,
+      "manufacturer": "Bruker",
+      "model": "DMX600",
+      "spectrometer_id": "2"
+    },
+    {
+      "field_strength": 750.0,
+      "manufacturer": "Bruker",
+      "model": "DRX750",
+      "spectrometer_id": "3"
+    },
+    {
+      "field_strength": 800.0,
+      "manufacturer": "Bruker",
+      "model": "DRX800",
+      "spectrometer_id": "4"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "mogul,molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-01T10:39:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.53,
+      "bonds_RMSZ": 1.52,
+      "clashscore": 13.22,
+      "clashscore_full_length": 13.22,
+      "num_H_reduce": 5482,
+      "num_angles_RMSZ": 7281,
+      "num_bonds_RMSZ": 5388,
+      "percent_ramachandran_outliers": 0.14,
+      "percent_ramachandran_outliers_full_length": 0.14,
+      "percent_rotamer_outliers": 14.91,
+      "percent_rotamer_outliers_full_length": 14.91
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "cyrange_number_of_domains": 1,
+      "exp_method": "nmr",
+      "medoid_model": 2,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 1,
+      "nmrclust_number_of_models": 3,
+      "nmrclust_number_of_outliers": 0,
+      "nmrclust_representative_model": 2
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2000-09-18T00:00:00.000+00:00",
+    "has_released_experimental_data": "N",
+    "initial_release_date": "2000-11-15T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2023-12-27T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "1GGR",
+    "model_ids": [
+      1,
+      2,
+      3
+    ],
+    "non_polymer_entity_ids": [
+      "3"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "pubmed_id": 11060015,
+    "rcsb_id": "1GGR"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 1778,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 1817,
+    "deposited_model_count": 3,
+    "deposited_modeled_polymer_monomer_count": 235,
+    "deposited_nonpolymer_entity_instance_count": 1,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 253,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 18,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 27.35,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.08,
+    "nonpolymer_molecular_weight_minimum": 0.08,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 2,
+    "polymer_entity_taxonomy_count": 2,
+    "polymer_molecular_weight_maximum": 18.14,
+    "polymer_molecular_weight_minimum": 9.13,
+    "polymer_monomer_count_maximum": 168,
+    "polymer_monomer_count_minimum": 85,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "X-PLOR"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "EMBO J.",
+    "journal_id_ASTM": "EMJODG",
+    "journal_id_CSD": "0897",
+    "journal_id_ISSN": "0261-4189",
+    "journal_volume": "19",
+    "page_first": "5635",
+    "page_last": "5649",
+    "pdbx_database_id_DOI": "10.1093/emboj/19.21.5635",
+    "pdbx_database_id_PubMed": 11060015,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Wang, G.",
+      "Louis, J.M.",
+      "Sondej, M.",
+      "Seok, Y.J.",
+      "Peterkofsky, A.",
+      "Clore, G.M."
+    ],
+    "rcsb_journal_abbrev": "EMBO J",
+    "title": "Solution structure of the phosphoryl transfer complex between the signal transducing proteins HPr and IIA(glucose) of the Escherichia coli phosphoenolpyruvate:sugar phosphotransferase system.",
+    "year": 2000
+  },
+  "struct": {
+    "title": "COMPLEX OF ENZYME IIAGLC AND THE HISTIDINE-CONTAINING PHOSPHOCARRIER PROTEIN HPR FROM ESCHERICHIA COLI NMR, RESTRAINED REGULARIZED MEAN STRUCTURE"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "PHOSPHOTRANSFERASE, TRANSFERASE, KINASE, SUGAR TRANSPORT, COMPLEX (TRANSFERASE-PHOSPHOCARRIER)"
+  },
+  "rcsb_id": "1GGR"
+}

@@ -1,0 +1,459 @@
+{
+  "audit_author": [
+    {
+      "name": "Jin, C.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Li, Y.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "id": "primary",
+      "journal_abbrev": "To be Published",
+      "journal_id_CSD": "0353",
+      "rcsb_authors": [
+        "Jin, C.",
+        "Li, Y."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "To be published",
+      "title": "Solution Structure of chemotaxi protein CheW from Escherichia coli"
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2HO9",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2ho9/pdb",
+      "pdbx_database_accession": "pdb_00002ho9"
+    },
+    {
+      "database_code": "RCSB038571",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000038571",
+      "database_id": "WWPDB"
+    }
+  ],
+  "entry": {
+    "id": "2HO9"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_software",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_spectrometer",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2007-07-10T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-05-01T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2022-03-09T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2024-05-29T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_software.name",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_spectrometer.model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBJ",
+    "recvd_initial_deposition_date": "2006-07-14T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_details": {
+    "text": "This structure was determined using standard 3D heteronuclear techniques"
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "structures with the lowest energy",
+    "conformers_calculated_total_number": 200,
+    "conformers_submitted_total_number": 20
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "3D_13C-separated_NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "1",
+      "type": "3D_15N-separated_NOESY"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "ionic_strength": "60mM",
+      "pH": "7.3",
+      "pressure": "ambient",
+      "temperature": "298",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "simulated annealing molecular dynamics",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "lowest energy"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "1mM ArsC U-15N, 13C; 30mM Tris 30mM NaCl buffer; 90% H2O, 10% D2O",
+      "solution_id": "1",
+      "solvent_system": "90% H2O/10% D2O"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "Bruker",
+      "classification": "collection",
+      "name": "XwinNMR",
+      "ordinal": 1,
+      "version": "3.5"
+    },
+    {
+      "authors": "Frank Delaglio",
+      "classification": "processing",
+      "name": "NMRPipe",
+      "ordinal": 2,
+      "version": "2.1"
+    },
+    {
+      "authors": "Bruce Johnson",
+      "classification": "data analysis",
+      "name": "NMRView",
+      "ordinal": 3,
+      "version": "5"
+    },
+    {
+      "authors": "Peter Gunter",
+      "classification": "structure solution",
+      "name": "CYANA",
+      "ordinal": 4,
+      "version": "1.0.6"
+    },
+    {
+      "authors": "David Case",
+      "classification": "refinement",
+      "name": "Amber",
+      "ordinal": 5,
+      "version": "7.0"
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 800.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE",
+      "spectrometer_id": "1"
+    },
+    {
+      "field_strength": 500.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE",
+      "spectrometer_id": "2"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-05T04:51:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.29,
+      "bonds_RMSZ": 0.63,
+      "clashscore": 0.02,
+      "clashscore_full_length": 0.02,
+      "num_H_reduce": 26120,
+      "num_angles_RMSZ": 34880,
+      "num_bonds_RMSZ": 25660,
+      "percent_ramachandran_outliers": 3.48,
+      "percent_ramachandran_outliers_full_length": 3.33,
+      "percent_rotamer_outliers": 10.63,
+      "percent_rotamer_outliers_full_length": 9.9
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "cyrange_number_of_domains": 1,
+      "exp_method": "nmr",
+      "medoid_model": 11,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 3,
+      "nmrclust_number_of_models": 20,
+      "nmrclust_number_of_outliers": 5,
+      "nmrclust_representative_model": 6
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2006-07-14T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2007-07-10T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2024-05-29T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "2HO9",
+    "model_ids": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      2,
+      20,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "rcsb_id": "2HO9"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 1270,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 1306,
+    "deposited_model_count": 20,
+    "deposited_modeled_polymer_monomer_count": 167,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 167,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 18.1,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 18.1,
+    "polymer_molecular_weight_minimum": 18.1,
+    "polymer_monomer_count_maximum": 167,
+    "polymer_monomer_count_minimum": 167,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AMBER",
+      "CYANA",
+      "NMRPIPE",
+      "NMRVIEW",
+      "XWINNMR"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_primary_citation": {
+    "id": "primary",
+    "journal_abbrev": "To be Published",
+    "journal_id_CSD": "0353",
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Jin, C.",
+      "Li, Y."
+    ],
+    "rcsb_journal_abbrev": "To be published",
+    "title": "Solution Structure of chemotaxi protein CheW from Escherichia coli"
+  },
+  "struct": {
+    "title": "Solution Structure of chemotaxi protein CheW from Escherichia coli"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "SIGNALING PROTEIN",
+    "text": "chemotaxis protein CheW, Escherichia coli, solution structure, SIGNALING PROTEIN"
+  },
+  "rcsb_id": "2HO9"
+}

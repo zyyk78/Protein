@@ -1,0 +1,502 @@
+{
+  "audit_author": [
+    {
+      "name": "Borin, B.N.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Krezel, A.M.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Protein Sci.",
+      "journal_id_ASTM": "PRCIEI",
+      "journal_id_CSD": "0795",
+      "journal_id_ISSN": "0961-8368",
+      "journal_volume": "23",
+      "page_first": "454",
+      "page_last": "463",
+      "pdbx_database_id_DOI": "10.1002/pro.2427",
+      "pdbx_database_id_PubMed": 24442709,
+      "rcsb_authors": [
+        "Borin, B.N.",
+        "Tang, W.",
+        "Krezel, A.M."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Protein Sci",
+      "title": "Helicobacter pylori RNA polymerase alpha-subunit C-terminal domain shows features unique to -proteobacteria and binds NikR/DNA complexes.",
+      "year": 2014
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2MAX",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2max/pdb",
+      "pdbx_database_accession": "pdb_00002max"
+    },
+    {
+      "database_code": "RCSB103424",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "19380",
+      "database_id": "BMRB",
+      "pdbx_DOI": "10.13018/BMR19380"
+    },
+    {
+      "database_code": "D_1000103424",
+      "database_id": "WWPDB"
+    }
+  ],
+  "entry": {
+    "id": "2MAX"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_nmr_software",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_nmr_spectrometer",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2014-03-12T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2014-04-09T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2024-05-01T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_software.name",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_spectrometer.model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "19380",
+      "db_name": "BMRB"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "BMRB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2013-07-21T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_cs": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "structures with the lowest energy",
+    "conformers_calculated_total_number": 500,
+    "conformers_submitted_total_number": 15
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "2D 1H-15N HSQC"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "2",
+      "type": "3D CBCANH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "3",
+      "solution_id": "2",
+      "type": "3D C(CO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "4",
+      "solution_id": "2",
+      "type": "3D H(CCO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "5",
+      "solution_id": "2",
+      "type": "3D HCCH-TOCSY"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "pH": "7.3",
+      "pressure": "ambient",
+      "temperature": "298",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "simulated annealing",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "closest to the average"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "1 mM [U-15N] RNAP alpha subunit CTD, 25 mM potassium phosphate, 225 mM potassium chloride, 1 mM TCEP, 90% H2O/10% D2O",
+      "solution_id": "1",
+      "solvent_system": "90% H2O/10% D2O"
+    },
+    {
+      "contents": "1 mM [U-13C; U-15N] RNAP alpha subunit CTD, 25 mM potassium phosphate, 225 mM potassium chloride, 1 mM TCEP, 90% H2O/10% D2O",
+      "solution_id": "2",
+      "solvent_system": "90% H2O/10% D2O"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "Bruker Biospin",
+      "classification": "processing",
+      "name": "TopSpin",
+      "ordinal": 1
+    },
+    {
+      "authors": "Goddard",
+      "classification": "chemical shift assignment",
+      "name": "Sparky",
+      "ordinal": 2
+    },
+    {
+      "authors": "Goddard",
+      "classification": "peak picking",
+      "name": "Sparky",
+      "ordinal": 3
+    },
+    {
+      "authors": "Guntert, Mumenthaler and Wuthrich",
+      "classification": "structure solution",
+      "name": "CYANA",
+      "ordinal": 4
+    },
+    {
+      "authors": "Cornilescu, Delaglio and Bax",
+      "classification": "geometry optimization",
+      "name": "TALOS",
+      "ordinal": 5
+    },
+    {
+      "authors": "Case, Darden, Cheatham, III, Simmerling, Wang, Duke, Luo, ... and Kollman",
+      "classification": "refinement",
+      "name": "Amber",
+      "ordinal": 6
+    },
+    {
+      "authors": "Laskowski and MacArthur",
+      "classification": "geometry optimization",
+      "name": "ProcheckNMR",
+      "ordinal": 7
+    },
+    {
+      "authors": "Guntert, Mumenthaler and Wuthrich",
+      "classification": "refinement",
+      "name": "CYANA",
+      "ordinal": 8
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 600.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE",
+      "spectrometer_id": "1",
+      "type": "Bruker Avance"
+    },
+    {
+      "field_strength": 800.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE",
+      "spectrometer_id": "2",
+      "type": "Bruker Avance"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-08T16:47:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.44,
+      "bonds_RMSZ": 0.88,
+      "clashscore": 3.62,
+      "clashscore_full_length": 2.96,
+      "num_H_reduce": 13290,
+      "num_angles_RMSZ": 18000,
+      "num_bonds_RMSZ": 13500,
+      "percent_ramachandran_outliers": 0.94,
+      "percent_ramachandran_outliers_full_length": 1.31,
+      "percent_rotamer_outliers": 16.95,
+      "percent_rotamer_outliers_full_length": 13.68
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "chemical_shift_completeness": 83.17,
+      "chemical_shift_completeness_full_length": 78.0,
+      "cyrange_number_of_domains": 1,
+      "exp_method": "nmr",
+      "medoid_model": 1,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 2,
+      "nmrclust_number_of_models": 15,
+      "nmrclust_number_of_outliers": 0,
+      "nmrclust_representative_model": 10
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2013-07-21T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2014-03-12T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2024-05-01T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "2MAX",
+    "model_ids": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 24442709,
+    "rcsb_id": "2MAX"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 891,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 887,
+    "deposited_model_count": 15,
+    "deposited_modeled_polymer_monomer_count": 114,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 126,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 12,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 14.16,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 14.16,
+    "polymer_molecular_weight_minimum": 14.16,
+    "polymer_monomer_count_maximum": 126,
+    "polymer_monomer_count_minimum": 126,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AMBER",
+      "CYANA",
+      "PROCHECKNMR",
+      "SPARKY",
+      "TALOS",
+      "TOPSPIN"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "19380",
+      "link": "https://bmrb.io/data_library/generate_summary.php?bmrbId=19380",
+      "type": "BMRB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Protein Sci.",
+    "journal_id_ASTM": "PRCIEI",
+    "journal_id_CSD": "0795",
+    "journal_id_ISSN": "0961-8368",
+    "journal_volume": "23",
+    "page_first": "454",
+    "page_last": "463",
+    "pdbx_database_id_DOI": "10.1002/pro.2427",
+    "pdbx_database_id_PubMed": 24442709,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Borin, B.N.",
+      "Tang, W.",
+      "Krezel, A.M."
+    ],
+    "rcsb_journal_abbrev": "Protein Sci",
+    "title": "Helicobacter pylori RNA polymerase alpha-subunit C-terminal domain shows features unique to -proteobacteria and binds NikR/DNA complexes.",
+    "year": 2014
+  },
+  "struct": {
+    "pdbx_model_details": "closest to the average, model1",
+    "title": "NMR structure of the RNA polymerase alpha subunit C-terminal domain from Helicobacter pylori"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "RNA polymerase alpha subunit, HP1293, JHP1213, RPOA, DNA-directed RNA polymerase, nucleotidyltransferase, transcription, transferase"
+  },
+  "rcsb_id": "2MAX"
+}

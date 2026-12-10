@@ -1,0 +1,297 @@
+{
+  "organism": "Escherichia coli K-12 MG1655",
+  "org": "eco",
+  "generatedAt": "2026-12-10T07:02:18.725Z",
+  "proteins": 1253,
+  "pathwayCount": 43,
+  "keggGeneRows": 4288,
+  "pathwayLinks": 5014,
+  "enzymeLinks": 1515,
+  "tierCounts": {
+    "N": 500,
+    "R": 330,
+    "SR": 240,
+    "SSR": 130,
+    "UR": 53
+  },
+  "selectedPathways": [
+    {
+      "code": "eco00052",
+      "title": "半乳糖代谢",
+      "official": "Galactose metabolism",
+      "proteins": 35
+    },
+    {
+      "code": "eco02020",
+      "title": "双组分信号系统",
+      "official": "Two-component system",
+      "proteins": 192
+    },
+    {
+      "code": "eco02026",
+      "title": "生物膜形成",
+      "official": "Biofilm formation - Escherichia coli",
+      "proteins": 52
+    },
+    {
+      "code": "eco02030",
+      "title": "细菌趋化性",
+      "official": "Bacterial chemotaxis",
+      "proteins": 20
+    },
+    {
+      "code": "eco03440",
+      "title": "同源重组",
+      "official": "Homologous recombination",
+      "proteins": 38
+    },
+    {
+      "code": "eco02024",
+      "title": "群体感应",
+      "official": "Quorum sensing",
+      "proteins": 64
+    },
+    {
+      "code": "eco03018",
+      "title": "RNA 降解与蛋白质质量控制",
+      "official": "RNA degradation",
+      "proteins": 16
+    },
+    {
+      "code": "eco04156",
+      "title": "整合应激反应信号通路",
+      "official": "Integrated stress response (ISR) signaling pathway",
+      "proteins": 4
+    },
+    {
+      "code": "eco03030",
+      "title": "DNA 复制",
+      "official": "DNA replication",
+      "proteins": 17
+    },
+    {
+      "code": "eco03430",
+      "title": "错配修复",
+      "official": "Mismatch repair",
+      "proteins": 22
+    },
+    {
+      "code": "eco00190",
+      "title": "氧化磷酸化",
+      "official": "Oxidative phosphorylation",
+      "proteins": 43
+    },
+    {
+      "code": "eco03020",
+      "title": "RNA 聚合酶",
+      "official": "RNA polymerase",
+      "proteins": 4
+    },
+    {
+      "code": "eco00010",
+      "title": "糖酵解与糖异生",
+      "official": "Glycolysis / Gluconeogenesis",
+      "proteins": 46
+    },
+    {
+      "code": "eco03420",
+      "title": "核苷酸切除修复",
+      "official": "Nucleotide excision repair",
+      "proteins": 8
+    },
+    {
+      "code": "eco03410",
+      "title": "碱基切除修复",
+      "official": "Base excision repair",
+      "proteins": 14
+    },
+    {
+      "code": "eco03070",
+      "title": "细菌分泌系统",
+      "official": "Bacterial secretion system",
+      "proteins": 32
+    },
+    {
+      "code": "eco03060",
+      "title": "蛋白质输出",
+      "official": "Protein export",
+      "proteins": 18
+    },
+    {
+      "code": "eco00020",
+      "title": "三羧酸循环",
+      "official": "Citrate cycle (TCA cycle)",
+      "proteins": 29
+    },
+    {
+      "code": "eco02040",
+      "title": "鞭毛组装",
+      "official": "Flagellar assembly",
+      "proteins": 44
+    },
+    {
+      "code": "eco03010",
+      "title": "核糖体",
+      "official": "Ribosome",
+      "proteins": 56
+    },
+    {
+      "code": "eco00030",
+      "title": "戊糖磷酸途径",
+      "official": "Pentose phosphate pathway",
+      "proteins": 32
+    },
+    {
+      "code": "eco00620",
+      "title": "丙酮酸代谢",
+      "official": "Pyruvate metabolism",
+      "proteins": 60
+    },
+    {
+      "code": "eco00270",
+      "title": "半胱氨酸和甲硫氨酸代谢",
+      "official": "Cysteine and methionine metabolism",
+      "proteins": 36
+    },
+    {
+      "code": "eco00250",
+      "title": "丙氨酸、天冬氨酸和谷氨酸代谢",
+      "official": "Alanine, aspartate and glutamate metabolism",
+      "proteins": 33
+    },
+    {
+      "code": "eco00230",
+      "title": "嘌呤代谢",
+      "official": "Purine metabolism",
+      "proteins": 81
+    },
+    {
+      "code": "eco00550",
+      "title": "肽聚糖生物合成",
+      "official": "Peptidoglycan biosynthesis",
+      "proteins": 26
+    },
+    {
+      "code": "eco00520",
+      "title": "氨基糖与核苷酸糖代谢",
+      "official": "Amino sugar and nucleotide sugar metabolism",
+      "proteins": 45
+    },
+    {
+      "code": "eco00061",
+      "title": "脂肪酸生物合成",
+      "official": "Fatty acid biosynthesis",
+      "proteins": 13
+    },
+    {
+      "code": "eco00260",
+      "title": "甘氨酸、丝氨酸和苏氨酸代谢",
+      "official": "Glycine, serine and threonine metabolism",
+      "proteins": 38
+    },
+    {
+      "code": "eco00300",
+      "title": "赖氨酸生物合成",
+      "official": "Lysine biosynthesis",
+      "proteins": 13
+    },
+    {
+      "code": "eco02060",
+      "title": "磷酸转移酶系统（PTS）",
+      "official": "Phosphotransferase system (PTS)",
+      "proteins": 43
+    },
+    {
+      "code": "eco00400",
+      "title": "芳香族氨基酸生物合成",
+      "official": "Phenylalanine, tyrosine and tryptophan biosynthesis",
+      "proteins": 21
+    },
+    {
+      "code": "eco00540",
+      "title": "脂多糖生物合成",
+      "official": "Lipopolysaccharide biosynthesis",
+      "proteins": 30
+    },
+    {
+      "code": "eco00290",
+      "title": "缬氨酸、亮氨酸和异亮氨酸生物合成",
+      "official": "Valine, leucine and isoleucine biosynthesis",
+      "proteins": 16
+    },
+    {
+      "code": "eco00240",
+      "title": "嘧啶代谢",
+      "official": "Pyrimidine metabolism",
+      "proteins": 56
+    },
+    {
+      "code": "eco02010",
+      "title": "ABC 转运系统",
+      "official": "ABC transporters",
+      "proteins": 179
+    },
+    {
+      "code": "eco00330",
+      "title": "精氨酸和脯氨酸代谢",
+      "official": "Arginine and proline metabolism",
+      "proteins": 25
+    },
+    {
+      "code": "eco00071",
+      "title": "脂肪酸降解",
+      "official": "Fatty acid degradation",
+      "proteins": 15
+    },
+    {
+      "code": "eco00900",
+      "title": "萜类骨架生物合成",
+      "official": "Terpenoid backbone biosynthesis",
+      "proteins": 14
+    },
+    {
+      "code": "eco00970",
+      "title": "氨酰-tRNA 生物合成",
+      "official": "Aminoacyl-tRNA biosynthesis",
+      "proteins": 25
+    },
+    {
+      "code": "eco00340",
+      "title": "组氨酸代谢",
+      "official": "Histidine metabolism",
+      "proteins": 9
+    },
+    {
+      "code": "eco00790",
+      "title": "叶酸生物合成",
+      "official": "Folate biosynthesis",
+      "proteins": 26
+    },
+    {
+      "code": "eco00860",
+      "title": "卟啉代谢",
+      "official": "Porphyrin metabolism",
+      "proteins": 22
+    }
+  ],
+  "popularityProxy": {
+    "name": "KEGG 注释 + 经典研究锚点",
+    "warning": "Game-facing proxy; not measured web-search volume or citation count.",
+    "curatedAnchors": 201
+  },
+  "uniprot": {
+    "source": "UniProtKB reviewed entries, E. coli K-12 reference proteome UP000000625",
+    "proteins": 1253,
+    "warning": "Not all KEGG pathway CDS entries have a current reviewed UniProtKB record."
+  },
+  "radarMetric": {
+    "slot": 3,
+    "name": "分子功能核心度",
+    "method": "E. coli KEGG role, pathway breadth and textbook anchors",
+    "warning": "Game-facing derived metric; not measured expression abundance."
+  },
+  "rnaCatalysis": {
+    "proteinCards": 168,
+    "note": "The pool contains CDS-encoded RNA-binding, processing and cleaving proteins. Catalytic rRNA and RNase P RNA are non-protein KEGG entries and remain outside the protein card pool."
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0002-4764-014X",
+      "name": "Oakley, A.J.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0002-5884-0569",
+      "name": "Xu, Z.Q.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "id": "primary",
+      "journal_abbrev": "To Be Published",
+      "journal_id_CSD": "0353",
+      "rcsb_authors": [
+        "Oakley, A.J.",
+        "Xu, Z.Q."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "To be published",
+      "title": "Sequence of conformation changes of DnaB helicase during DNA unwinding and priming in Escherichia coli"
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "7T20",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb7t20/pdb",
+      "pdbx_database_accession": "pdb_00007t20"
+    },
+    {
+      "database_code": "D_1000259917",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-25607",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1",
+      "ref_protocol": "OTHER",
+      "ref_space": "REAL",
+      "target_criteria": "Correlation Coefficient"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "algorithm": "FOURIER SPACE",
+      "id": "1",
+      "image_processing_id": "1",
+      "num_class_averages": 1,
+      "num_particles": 373620,
+      "resolution": 4.7,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2"
+      ],
+      "id": "1",
+      "name": "E. coli DnaB bound to ssDNA",
+      "parent_id": 0,
+      "source": "MULTIPLE SOURCES",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 50.0,
+      "detector_mode": "COUNTING",
+      "film_or_detector_model": "FEI FALCON III (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 200,
+      "cryogen": "NITROGEN",
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TALOS ARCTICA",
+      "mode": "BRIGHT FIELD",
+      "specimen_holder_model": "FEI TITAN KRIOS AUTOGRID HOLDER",
+      "specimen_id": "1"
+    }
+  ],
+  "em_particle_selection": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles_selected": 1098240
+    }
+  ],
+  "em_single_particle_entity": [
+    {
+      "id": 1,
+      "image_processing_id": "1",
+      "point_symmetry": "C1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.07"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "EPU"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.07"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "7",
+      "name": "PHENIX",
+      "version": "1.19"
+    },
+    {
+      "category": "OTHER",
+      "id": "8"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "9",
+      "name": "PHENIX",
+      "version": "1.19"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.07"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.07"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.07"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "3.07"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 0.5,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 279.0,
+      "cryogen_name": "ETHANE",
+      "details": "3 microL of sample was applied to glow-discharged grids. Grids were blotted at 6 degrees C for 3.5 s with no extra blot force.",
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "7T20"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2022-12-14T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2024-06-05T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "Australia",
+      "funding_organization": "Australian Research Council (ARC)",
+      "grant_number": "DP210100365",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-25607",
+      "db_name": "EMDB",
+      "details": "E. COLI DNAB BOUND TO SSDNA"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2021-12-02T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-27T23:07:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.174,
+      "atom_inclusion_all_atoms": 0.578,
+      "atom_inclusion_backbone": 0.84,
+      "contour_level_primary_map": 0.0122,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.35,
+      "bonds_RMSZ": 0.13,
+      "clashscore": 7.77,
+      "num_H_reduce": 20872,
+      "num_angles_RMSZ": 28821,
+      "num_bonds_RMSZ": 21291,
+      "percent_ramachandran_outliers": 0.15,
+      "percent_rotamer_outliers": 3.24
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2021-12-02T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2022-12-14T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2024-06-05T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-25607"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "entry_id": "7T20",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "3",
+      "4"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "rcsb_id": "7T20"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 21106,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 2671,
+    "deposited_nonpolymer_entity_instance_count": 8,
+    "deposited_polymer_entity_instance_count": 7,
+    "deposited_polymer_monomer_count": 2846,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 175,
+    "disulfide_bond_count": 0,
+    "entity_count": 4,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 15,
+    "molecular_weight": 322.87,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "ANP",
+      "MG"
+    ],
+    "nonpolymer_entity_count": 2,
+    "nonpolymer_molecular_weight_maximum": 0.51,
+    "nonpolymer_molecular_weight_minimum": 0.02,
+    "polymer_composition": "protein/NA",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 1,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 1,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 2,
+    "polymer_molecular_weight_maximum": 52.45,
+    "polymer_molecular_weight_minimum": 6.04,
+    "polymer_monomer_count_maximum": 471,
+    "polymer_monomer_count_minimum": 20,
+    "resolution_combined": [
+      4.7
+    ],
+    "selected_polymer_entity_types": "Protein/NA",
+    "software_programs_combined": [
+      "EPU",
+      "PHENIX",
+      "RELION"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "7T20",
+      "link": "https://nakb.org/atlas=7T20",
+      "type": "NAKB"
+    },
+    {
+      "id": "EMD-25607",
+      "link": "https://www.emdataresource.org/EMD-25607",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "id": "primary",
+    "journal_abbrev": "To Be Published",
+    "journal_id_CSD": "0353",
+    "rcsb_ORCID_identifiers": [
+      "0000-0002-4764-014X",
+      "0000-0002-5884-0569"
+    ],
+    "rcsb_authors": [
+      "Oakley, A.J.",
+      "Xu, Z.Q."
+    ],
+    "rcsb_journal_abbrev": "To be published",
+    "title": "Sequence of conformation changes of DnaB helicase during DNA unwinding and priming in Escherichia coli"
+  },
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.002,
+      "number": 21423,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.428,
+      "number": 29035,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 11.277,
+      "number": 8203,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.037,
+      "number": 3298,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.004,
+      "number": 3812,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_plane_restr"
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "E. coli DnaB bound to ssDNA and AMPPNP"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "REPLICATION/DNA",
+    "text": "helicase, SF4, AAA+, REPLICATION-DNA complex"
+  },
+  "rcsb_id": "7T20"
+}

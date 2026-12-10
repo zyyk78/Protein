@@ -1,0 +1,570 @@
+{
+  "audit_author": [
+    {
+      "name": "Fitzpatrick, A.W.P.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Llabres, S.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Neuberger, A.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Blaza, J.N.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Bai, X.-C.",
+      "pdbx_ordinal": 5
+    },
+    {
+      "name": "Okada, U.",
+      "pdbx_ordinal": 6
+    },
+    {
+      "name": "Murakami, S.",
+      "pdbx_ordinal": 7
+    },
+    {
+      "name": "van Veen, H.W.",
+      "pdbx_ordinal": 8
+    },
+    {
+      "name": "Zachariae, U.",
+      "pdbx_ordinal": 9
+    },
+    {
+      "identifier_ORCID": "0000-0002-0462-6540",
+      "name": "Scheres, S.H.W.",
+      "pdbx_ordinal": 10
+    },
+    {
+      "identifier_ORCID": "0000-0003-1144-9877",
+      "name": "Luisi, B.F.",
+      "pdbx_ordinal": 11
+    },
+    {
+      "identifier_ORCID": "0000-0002-1546-8939",
+      "name": "Du, D.",
+      "pdbx_ordinal": 12
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nat Microbiol",
+      "journal_id_ISSN": "2058-5276",
+      "journal_volume": "2",
+      "page_first": "17070",
+      "page_last": "17070",
+      "pdbx_database_id_DOI": "10.1038/nmicrobiol.2017.70",
+      "pdbx_database_id_PubMed": 28504659,
+      "rcsb_authors": [
+        "Fitzpatrick, A.W.P.",
+        "Llabres, S.",
+        "Neuberger, A.",
+        "Blaza, J.N.",
+        "Bai, X.C.",
+        "Okada, U.",
+        "Murakami, S.",
+        "van Veen, H.W.",
+        "Zachariae, U.",
+        "Scheres, S.H.W.",
+        "Luisi, B.F.",
+        "Du, D."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Microbiol",
+      "title": "Structure of the MacAB-TolC ABC-type tripartite multidrug efflux pump.",
+      "year": 2017
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "5NIL",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb5nil/pdb",
+      "pdbx_database_accession": "pdb_00005nil"
+    },
+    {
+      "database_code": "D_1200004196",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-3653",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 17154,
+      "resolution": 5.3,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "NONE"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2",
+        "3"
+      ],
+      "id": "1",
+      "name": "MacAB-TolC",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 2.0,
+      "film_or_detector_model": "GATAN K2 SUMMIT (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "specimen_id": "1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "id": "7"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "id": "8"
+    },
+    {
+      "category": "OTHER",
+      "id": "9"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 2.0,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "cryogen_name": "ETHANE",
+      "id": "1",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "5NIL"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "atom_sites",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "cell",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "em_image_scans",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2017-05-24T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2019-10-23T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2024-05-15T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_atom_sites.fract_transf_matrix[1][1]",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_atom_sites.fract_transf_matrix[2][2]",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_atom_sites.fract_transf_matrix[3][3]",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_cell.Z_PDB",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United Kingdom",
+      "funding_organization": "Wellcome Trust",
+      "grant_number": "RG61065",
+      "ordinal": 1
+    },
+    {
+      "country": "Japan",
+      "funding_organization": "Human Frontier Science Program",
+      "grant_number": "RG68784",
+      "ordinal": 2
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-3653",
+      "db_name": "EMDB",
+      "details": "Structure of the MacAB-TolC ABC-type tripartite multidrug efflux pump-MacB section"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2017-03-24T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-05T06:11:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.108,
+      "atom_inclusion_all_atoms": 0.269,
+      "atom_inclusion_backbone": 0.391,
+      "contour_level_primary_map": 0.03,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.82,
+      "bonds_RMSZ": 0.42,
+      "clashscore": 22.17,
+      "num_H_reduce": 35697,
+      "num_angles_RMSZ": 48359,
+      "num_bonds_RMSZ": 35650,
+      "percent_ramachandran_outliers": 1.93,
+      "percent_rotamer_outliers": 0.24
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2017-03-24T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2017-05-24T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2024-05-15T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-3653"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "5NIL",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pubmed_id": 28504659,
+    "rcsb_id": "5NIL"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 2,
+    "deposited_atom_count": 35215,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 4582,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 11,
+    "deposited_polymer_monomer_count": 4971,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 389,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 545.01,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 3,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 3,
+    "polymer_entity_taxonomy_count": 3,
+    "polymer_molecular_weight_maximum": 71.6,
+    "polymer_molecular_weight_minimum": 40.72,
+    "polymer_monomer_count_maximum": 654,
+    "polymer_monomer_count_minimum": 371,
+    "resolution_combined": [
+      5.3
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-3653",
+      "link": "https://www.emdataresource.org/EMD-3653",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nat Microbiol",
+    "journal_id_ISSN": "2058-5276",
+    "journal_volume": "2",
+    "page_first": "17070",
+    "page_last": "17070",
+    "pdbx_database_id_DOI": "10.1038/nmicrobiol.2017.70",
+    "pdbx_database_id_PubMed": 28504659,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Fitzpatrick, A.W.P.",
+      "Llabres, S.",
+      "Neuberger, A.",
+      "Blaza, J.N.",
+      "Bai, X.C.",
+      "Okada, U.",
+      "Murakami, S.",
+      "van Veen, H.W.",
+      "Zachariae, U.",
+      "Scheres, S.H.W.",
+      "Luisi, B.F.",
+      "Du, D."
+    ],
+    "rcsb_journal_abbrev": "Nat Microbiol",
+    "title": "Structure of the MacAB-TolC ABC-type tripartite multidrug efflux pump.",
+    "year": 2017
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Structure of the MacAB-TolC ABC-type tripartite multidrug efflux pump-MacB section"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSPORT PROTEIN",
+    "text": "ABC transporter, drug efflux pump, multi-drug resistance, macrolide transporter, toxin transporter, transport protein"
+  },
+  "rcsb_id": "5NIL"
+}

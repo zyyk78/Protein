@@ -1,0 +1,551 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0001-9060-8201",
+      "name": "Dhingra, Y.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0002-8241-3153",
+      "name": "Darst, S.A.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+      "journal_id_ASTM": "PNASA6",
+      "journal_id_CSD": "0040",
+      "journal_id_ISSN": "1091-6490",
+      "journal_volume": "123",
+      "page_first": "e2609228123",
+      "page_last": "e2609228123",
+      "pdbx_database_id_DOI": "10.1073/pnas.2609228123",
+      "pdbx_database_id_PubMed": 42378287,
+      "rcsb_authors": [
+        "Dhingra, Y.",
+        "Landick, R.",
+        "Campbell, E.A.",
+        "Darst, S.A."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+      "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide addition cycle.",
+      "year": 2026
+    },
+    {
+      "country": "US",
+      "id": "1",
+      "journal_abbrev": "Biorxiv",
+      "journal_id_ISSN": "2692-8205",
+      "pdbx_database_id_DOI": "10.64898/2026.04.06.716786",
+      "pdbx_database_id_PubMed": 41993335,
+      "rcsb_authors": [
+        "Dhingra, Y.",
+        "Landick, R.",
+        "Campbell, E.A.",
+        "Darst, S.A."
+      ],
+      "rcsb_is_primary": "N",
+      "rcsb_journal_abbrev": "bioRxiv",
+      "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide-addition cycle.",
+      "year": 2026
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "10MA",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb10ma/pdb",
+      "pdbx_database_accession": "pdb_000010ma"
+    },
+    {
+      "database_code": "D_1000303786",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-75279",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 248712,
+      "resolution": 2.9,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "id": "1",
+      "name": "Eco RNAP his-elemental paused elongation complex",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 50.0,
+      "film_or_detector_model": "GATAN K3 (6k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "OTHER",
+      "microscope_model": "TFS KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_defocus_max": 2500.0,
+      "nominal_defocus_min": 500.0,
+      "specimen_id": "1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "cryoSPARC"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "id": "2",
+      "name": "PHENIX",
+      "version": "1.21.2_5419"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "3",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MASKING",
+      "id": "4"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "5",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "7"
+    },
+    {
+      "category": "MODEL FITTING",
+      "id": "8"
+    },
+    {
+      "category": "OTHER",
+      "id": "9"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "cryoSPARC"
+    }
+  ],
+  "em_specimen": [
+    {
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "cryogen_name": "ETHANE",
+      "id": "1",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "10MA"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 10
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 10
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 10
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 10
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 10
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2026-04-29T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 10,
+      "revision_date": "2026-07-15T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 1,
+      "revision_ordinal": 10
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "R35 GM118130",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-75279",
+      "db_name": "EMDB",
+      "details": "Closed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a closed active site (closed TL, SI3 and RH-FL)"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2026-01-27T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "RNA_suiteness": 0.56,
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-07-07T00:21:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.524,
+      "atom_inclusion_all_atoms": 0.89,
+      "atom_inclusion_backbone": 0.886,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 2.99,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 3.22,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 2.96,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 3.21,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 3.39,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 2.37,
+      "calculated_fsc_resolution_by_cutoff_halfbit": 3.5,
+      "calculated_fsc_resolution_by_cutoff_onebit": 3.68,
+      "calculated_fsc_resolution_by_cutoff_pt_143": 3.42,
+      "calculated_fsc_resolution_by_cutoff_pt_333": 3.68,
+      "calculated_fsc_resolution_by_cutoff_pt_5": 3.88,
+      "calculated_fsc_resolution_by_cutoff_threesigma": 2.93,
+      "contour_level_primary_map": 0.019,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.31,
+      "bonds_RMSZ": 0.14,
+      "clashscore": 2.16,
+      "num_H_reduce": 26024,
+      "num_angles_RMSZ": 36408,
+      "num_bonds_RMSZ": 26755,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 2.99
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2026-01-27T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2026-04-29T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2026-07-15T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-75279"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "entry_id": "10MA",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "8",
+      "9",
+      "10"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "pubmed_id": 42378287,
+    "rcsb_id": "10MA"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 3,
+    "deposited_atom_count": 26900,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 3254,
+    "deposited_nonpolymer_entity_instance_count": 5,
+    "deposited_polymer_entity_instance_count": 8,
+    "deposited_polymer_monomer_count": 3581,
+    "deposited_solvent_atom_count": 611,
+    "deposited_unmodeled_polymer_monomer_count": 327,
+    "disulfide_bond_count": 0,
+    "entity_count": 11,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 13,
+    "molecular_weight": 416.61,
+    "na_polymer_entity_types": "Other",
+    "ndb_struct_conf_na_feature_combined": [
+      "a-form double helix",
+      "b-form double helix",
+      "double helix",
+      "mismatched base pair"
+    ],
+    "nonpolymer_bound_components": [
+      "MG",
+      "ZN"
+    ],
+    "nonpolymer_entity_count": 3,
+    "nonpolymer_molecular_weight_maximum": 0.63,
+    "nonpolymer_molecular_weight_minimum": 0.02,
+    "polymer_composition": "protein/NA",
+    "polymer_entity_count": 7,
+    "polymer_entity_count_DNA": 2,
+    "polymer_entity_count_RNA": 1,
+    "polymer_entity_count_nucleic_acid": 3,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 4,
+    "polymer_entity_taxonomy_count": 7,
+    "polymer_molecular_weight_maximum": 155.37,
+    "polymer_molecular_weight_minimum": 6.05,
+    "polymer_monomer_count_maximum": 1407,
+    "polymer_monomer_count_minimum": 19,
+    "resolution_combined": [
+      2.9
+    ],
+    "selected_polymer_entity_types": "Protein/NA",
+    "software_programs_combined": [
+      "CRYOSPARC",
+      "PHENIX"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-75279",
+      "link": "https://www.emdataresource.org/EMD-75279",
+      "type": "EM DATA RESOURCE"
+    },
+    {
+      "id": "10MA",
+      "link": "https://nakb.org/atlas=10MA",
+      "type": "NAKB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+    "journal_id_ASTM": "PNASA6",
+    "journal_id_CSD": "0040",
+    "journal_id_ISSN": "1091-6490",
+    "journal_volume": "123",
+    "page_first": "e2609228123",
+    "page_last": "e2609228123",
+    "pdbx_database_id_DOI": "10.1073/pnas.2609228123",
+    "pdbx_database_id_PubMed": 42378287,
+    "rcsb_ORCID_identifiers": [
+      "0000-0001-9060-8201",
+      "0000-0002-5042-0383",
+      "0000-0002-1332-128X",
+      "0000-0002-8241-3153"
+    ],
+    "rcsb_authors": [
+      "Dhingra, Y.",
+      "Landick, R.",
+      "Campbell, E.A.",
+      "Darst, S.A."
+    ],
+    "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+    "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide addition cycle.",
+    "year": 2026
+  },
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.003,
+      "number": 26790,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.485,
+      "number": 36466,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 13.209,
+      "number": 10517,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.042,
+      "number": 4176,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.004,
+      "number": 4552,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_plane_restr"
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Closed Eco-ePEC: Cryo-EM structure of Eco RNAP his-elemental paused elongation complex with a closed active site (closed TL, SI3 and RH-FL)"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "Transcription/DNA/RNA",
+    "text": "Transcription, DNA/RNA, Nucleotide addition cycle, RNA polymerase, Transcription-DNA-RNA complex"
+  },
+  "rcsb_id": "10MA"
+}

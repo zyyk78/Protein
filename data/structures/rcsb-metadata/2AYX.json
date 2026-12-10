@@ -1,0 +1,637 @@
+{
+  "audit_author": [
+    {
+      "name": "Rogov, V.V.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Rogova, N.Y.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Bernhard, F.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Koglin, A.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Lohr, F.",
+      "pdbx_ordinal": 5
+    },
+    {
+      "name": "Dotsch, V.",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "J.Mol.Biol.",
+      "journal_id_ASTM": "JMOBAK",
+      "journal_id_CSD": "0070",
+      "journal_id_ISSN": "0022-2836",
+      "journal_volume": "364",
+      "page_first": "68",
+      "page_last": "79",
+      "pdbx_database_id_DOI": "10.1016/j.jmb.2006.07.052",
+      "pdbx_database_id_PubMed": 17005198,
+      "rcsb_authors": [
+        "Rogov, V.V.",
+        "Rogova, N.Y.",
+        "Bernhard, F.",
+        "Koglin, A.",
+        "Lohr, F.",
+        "Dotsch, V."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "J Mol Biol",
+      "title": "A New Structural Domain in the Escherichia coli RcsC Hybrid Sensor Kinase Connects Histidine Kinase and Phosphoreceiver Domains",
+      "year": 2006
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2AYX",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2ayx/pdb",
+      "pdbx_database_accession": "pdb_00002ayx"
+    },
+    {
+      "database_code": "RCSB034468",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000034468",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "6810",
+      "database_id": "BMRB",
+      "pdbx_DOI": "10.13018/BMR6810"
+    }
+  ],
+  "entry": {
+    "id": "2AYX"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_software",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_nmr_spectrometer",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2006-09-26T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-05-01T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2020-02-26T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2023-06-14T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2024-05-15T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.status_code_cs",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_software.name",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_spectrometer.model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.status_code_nmr_data",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "6810",
+      "db_name": "BMRB",
+      "details": "Chemical shift values for the C-terminal part of RcsC (residues 700-949)."
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2AYY",
+      "db_name": "PDB",
+      "details": "Solution structure of RcsC linker region (residues 700-816) based on separate set of NMR constraints, 25 models"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2AYZ",
+      "db_name": "PDB",
+      "details": "Solution structure of RcsC phosphoreceiver domain (residues 817-949) based on separate set of NMR constraints, 25 models"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBJ",
+    "recvd_initial_deposition_date": "2005-09-09T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_cs": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_details": {
+    "text": "The 3D_13C-Separated_NOESY was recorded in three modifications"
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "structures with the lowest energy",
+    "conformers_calculated_total_number": 30,
+    "conformers_submitted_total_number": 20
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "3D_15N-separated_NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "2",
+      "type": "3D_13C-separated_NOESY"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "pH": "7.5",
+      "pressure": "1",
+      "pressure_units": "atm",
+      "temperature": "296",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "Energy minimization",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "lowest energy and fewest violation"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "1mM C-RcsC U-15N; 33mM Tris-HCl; 125 mM NaCl; 1mM TCEP; 95% H2O, 5% D2O",
+      "solution_id": "1",
+      "solvent_system": "95% H2O/5% D2O"
+    },
+    {
+      "contents": "1mM C-RcsC U-15N, 13C; 33mM Tris-HCl; 125mM NaCl; 1mM TCEP; 95% H2O, 5% D2O",
+      "solution_id": "2",
+      "solvent_system": "95% H2O/5% D2O"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "BRUKER",
+      "classification": "collection",
+      "name": "XwinNMR",
+      "ordinal": 1,
+      "version": "2.6"
+    },
+    {
+      "authors": "BRUKER",
+      "classification": "processing",
+      "name": "XwinNMR",
+      "ordinal": 2,
+      "version": "2.6"
+    },
+    {
+      "authors": "BRUKER",
+      "classification": "data analysis",
+      "name": "AURELIA",
+      "ordinal": 3,
+      "version": "2.7.5"
+    },
+    {
+      "authors": "Goddard and Kneller",
+      "classification": "data analysis",
+      "name": "Sparky",
+      "ordinal": 4,
+      "version": "3.111"
+    },
+    {
+      "authors": "Guentert",
+      "classification": "structure solution",
+      "name": "DYANA",
+      "ordinal": 5,
+      "version": "1.5"
+    },
+    {
+      "classification": "refinement",
+      "name": "CNS",
+      "ordinal": 6,
+      "version": "1.1"
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 600.0,
+      "manufacturer": "Bruker",
+      "model": "DRX",
+      "spectrometer_id": "1"
+    },
+    {
+      "field_strength": 700.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE",
+      "spectrometer_id": "2"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,restraintsanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-04-15T11:34:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.69,
+      "bonds_RMSZ": 0.39,
+      "clashscore": 10.65,
+      "clashscore_full_length": 9.66,
+      "num_H_reduce": 39400,
+      "num_angles_RMSZ": 53740,
+      "num_bonds_RMSZ": 39620,
+      "percent_ramachandran_outliers": 4.06,
+      "percent_ramachandran_outliers_full_length": 4.19,
+      "percent_rotamer_outliers": 47.78,
+      "percent_rotamer_outliers_full_length": 46.78
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "chemical_shift_completeness": 89.72,
+      "chemical_shift_completeness_full_length": 88.32,
+      "cyrange_number_of_domains": 2,
+      "exp_method": "nmr",
+      "medoid_model": 2,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 5,
+      "nmrclust_number_of_models": 20,
+      "nmrclust_number_of_outliers": 0,
+      "nmrclust_representative_model": 12
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2005-09-09T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2006-09-26T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 5,
+    "revision_date": "2024-05-15T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "2AYX",
+    "model_ids": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      2,
+      20,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 17005198,
+    "rcsb_id": "2AYX"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 1952,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 1978,
+    "deposited_model_count": 20,
+    "deposited_modeled_polymer_monomer_count": 254,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 254,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 27.94,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 27.94,
+    "polymer_molecular_weight_minimum": 27.94,
+    "polymer_monomer_count_maximum": 254,
+    "polymer_monomer_count_minimum": 254,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AURELIA",
+      "CNS",
+      "DYANA",
+      "SPARKY",
+      "XWINNMR"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "6810",
+      "link": "https://bmrb.io/data_library/generate_summary.php?bmrbId=6810",
+      "type": "BMRB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "J.Mol.Biol.",
+    "journal_id_ASTM": "JMOBAK",
+    "journal_id_CSD": "0070",
+    "journal_id_ISSN": "0022-2836",
+    "journal_volume": "364",
+    "page_first": "68",
+    "page_last": "79",
+    "pdbx_database_id_DOI": "10.1016/j.jmb.2006.07.052",
+    "pdbx_database_id_PubMed": 17005198,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Rogov, V.V.",
+      "Rogova, N.Y.",
+      "Bernhard, F.",
+      "Koglin, A.",
+      "Lohr, F.",
+      "Dotsch, V."
+    ],
+    "rcsb_journal_abbrev": "J Mol Biol",
+    "title": "A New Structural Domain in the Escherichia coli RcsC Hybrid Sensor Kinase Connects Histidine Kinase and Phosphoreceiver Domains",
+    "year": 2006
+  },
+  "struct": {
+    "title": "Solution structure of the E.coli RcsC C-terminus (residues 700-949) containing linker region and phosphoreceiver domain"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "Two independent structural domains, TRANSFERASE"
+  },
+  "rcsb_id": "2AYX"
+}

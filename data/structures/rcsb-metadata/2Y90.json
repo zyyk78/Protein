@@ -1,0 +1,710 @@
+{
+  "audit_author": [
+    {
+      "name": "Basquin, J.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Sauter, C.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "cell": {
+    "Z_PDB": 6,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 120.0,
+    "length_a": 61.5,
+    "length_b": 61.5,
+    "length_c": 28.25
+  },
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Cryst. Growth Des.",
+      "journal_id_ISSN": "1528-7483",
+      "journal_volume": "11",
+      "page_first": "4334",
+      "rcsb_authors": [
+        "Bonnefond, L.",
+        "Schellenberger, P.",
+        "Basquin, J.",
+        "Demangeat, G.",
+        "Ritzenthaler, C.",
+        "Chenevert, R.",
+        "Balg, C.",
+        "Frugier, M.",
+        "Rudinger-Thirion, J.",
+        "Giege, R.",
+        "Lorber, L.",
+        "Sauter, C."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Cryst Growth Des",
+      "title": "Exploiting Protein Engineering and Crystal Polymorphism for Successful X-Ray Structure Determination",
+      "year": 2011
+    },
+    {
+      "country": "UK",
+      "id": "1",
+      "journal_abbrev": "Nucleic Acids Res.",
+      "journal_id_ASTM": "NARHAD",
+      "journal_id_CSD": "0389",
+      "journal_id_ISSN": "0305-1048",
+      "journal_volume": "31",
+      "page_first": "4091",
+      "pdbx_database_id_PubMed": 12853626,
+      "rcsb_authors": [
+        "Sauter, C.",
+        "Basquin, J.",
+        "Suck, D."
+      ],
+      "rcsb_is_primary": "N",
+      "rcsb_journal_abbrev": "Nucleic Acids Res",
+      "title": "Sm-Like Proteins in Eubacteria: The Crystal Structure of the Hfq Protein from Escherichia Coli.",
+      "year": 2003
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2Y90",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2y90/pdb",
+      "pdbx_database_accession": "pdb_00002y90"
+    },
+    {
+      "database_code": "EBI-47347",
+      "database_id": "PDBE"
+    },
+    {
+      "database_code": "D_1290047347",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "type": "ADSC QUANTUM 4"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "ID14-2",
+      "pdbx_synchrotron_site": "ESRF",
+      "pdbx_wavelength": "0.933",
+      "source": "SYNCHROTRON",
+      "type": "ESRF BEAMLINE ID14-2"
+    }
+  ],
+  "entry": {
+    "id": "2Y90"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 1.7,
+      "density_percent_sol": 30.0,
+      "description": "NONE",
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pdbx_details": "CRYSTALS WERE OBTAINED BY VAPOR DIFFUSION IN 2UL HANGING DROPS AT 20C. THE RESERVOIR CONTAINED 1.6 M AMMONIUM SULFATE, 0.1 M TRIS-HCL PH 8.0.",
+      "temp": 293.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_PDB_rev",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "database_PDB_rev_record",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "exptl_crystal_grow",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_database_proc",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "exptl_crystal_grow",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_database_status",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Other",
+      "ordinal": 8,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 9,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2011-12-21T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2019-05-08T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2019-05-15T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2023-12-20T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.method",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.recvd_author_approval",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.temp",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_database_status.status_code_sf",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "1M7C",
+      "db_name": "PDB",
+      "details": "STUCTURAL MODEL OF E. COLI HFQ"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "1OOU",
+      "db_name": "PDB",
+      "details": "STRUCTURAL MODELLING OF E. COLI HFQ"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "1HK9",
+      "db_name": "PDB",
+      "details": "CRYSTAL STRUCTURE OF THE HFQ PROTEIN FROM ESCHERICHIA COLI"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "1OOV",
+      "db_name": "PDB",
+      "details": "COMPLEX OF E. COLI HFQ WITH A RA7 OLIGONUCLEOTIDE"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2011-02-11T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "1HK9",
+      "details": "PDB ENTRY 1HK9",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_reflns_twin": [
+    {
+      "crystal_id": "1",
+      "diffrn_id": "1",
+      "domain_id": "1",
+      "fraction": 0.313,
+      "operator": "h,-h-k,-l"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-04-18T13:26:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.1745,
+      "DCC_Rfree": 0.2118,
+      "EDS_R": 0.1284,
+      "EDS_res_high": 2.25,
+      "EDS_res_low": 53.26,
+      "Fo_Fc_correlation": 0.967,
+      "I_over_sigma": "4.18(2.25A)",
+      "Padilla_Yeates_L2_mean": 0.221,
+      "Padilla_Yeates_L_mean": 0.395,
+      "Wilson_B_aniso": "[23.374,23.374,33.909,0.000,0.000,0.000]",
+      "Wilson_B_estimate": 27.021,
+      "acentric_outliers": 0,
+      "bulk_solvent_b": 22.899,
+      "bulk_solvent_k": 0.345,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.392,
+      "data_completeness": 98.97,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 2979,
+      "number_reflns_R_free": 232,
+      "percent_RSRZ_outliers": 0.0,
+      "percent_free_reflections": 7.79,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 13.41% of the height of the origin peak. No significant pseudotranslation is detected.",
+      "twin_fraction": "h,-h-k,-l:0.325"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.96,
+      "bonds_RMSZ": 0.5,
+      "clashscore": 6.7,
+      "num_H_reduce": 535,
+      "num_angles_RMSZ": 704,
+      "num_bonds_RMSZ": 519,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 1.67
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2011-02-11T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2011-12-21T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 3,
+    "revision_date": "2023-12-20T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2"
+    ],
+    "entry_id": "2Y90",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "rcsb_id": "2Y90"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 521,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 64,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 104,
+    "deposited_solvent_atom_count": 11,
+    "deposited_unmodeled_polymer_monomer_count": 40,
+    "diffrn_radiation_wavelength_maximum": 0.933,
+    "diffrn_radiation_wavelength_minimum": 0.933,
+    "disulfide_bond_count": 0,
+    "entity_count": 2,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 11.31,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 11.31,
+    "polymer_molecular_weight_minimum": 11.31,
+    "polymer_monomer_count_maximum": 104,
+    "polymer_monomer_count_minimum": 104,
+    "resolution_combined": [
+      2.252
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AMORE",
+      "DENZO",
+      "PHENIX",
+      "SCALEPACK"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.25
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Cryst. Growth Des.",
+    "journal_id_ISSN": "1528-7483",
+    "journal_volume": "11",
+    "page_first": "4334",
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Bonnefond, L.",
+      "Schellenberger, P.",
+      "Basquin, J.",
+      "Demangeat, G.",
+      "Ritzenthaler, C.",
+      "Chenevert, R.",
+      "Balg, C.",
+      "Frugier, M.",
+      "Rudinger-Thirion, J.",
+      "Giege, R.",
+      "Lorber, L.",
+      "Sauter, C."
+    ],
+    "rcsb_journal_abbrev": "Cryst Growth Des",
+    "title": "Exploiting Protein Engineering and Crystal Polymorphism for Successful X-Ray Structure Determination",
+    "year": 2011
+  },
+  "refine": [
+    {
+      "B_iso_mean": 27.9,
+      "aniso_B_1_1": -2.664,
+      "aniso_B_1_2": -0.0,
+      "aniso_B_1_3": 0.0,
+      "aniso_B_2_2": -2.664,
+      "aniso_B_2_3": 0.0,
+      "aniso_B_3_3": 5.3279,
+      "details": "THE FULL LENGTH HFQ PROTEIN CRYSTALLIZED AFTER PROTEOLYTIC DEGRADATION AS INDICATED BY THE CRYSTAL SOLVENT SOLVENT CONTENT (SEE REF1). THE RESULTING MONOMER LACKS RESIDUES 70-102. THE LATTER ARE EITHER DISORDERED IN THE CRYSTAL OR ABSENT DUE TO BY PROTEOLYSIS.",
+      "ls_R_factor_R_free": 0.2258,
+      "ls_R_factor_R_work": 0.1798,
+      "ls_R_factor_obs": 0.1881,
+      "ls_d_res_high": 2.252,
+      "ls_d_res_low": 53.261,
+      "ls_number_reflns_R_free": 232,
+      "ls_number_reflns_obs": 2979,
+      "ls_percent_reflns_R_free": 7.8,
+      "ls_percent_reflns_obs": 99.04,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_sigma_F": 0.0,
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_overall_phase_error": 32.43,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_shrinkage_radii": 0.72,
+      "pdbx_solvent_vdw_probe_radii": 1.0,
+      "pdbx_starting_model": "PDB ENTRY 1HK9",
+      "pdbx_stereochemistry_target_values": "TWIN_LSQ_F",
+      "solvent_model_details": "FLAT BULK SOLVENT MODEL",
+      "solvent_model_param_bsol": 25.035,
+      "solvent_model_param_ksol": 0.333
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 2.252,
+      "d_res_low": 53.261,
+      "number_atoms_solvent": 11,
+      "number_atoms_total": 521,
+      "pdbx_number_atoms_ligand": 0,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 510,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.007,
+      "number": 519,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 1.164,
+      "number": 704,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 14.25,
+      "number": 197,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.077,
+      "number": 85,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.005,
+      "number": 89,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_plane_restr"
+    }
+  ],
+  "reflns": [
+    {
+      "B_iso_Wilson_estimate": 28.6,
+      "d_resolution_high": 2.25,
+      "d_resolution_low": 54.0,
+      "number_obs": 2979,
+      "observed_criterion_sigma_I": -3.0,
+      "pdbx_Rmerge_I_obs": 0.06,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 11.7,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 7.6,
+      "percent_possible_obs": 99.0
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 0.17,
+      "d_res_high": 2.25,
+      "d_res_low": 2.3,
+      "meanI_over_sigI_obs": 4.3,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "percent_possible_all": 89.3
+    }
+  ],
+  "software": [
+    {
+      "classification": "refinement",
+      "name": "PHENIX",
+      "pdbx_ordinal": 1,
+      "version": "(PHENIX.REFINE)"
+    },
+    {
+      "classification": "data reduction",
+      "name": "DENZO",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "data scaling",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "phasing",
+      "name": "AMoRE",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "struct": {
+    "title": "Crystal structure of Hfq riboregulator from E. coli (P6 space group)"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "RNA BINDING PROTEIN",
+    "text": "RNA-BINDING PROTEIN, SM-LIKE, RNA CHAPERONE, RNA BINDING PROTEIN"
+  },
+  "symmetry": {
+    "Int_Tables_number": 168,
+    "space_group_name_H_M": "P 6"
+  },
+  "rcsb_id": "2Y90"
+}

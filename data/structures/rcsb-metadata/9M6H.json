@@ -1,0 +1,631 @@
+{
+  "audit_author": [
+    {
+      "name": "Chen, L.X.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Chen, X.Q.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Zhang, F.F.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Jiang, W.X.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Xing, Q.",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nat Commun",
+      "journal_id_ISSN": "2041-1723",
+      "journal_volume": "17",
+      "page_first": "1127",
+      "page_last": "1127",
+      "pdbx_database_id_DOI": "10.1038/s41467-025-67887-y",
+      "pdbx_database_id_PubMed": 41453856,
+      "rcsb_authors": [
+        "Chen, L.",
+        "Cheng, X.",
+        "Zhang, F.",
+        "Dong, X.",
+        "Wang, X.",
+        "Jiang, W.",
+        "Ma, L.",
+        "Xing, Q."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Commun",
+      "title": "Ultraweak interactions drive cap-mediated positioning and elongation of the bacterial flagellar filament.",
+      "year": 2025
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "9M6H",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb9m6h/pdb",
+      "pdbx_database_accession": "pdb_00009m6h"
+    },
+    {
+      "database_code": "D_1300057268",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-63662",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 395012,
+      "resolution": 3.27,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2"
+      ],
+      "id": "1",
+      "name": "the FliD-FliC with 10:10 stoichiometry",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 30.0,
+      "film_or_detector_model": "GATAN K3 (6k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "OTHER",
+      "microscope_model": "FEI TALOS ARCTICA",
+      "mode": "BRIGHT FIELD",
+      "nominal_defocus_max": 2000.0,
+      "nominal_defocus_min": 1000.0,
+      "specimen_id": "1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "4.01"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "id": "2",
+      "name": "PHENIX",
+      "version": "1.19.2_4158"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "3",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MASKING",
+      "id": "4"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "5",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "7"
+    },
+    {
+      "category": "MODEL FITTING",
+      "id": "8"
+    },
+    {
+      "category": "OTHER",
+      "id": "9"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "4.01"
+    },
+    {
+      "category": "VOLUME SELECTION",
+      "fitting_id": "1",
+      "id": "14",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "fitting_id": "1",
+      "id": "15",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MOLECULAR REPLACEMENT",
+      "fitting_id": "1",
+      "id": "16",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "LATTICE DISTORTION CORRECTION",
+      "fitting_id": "1",
+      "id": "17",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SYMMETRY DETERMINATION",
+      "fitting_id": "1",
+      "id": "18",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "CRYSTALLOGRAPHY MERGING",
+      "fitting_id": "1",
+      "id": "19",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_specimen": [
+    {
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "cryogen_name": "ETHANE",
+      "id": "1",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "9M6H"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 8
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 8
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 8
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 8
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2025-07-16T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 8,
+      "revision_date": "2026-07-29T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 1,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 2,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_CSD",
+      "ordinal": 3,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 4,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_volume",
+      "ordinal": 5,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_first",
+      "ordinal": 6,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_last",
+      "ordinal": 7,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_DOI",
+      "ordinal": 8,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 9,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 10,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.year",
+      "ordinal": 11,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.identifier_ORCID",
+      "ordinal": 12,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.name",
+      "ordinal": 13,
+      "revision_ordinal": 8
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 14,
+      "revision_ordinal": 8
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "China",
+      "funding_organization": "National Science Foundation (NSF, China)",
+      "grant_number": "32371277",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-63662",
+      "db_name": "EMDB",
+      "details": "structure of FliD-FliC at a 10:10 stoichiometry"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBJ",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBC",
+    "recvd_initial_deposition_date": "2025-03-07T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-07-23T00:20:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.262,
+      "atom_inclusion_all_atoms": 0.802,
+      "atom_inclusion_backbone": 0.819,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 3.29,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 3.42,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 3.27,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 3.42,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 3.58,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 2.94,
+      "calculated_fsc_resolution_by_cutoff_halfbit": 3.76,
+      "calculated_fsc_resolution_by_cutoff_onebit": 4.02,
+      "calculated_fsc_resolution_by_cutoff_pt_143": 3.7,
+      "calculated_fsc_resolution_by_cutoff_pt_333": 4.01,
+      "calculated_fsc_resolution_by_cutoff_pt_5": 4.2,
+      "calculated_fsc_resolution_by_cutoff_threesigma": 3.27,
+      "contour_level_primary_map": 0.025,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.37,
+      "bonds_RMSZ": 0.21,
+      "clashscore": 11.69,
+      "num_H_reduce": 61510,
+      "num_angles_RMSZ": 83850,
+      "num_bonds_RMSZ": 61870,
+      "percent_ramachandran_outliers": 0.01,
+      "percent_rotamer_outliers": 0.22
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2025-03-07T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2025-07-16T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2026-07-29T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-63662"
+    ],
+    "entity_ids": [
+      "1",
+      "2"
+    ],
+    "entry_id": "9M6H",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "pubmed_id": 41453856,
+    "rcsb_id": "9M6H"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 61440,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 8310,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 20,
+    "deposited_polymer_monomer_count": 8310,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "disulfide_bond_count": 0,
+    "entity_count": 2,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 876.67,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 2,
+    "polymer_entity_taxonomy_count": 2,
+    "polymer_molecular_weight_maximum": 45.97,
+    "polymer_molecular_weight_minimum": 41.7,
+    "polymer_monomer_count_maximum": 430,
+    "polymer_monomer_count_minimum": 401,
+    "resolution_combined": [
+      3.27
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CRYOSPARC",
+      "PHENIX"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-63662",
+      "link": "https://www.emdataresource.org/EMD-63662",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nat Commun",
+    "journal_id_ISSN": "2041-1723",
+    "journal_volume": "17",
+    "page_first": "1127",
+    "page_last": "1127",
+    "pdbx_database_id_DOI": "10.1038/s41467-025-67887-y",
+    "pdbx_database_id_PubMed": 41453856,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "0000-0002-2016-9781",
+      "0000-0003-0213-8364"
+    ],
+    "rcsb_authors": [
+      "Chen, L.",
+      "Cheng, X.",
+      "Zhang, F.",
+      "Dong, X.",
+      "Wang, X.",
+      "Jiang, W.",
+      "Ma, L.",
+      "Xing, Q."
+    ],
+    "rcsb_journal_abbrev": "Nat Commun",
+    "title": "Ultraweak interactions drive cap-mediated positioning and elongation of the bacterial flagellar filament.",
+    "year": 2025
+  },
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.004,
+      "number": 61860,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.543,
+      "number": 83825,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 3.958,
+      "number": 8655,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.041,
+      "number": 10415,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.004,
+      "number": 10915,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_plane_restr"
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "structure of FliD-FliC at a 10:10 stoichiometry"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "STRUCTURAL PROTEIN",
+    "text": "Complex, STRUCTURAL PROTEIN"
+  },
+  "rcsb_id": "9M6H"
+}

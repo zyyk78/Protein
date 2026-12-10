@@ -1,0 +1,40 @@
+# 本地草稿 / 备份，不进仓库
+_backup/
+_*.js
+_*.ps1
+_*.png
+_*.json
+_*.txt
+*-check.png
+frames/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# README 用的截图，不进仓库
+preview-*.png
+
+# 上游快照（比对用，不进仓库）
+_upstream/
+_upstream2/
+
+# 其他上游版本与临时抓取
+_crawl/
+_tmp_*/
+_upstream3/
+
+# 渲染浏览器缓存、调试截图及重建备份
+.render/
+.rebuild-backup-*/
+test-artifacts/
+*.inspect.png
+
+# 原始结构数据库缓存。浏览器只加载已渲染的 WebP 卡面；
+# variant-manifest.json 保留每张卡的完整来源、PDB ID、链和 AlphaFold 置信度。
+data/structures/pdb/
+data/structures/rcsb/
+
+# 已由蛋白结构卡面替代的原 ACGN 卡图。本地保留，不进入独立展示仓库。
+assets/cards/

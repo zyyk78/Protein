@@ -1,0 +1,552 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0009-0002-8498-2728",
+      "name": "Hentschel, J.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0001-6782-5822",
+      "name": "Wohlwend, D.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "identifier_ORCID": "0000-0002-0813-7883",
+      "name": "Friedrich, T.",
+      "pdbx_ordinal": 3
+    }
+  ],
+  "citation": [
+    {
+      "id": "primary",
+      "journal_abbrev": "To Be Published",
+      "journal_id_CSD": "0353",
+      "pdbx_database_id_DOI": "10.1038/s41467-026-80231-2",
+      "rcsb_authors": [
+        "Hentschel, J.",
+        "Schlosser, T.",
+        "Harter, C.",
+        "Weiss, M.",
+        "Hoja, N.L.",
+        "Seifermann, T.",
+        "Heidinger, L.",
+        "Wohlwend, D.",
+        "Friedrich, T."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "To be published",
+      "title": "A histidine in the quinone cavity is essential for energy conversion in respiratory complex I",
+      "year": 2026
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "28XZ",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb28xz/pdb",
+      "pdbx_database_accession": "pdb_000028xz"
+    },
+    {
+      "database_code": "D_1292154722",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-56952",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1"
+    }
+  ],
+  "em_3d_fitting_list": [
+    {
+      "3d_fitting_id": "1",
+      "id": "1",
+      "pdb_entry_id": "7Z7S"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 342137,
+      "resolution": 2.29,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "id": "1",
+      "name": "Respiratory complex I",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 40.0,
+      "film_or_detector_model": "TFS FALCON 4i (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "TFS KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_defocus_max": 2200.0,
+      "nominal_defocus_min": 500.0,
+      "specimen_id": "1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "4.7.1"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "4.7.1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "7",
+      "name": "Coot"
+    },
+    {
+      "category": "OTHER",
+      "id": "8"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "9",
+      "name": "PHENIX"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "4.7.1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1",
+      "name": "cryoSPARC",
+      "version": "4.7.1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "UCSF ChimeraX",
+      "version": "1.10"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 10.0,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "chamber_temperature": 277.0,
+      "cryogen_name": "ETHANE",
+      "humidity": 100.0,
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "28XZ"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2026-12-02T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "Germany",
+      "funding_organization": "German Research Foundation (DFG)",
+      "grant_number": "FR 1140/11-2",
+      "ordinal": 1
+    },
+    {
+      "country": "Germany",
+      "funding_organization": "German Research Foundation (DFG)",
+      "grant_number": "278002225",
+      "ordinal": 2
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-56952",
+      "db_name": "EMDB",
+      "details": "Cryo-EM structure of E.coli complex I"
+    },
+    {
+      "content_type": "consensus EM volume",
+      "db_id": "EMD-56953",
+      "db_name": "EMDB",
+      "details": "global refinement of the full complex"
+    },
+    {
+      "content_type": "focused EM volume",
+      "db_id": "EMD-56954",
+      "db_name": "EMDB",
+      "details": "focused map of the membrane arm"
+    },
+    {
+      "content_type": "focused EM volume",
+      "db_id": "EMD-56955",
+      "db_name": "EMDB",
+      "details": "focused map of the peripheral arm"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2026-02-27T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "7Z7S",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-11-25T21:48:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.63,
+      "atom_inclusion_all_atoms": 0.922,
+      "atom_inclusion_backbone": 0.921,
+      "contour_level_primary_map": 0.05,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.36,
+      "bonds_RMSZ": 0.19,
+      "clashscore": 3.37,
+      "num_H_reduce": 37665,
+      "num_angles_RMSZ": 50776,
+      "num_bonds_RMSZ": 37385,
+      "percent_ramachandran_outliers": 0.13,
+      "percent_rotamer_outliers": 0.89
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2026-02-27T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2026-12-02T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 0,
+    "revision_date": "2026-12-02T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-56952"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "entry_id": "28XZ",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "rcsb_id": "28XZ",
+    "related_emdb_ids": [
+      "EMD-56953",
+      "EMD-56954",
+      "EMD-56955"
+    ]
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 4,
+    "deposited_atom_count": 37454,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 37663,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 4687,
+    "deposited_nonpolymer_entity_instance_count": 25,
+    "deposited_polymer_entity_instance_count": 13,
+    "deposited_polymer_monomer_count": 4894,
+    "deposited_solvent_atom_count": 258,
+    "deposited_unmodeled_polymer_monomer_count": 207,
+    "disulfide_bond_count": 0,
+    "entity_count": 21,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 40,
+    "molecular_weight": 555.09,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "CA",
+      "FES",
+      "SF4"
+    ],
+    "nonpolymer_entity_count": 7,
+    "nonpolymer_molecular_weight_maximum": 0.75,
+    "nonpolymer_molecular_weight_minimum": 0.04,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 13,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 13,
+    "polymer_entity_taxonomy_count": 13,
+    "polymer_molecular_weight_maximum": 100.42,
+    "polymer_molecular_weight_minimum": 10.85,
+    "polymer_monomer_count_maximum": 908,
+    "polymer_monomer_count_minimum": 100,
+    "resolution_combined": [
+      2.29
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "COOT",
+      "CRYOSPARC",
+      "PHENIX",
+      "UCSF CHIMERAX"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-56952",
+      "link": "https://www.emdataresource.org/EMD-56952",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "id": "primary",
+    "journal_abbrev": "To Be Published",
+    "journal_id_CSD": "0353",
+    "pdbx_database_id_DOI": "10.1038/s41467-026-80231-2",
+    "rcsb_ORCID_identifiers": [
+      "0009-0002-8498-2728",
+      "0009-0005-7602-445X",
+      "?",
+      "0009-0006-8020-7096",
+      "0009-0006-6309-8393",
+      "0009-0001-0341-225X",
+      "?",
+      "0000-0001-6782-5822",
+      "0000-0002-0813-7883"
+    ],
+    "rcsb_authors": [
+      "Hentschel, J.",
+      "Schlosser, T.",
+      "Harter, C.",
+      "Weiss, M.",
+      "Hoja, N.L.",
+      "Seifermann, T.",
+      "Heidinger, L.",
+      "Wohlwend, D.",
+      "Friedrich, T."
+    ],
+    "rcsb_journal_abbrev": "To be published",
+    "title": "A histidine in the quinone cavity is essential for energy conversion in respiratory complex I",
+    "year": 2026
+  },
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.003,
+      "number": 38109,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.555,
+      "number": 51674,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 9.24,
+      "number": 5652,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.039,
+      "number": 5734,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.005,
+      "number": 6499,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "f_plane_restr"
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Cryo-EM structure of E.coli complex I"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "MEMBRANE PROTEIN",
+    "text": "Respiratory chain, complex I, NADH ubiquinone oxidoreductase, electron transport, proton transport, MEMBRANE PROTEIN"
+  },
+  "rcsb_id": "28XZ"
+}

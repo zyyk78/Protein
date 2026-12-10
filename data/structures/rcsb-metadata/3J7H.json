@@ -1,0 +1,679 @@
+{
+  "audit_author": [
+    {
+      "name": "Bartesaghi, A.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Matthies, D.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Banerjee, S.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Merk, A.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Subramaniam, S.",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+      "journal_id_ASTM": "PNASA6",
+      "journal_id_CSD": "0040",
+      "journal_id_ISSN": "0027-8424",
+      "journal_volume": "111",
+      "page_first": "11709",
+      "page_last": "11714",
+      "pdbx_database_id_DOI": "10.1073/pnas.1402809111",
+      "pdbx_database_id_PubMed": 25071206,
+      "rcsb_authors": [
+        "Bartesaghi, A.",
+        "Matthies, D.",
+        "Banerjee, S.",
+        "Merk, A.",
+        "Subramaniam, S."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+      "title": "Structure of beta-galactosidase at 3.2- angstrom resolution obtained by cryo-electron microscopy.",
+      "year": 2014
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "3J7H",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb3j7h/pdb",
+      "pdbx_database_accession": "pdb_00003j7h"
+    },
+    {
+      "database_code": "RCSB160347",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000160347",
+      "database_id": "WWPDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "details": "METHOD--Local refinement, Flexible fitting DETAILS--Initial local fitting was \ndone using Chimera and then COOT was used for flexible fitting and model \nbuilding.",
+      "id": "1",
+      "ref_protocol": "FLEXIBLE FIT",
+      "ref_space": "REAL"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "actual_pixel_size": 0.6375,
+      "details": "Reconstruction details: 24,750 particles were picked automatically from the best 509 micrographs by detecting the local maxima of correlation of each image with a Gaussian disk of 100 Angstrom in radius and extracted using a binning factor of 2 and a box size of 384x384 pixels. Particles were then subjected to reference-free 2D classification in EMAN2. 160 classes out of a total of 250 were used for de novo initial model determination using e2initialmodel.py and imposing D2 symmetry. A subset of 23,452 particles (corresponding to the 160 classes used for the initial model building) was then used for 3D refinement using a gold-standard approach. Two stacks of 11,726 particles each were independently subjected to eight rounds of iterative refinement in FREALIGN using a high-resolution frequency limit of 8 Angstrom and using the best 50% of particles from each stack according to phase residual values (equivalent to 5,863 particles) to calculate the reconstructions at each iteration. At this point particles were re-extracted from the original unbinned micrographs using a box size of 768x768 pixels and further refined in FREALIGN starting from the most recent set of alignments obtained with the binned data. The final map was obtained by averaging the two half-reconstructions in real space and corrected by a B-factor of -85 Angstrom^2 for the purpose of visualization.",
+      "id": "1",
+      "image_processing_id": "1",
+      "method": "phase residual minimization",
+      "nominal_pixel_size": 0.6375,
+      "num_particles": 11726,
+      "refinement_type": "HALF-MAPS REFINED INDEPENDENTLY",
+      "resolution": 3.2,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "details": "Individual frames of each movie were aligned by cross-correlation using the cumulative average of previously aligned frames as a reference to align the remaining frames. Parameters of the contrast transfer function for each micrograph were estimated from power spectra obtained using periodogram averaging with tiles of size 512x512 pixels extracted from all frames of each movie. These power spectra were then radially averaged and used to estimate the defocus for each image using frequencies in the 15.0-3.0 Angstrom range. CTF correction was done for each particle as implemented in FREALIGN's reconstruction protocol.",
+      "id": "1"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "details": "tetramer",
+      "id": "1",
+      "name": "Escherichia coli beta-galactosidase",
+      "parent_id": 0,
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 45.0,
+      "film_or_detector_model": "GATAN K2 (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "astigmatism": "Objective lens astigmatism was corrected at 105,000 times magnification.",
+      "calibrated_magnification": 105000,
+      "date": "2013-10-31T00:00:00.000+00:00",
+      "details": "Parallel beam illumination",
+      "detector_distance": 0.0,
+      "electron_beam_tilt_params": "5",
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.7,
+      "nominal_defocus_max": 2500.0,
+      "nominal_defocus_min": 1000.0,
+      "nominal_magnification": 105000,
+      "recording_temperature_maximum": 79.8,
+      "recording_temperature_minimum": 79.6,
+      "specimen_holder_model": "FEI TITAN KRIOS AUTOGRID HOLDER",
+      "specimen_holder_type": "Liquid nitrogen cooled",
+      "specimen_id": "1",
+      "temperature": 79.7,
+      "tilt_angle_max": 0.0,
+      "tilt_angle_min": 0.0
+    }
+  ],
+  "em_single_particle_entity": [
+    {
+      "id": 1,
+      "image_processing_id": "1",
+      "point_symmetry": "D2"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "MODEL FITTING",
+      "id": "1",
+      "name": "Coot"
+    },
+    {
+      "category": "MODEL FITTING",
+      "id": "2",
+      "name": "UCSF Chimera"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "3",
+      "image_processing_id": "1",
+      "name": "EMAN",
+      "version": "2"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "4",
+      "image_processing_id": "1",
+      "name": "FREALIGN"
+    }
+  ],
+  "em_specimen": [
+    {
+      "concentration": 2.3,
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "cryogen_name": "ETHANE",
+      "details": "Blot for 2 seconds before plunging into liquid ethane (LEICA EM GP).",
+      "humidity": 90.0,
+      "id": "1",
+      "instrument": "LEICA EM GP",
+      "method": "Blot for 2 seconds before plunging.",
+      "specimen_id": "1",
+      "temp": 90.15
+    }
+  ],
+  "entry": {
+    "id": "3J7H"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "id": "1"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "em_imaging_optics",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "em_software",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_struct_conn_angle",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_conn",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2014-07-30T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2014-08-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2014-08-27T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2018-07-18T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2024-02-21T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_imaging_optics.energyfilter_name",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_software.image_processing_id",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_software.name",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_auth_comp_id",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_auth_seq_id",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_atom_id",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_comp_id",
+      "ordinal": 9,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_seq_id",
+      "ordinal": 10,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_auth_comp_id",
+      "ordinal": 11,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_auth_seq_id",
+      "ordinal": 12,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_atom_id",
+      "ordinal": 13,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_comp_id",
+      "ordinal": 14,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_seq_id",
+      "ordinal": 15,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.value",
+      "ordinal": 16,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_dist_value",
+      "ordinal": 17,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_comp_id",
+      "ordinal": 18,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_seq_id",
+      "ordinal": 19,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_atom_id",
+      "ordinal": 20,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_comp_id",
+      "ordinal": 21,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_seq_id",
+      "ordinal": 22,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_asym_id",
+      "ordinal": 23,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_comp_id",
+      "ordinal": 24,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_seq_id",
+      "ordinal": 25,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-5995",
+      "db_name": "EMDB"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2014-06-30T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-25T10:29:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.492,
+      "atom_inclusion_all_atoms": 0.71,
+      "atom_inclusion_backbone": 0.81,
+      "author_provided_fsc_resolution_by_cutoff_halfbit": 3.3,
+      "author_provided_fsc_resolution_by_cutoff_onebit": 3.47,
+      "author_provided_fsc_resolution_by_cutoff_pt_143": 3.22,
+      "author_provided_fsc_resolution_by_cutoff_pt_333": 3.46,
+      "author_provided_fsc_resolution_by_cutoff_pt_5": 3.65,
+      "author_provided_fsc_resolution_by_cutoff_threesigma": 2.89,
+      "contour_level_primary_map": 0.0224,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.85,
+      "bonds_RMSZ": 0.34,
+      "clashscore": 132.89,
+      "num_H_reduce": 31164,
+      "num_angles_RMSZ": 46104,
+      "num_bonds_RMSZ": 33792,
+      "percent_ramachandran_outliers": 0.2,
+      "percent_rotamer_outliers": 12.24
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2014-06-30T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2014-07-30T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2024-02-21T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-5995"
+    ],
+    "entity_ids": [
+      "1",
+      "2"
+    ],
+    "entry_id": "3J7H",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 25071206,
+    "rcsb_id": "3J7H"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 64,
+    "deposited_atom_count": 32828,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 4088,
+    "deposited_nonpolymer_entity_instance_count": 4,
+    "deposited_polymer_entity_instance_count": 4,
+    "deposited_polymer_monomer_count": 4096,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 8,
+    "disulfide_bond_count": 0,
+    "entity_count": 2,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 12,
+    "molecular_weight": 466.51,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "MG"
+    ],
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.02,
+    "nonpolymer_molecular_weight_minimum": 0.02,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 116.6,
+    "polymer_molecular_weight_minimum": 116.6,
+    "polymer_monomer_count_maximum": 1024,
+    "polymer_monomer_count_minimum": 1024,
+    "resolution_combined": [
+      3.2
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "COOT",
+      "EMAN",
+      "FREALIGN",
+      "UCSF CHIMERA"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-5995",
+      "link": "https://www.emdataresource.org/EMD-5995",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+    "journal_id_ASTM": "PNASA6",
+    "journal_id_CSD": "0040",
+    "journal_id_ISSN": "0027-8424",
+    "journal_volume": "111",
+    "page_first": "11709",
+    "page_last": "11714",
+    "pdbx_database_id_DOI": "10.1073/pnas.1402809111",
+    "pdbx_database_id_PubMed": 25071206,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Bartesaghi, A.",
+      "Matthies, D.",
+      "Banerjee, S.",
+      "Merk, A.",
+      "Subramaniam, S."
+    ],
+    "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+    "title": "Structure of beta-galactosidase at 3.2- angstrom resolution obtained by cryo-electron microscopy.",
+    "year": 2014
+  },
+  "struct": {
+    "title": "Structure of beta-galactosidase at 3.2-A resolution obtained by cryo-electron microscopy"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "HYDROLASE",
+    "text": "hydrolase enzyme, homo-tetramer, protein complex, atomic resolution cryo-electron microscopy, direct electron detectors, single-particle cryo-EM, 3D reconstruction, HYDROLASE"
+  },
+  "rcsb_id": "3J7H"
+}

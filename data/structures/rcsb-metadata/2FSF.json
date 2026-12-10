@@ -1,0 +1,919 @@
+{
+  "audit_author": [
+    {
+      "name": "Papanikolau, Y.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Petratos, K.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Economou, A.",
+      "pdbx_ordinal": 3
+    }
+  ],
+  "cell": {
+    "Z_PDB": 4,
+    "angle_alpha": 90.0,
+    "angle_beta": 100.48,
+    "angle_gamma": 90.0,
+    "length_a": 75.03,
+    "length_b": 90.171,
+    "length_c": 163.049
+  },
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "J.Mol.Biol.",
+      "journal_id_ASTM": "JMOBAK",
+      "journal_id_CSD": "0070",
+      "journal_id_ISSN": "0022-2836",
+      "journal_volume": "366",
+      "page_first": "1545",
+      "page_last": "1557",
+      "pdbx_database_id_DOI": "10.1016/j.jmb.2006.12.049",
+      "pdbx_database_id_PubMed": 17229438,
+      "rcsb_authors": [
+        "Papanikolau, Y.",
+        "Papadovasilaki, M.",
+        "Ravelli, R.B.",
+        "McCarthy, A.A.",
+        "Cusack, S.",
+        "Economou, A.",
+        "Petratos, K."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "J Mol Biol",
+      "title": "Structure of dimeric SecA, the Escherichia coli preprotein translocase motor.",
+      "year": 2007
+    },
+    {
+      "country": "NE",
+      "id": "1",
+      "journal_abbrev": "Febs Lett.",
+      "journal_id_ASTM": "FEBLAL",
+      "journal_id_CSD": "0165",
+      "journal_id_ISSN": "0014-5793",
+      "journal_volume": "579",
+      "page_first": "1267",
+      "page_last": "1271",
+      "pdbx_database_id_DOI": "10.1016/j.febslet.2005.01.025",
+      "pdbx_database_id_PubMed": 15710424,
+      "rcsb_authors": [
+        "Karamanou, S.",
+        "Sianidis, G.",
+        "Gouridis, G.",
+        "Pozidis, C.",
+        "Papanikolau, Y.",
+        "Papanikou, E.",
+        "Economou, A."
+      ],
+      "rcsb_is_primary": "N",
+      "rcsb_journal_abbrev": "FEBS Lett",
+      "title": "Escherichia coli SecA truncated at its termini is functional and dimeric",
+      "year": 2005
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2FSF",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2fsf/pdb",
+      "pdbx_database_accession": "pdb_00002fsf"
+    },
+    {
+      "database_code": "RCSB036255",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000036255",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    },
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "2"
+    },
+    {
+      "crystal_id": "1",
+      "id": "3"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2003-08-02T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 4"
+    },
+    {
+      "detector": "CCD",
+      "diffrn_id": "2",
+      "pdbx_collection_date": "2004-06-11T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 4"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    },
+    {
+      "diffrn_id": "2",
+      "pdbx_diffrn_protocol": "MAD",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "ID14-4",
+      "pdbx_synchrotron_site": "ESRF",
+      "pdbx_wavelength_list": "0.9393",
+      "source": "SYNCHROTRON",
+      "type": "ESRF BEAMLINE ID14-4"
+    },
+    {
+      "diffrn_id": "2",
+      "pdbx_synchrotron_beamline": "ID14-4",
+      "pdbx_synchrotron_site": "ESRF",
+      "pdbx_wavelength_list": "0.97955, 0.97939, 0.97550",
+      "source": "SYNCHROTRON",
+      "type": "ESRF BEAMLINE ID14-4"
+    }
+  ],
+  "entry": {
+    "id": "2FSF"
+  },
+  "exptl": [
+    {
+      "crystals_number": 2,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.79,
+      "density_percent_sol": 55.96,
+      "id": "1"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2007-01-16T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-05-01T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2024-03-13T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "1TF5",
+      "db_name": "PDB"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "1M6N",
+      "db_name": "PDB"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "1NL3",
+      "db_name": "PDB"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2FSG",
+      "db_name": "PDB",
+      "details": "the same protein complexed with ATP"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2FSH",
+      "db_name": "PDB",
+      "details": "the same protein complexed with AMP-PNP"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2FSI",
+      "db_name": "PDB",
+      "details": "the same protein complexed with ADP"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBJ",
+    "recvd_initial_deposition_date": "2006-01-23T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-20T02:57:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2597,
+      "DCC_Rfree": 0.2973,
+      "EDS_R": 0.2658,
+      "EDS_R_warning": "The R factor obtained from EDS is 0.2658, which does not match the depositor's R factor of 0.213. Please interpret the results in this section carefully.",
+      "EDS_res_high": 2.0,
+      "EDS_res_low": 19.98,
+      "Fo_Fc_correlation": 0.927,
+      "I_over_sigma": "1.82(2.01A)",
+      "Padilla_Yeates_L2_mean": 0.331,
+      "Padilla_Yeates_L_mean": 0.498,
+      "Wilson_B_aniso": "[38.400,34.493,35.058,0.000,-1.963,0.000]",
+      "Wilson_B_estimate": 35.847,
+      "acentric_outliers": 21,
+      "bulk_solvent_b": 53.842,
+      "bulk_solvent_k": 0.38,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.109,
+      "data_completeness": 97.0,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 140049,
+      "number_reflns_R_free": 7010,
+      "percent_RSRZ_outliers": 31.72,
+      "percent_free_reflections": 4.86,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 3.93% of the height of the origin peak. No significant pseudotranslation is detected.",
+      "twin_fraction": "h,-k,-h-l:0.015"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.41,
+      "bonds_RMSZ": 1.73,
+      "clashscore": 11.7,
+      "num_H_reduce": 11191,
+      "num_angles_RMSZ": 15361,
+      "num_bonds_RMSZ": 11385,
+      "percent_ramachandran_outliers": 3.15,
+      "percent_rotamer_outliers": 10.79
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2006-01-23T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2007-01-16T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 3,
+    "revision_date": "2024-03-13T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2"
+    ],
+    "entry_id": "2FSF",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 17229438,
+    "rcsb_id": "2FSF"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 11637,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 1409,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 1706,
+    "deposited_solvent_atom_count": 434,
+    "deposited_unmodeled_polymer_monomer_count": 297,
+    "diffrn_radiation_wavelength_maximum": 0.9796,
+    "diffrn_radiation_wavelength_minimum": 0.9393,
+    "disulfide_bond_count": 0,
+    "entity_count": 2,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 194.14,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 97.07,
+    "polymer_molecular_weight_minimum": 97.07,
+    "polymer_monomer_count_maximum": 853,
+    "polymer_monomer_count_minimum": 853,
+    "resolution_combined": [
+      2.0
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CCP4",
+      "MOSFLM",
+      "PDB_EXTRACT",
+      "REFMAC",
+      "SHARP",
+      "SHELXD",
+      "XDS",
+      "XSCALE"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.0
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "J.Mol.Biol.",
+    "journal_id_ASTM": "JMOBAK",
+    "journal_id_CSD": "0070",
+    "journal_id_ISSN": "0022-2836",
+    "journal_volume": "366",
+    "page_first": "1545",
+    "page_last": "1557",
+    "pdbx_database_id_DOI": "10.1016/j.jmb.2006.12.049",
+    "pdbx_database_id_PubMed": 17229438,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Papanikolau, Y.",
+      "Papadovasilaki, M.",
+      "Ravelli, R.B.",
+      "McCarthy, A.A.",
+      "Cusack, S.",
+      "Economou, A.",
+      "Petratos, K."
+    ],
+    "rcsb_journal_abbrev": "J Mol Biol",
+    "title": "Structure of dimeric SecA, the Escherichia coli preprotein translocase motor.",
+    "year": 2007
+  },
+  "refine": [
+    {
+      "B_iso_mean": 46.246,
+      "aniso_B_1_1": 0.02,
+      "aniso_B_1_2": 0.0,
+      "aniso_B_1_3": 0.0,
+      "aniso_B_2_2": -0.02,
+      "aniso_B_2_3": 0.0,
+      "aniso_B_3_3": 0.01,
+      "correlation_coeff_Fo_to_Fc": 0.952,
+      "correlation_coeff_Fo_to_Fc_free": 0.928,
+      "details": "HYDROGENS HAVE BEEN ADDED IN THE RIDING POSITIONS",
+      "ls_R_factor_R_free": 0.261,
+      "ls_R_factor_R_work": 0.213,
+      "ls_R_factor_all": 0.215,
+      "ls_d_res_high": 2.0,
+      "ls_d_res_low": 19.98,
+      "ls_number_reflns_R_free": 7010,
+      "ls_number_reflns_all": 144187,
+      "ls_number_reflns_obs": 140049,
+      "ls_percent_reflns_R_free": 5.0,
+      "ls_percent_reflns_obs": 97.13,
+      "overall_SU_B": 9.476,
+      "overall_SU_ML": 0.135,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "THROUGHOUT",
+      "pdbx_ls_sigma_F": 0.0,
+      "pdbx_method_to_determine_struct": "MAD",
+      "pdbx_overall_ESU_R": 0.161,
+      "pdbx_overall_ESU_R_Free": 0.158,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_ion_probe_radii": 0.8,
+      "pdbx_solvent_shrinkage_radii": 0.8,
+      "pdbx_solvent_vdw_probe_radii": 1.2,
+      "pdbx_stereochemistry_target_values": "MAXIMUM LIKELIHOOD",
+      "solvent_model_details": "BABINET MODEL WITH MASK"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 2.0,
+      "d_res_low": 19.98,
+      "number_atoms_solvent": 434,
+      "number_atoms_total": 11637,
+      "pdbx_number_atoms_ligand": 0,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 11203,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.029,
+      "dev_ideal_target": 0.022,
+      "number": 11385,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_bond_refined_d"
+    },
+    {
+      "dev_ideal": 0.005,
+      "dev_ideal_target": 0.02,
+      "number": 10525,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_bond_other_d"
+    },
+    {
+      "dev_ideal": 2.21,
+      "dev_ideal_target": 1.967,
+      "number": 15361,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_angle_refined_deg"
+    },
+    {
+      "dev_ideal": 1.084,
+      "dev_ideal_target": 3.0,
+      "number": 24450,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_angle_other_deg"
+    },
+    {
+      "dev_ideal": 8.287,
+      "dev_ideal_target": 5.0,
+      "number": 1404,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_1_deg"
+    },
+    {
+      "dev_ideal": 36.257,
+      "dev_ideal_target": 24.167,
+      "number": 564,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_2_deg"
+    },
+    {
+      "dev_ideal": 19.515,
+      "dev_ideal_target": 15.0,
+      "number": 2102,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_3_deg"
+    },
+    {
+      "dev_ideal": 17.722,
+      "dev_ideal_target": 15.0,
+      "number": 102,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_4_deg"
+    },
+    {
+      "dev_ideal": 0.146,
+      "dev_ideal_target": 0.2,
+      "number": 1709,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.01,
+      "dev_ideal_target": 0.02,
+      "number": 12662,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_gen_planes_refined"
+    },
+    {
+      "dev_ideal": 0.002,
+      "dev_ideal_target": 0.02,
+      "number": 2260,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_gen_planes_other"
+    },
+    {
+      "dev_ideal": 0.241,
+      "dev_ideal_target": 0.2,
+      "number": 2866,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbd_refined"
+    },
+    {
+      "dev_ideal": 0.217,
+      "dev_ideal_target": 0.2,
+      "number": 11006,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbd_other"
+    },
+    {
+      "dev_ideal": 0.186,
+      "dev_ideal_target": 0.2,
+      "number": 5445,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbtor_refined"
+    },
+    {
+      "dev_ideal": 0.096,
+      "dev_ideal_target": 0.2,
+      "number": 6639,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbtor_other"
+    },
+    {
+      "dev_ideal": 0.215,
+      "dev_ideal_target": 0.2,
+      "number": 537,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_xyhbond_nbd_refined"
+    },
+    {
+      "dev_ideal": 0.11,
+      "dev_ideal_target": 0.2,
+      "number": 10,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_xyhbond_nbd_other"
+    },
+    {
+      "dev_ideal": 0.232,
+      "dev_ideal_target": 0.2,
+      "number": 42,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_vdw_refined"
+    },
+    {
+      "dev_ideal": 0.263,
+      "dev_ideal_target": 0.2,
+      "number": 191,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_vdw_other"
+    },
+    {
+      "dev_ideal": 0.343,
+      "dev_ideal_target": 0.2,
+      "number": 9,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_hbond_refined"
+    },
+    {
+      "dev_ideal": 2.102,
+      "dev_ideal_target": 1.5,
+      "number": 8899,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcbond_it"
+    },
+    {
+      "dev_ideal": 0.377,
+      "dev_ideal_target": 1.5,
+      "number": 2850,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcbond_other"
+    },
+    {
+      "dev_ideal": 2.207,
+      "dev_ideal_target": 2.0,
+      "number": 11280,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcangle_it"
+    },
+    {
+      "dev_ideal": 3.626,
+      "dev_ideal_target": 3.0,
+      "number": 4944,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scbond_it"
+    },
+    {
+      "dev_ideal": 5.085,
+      "dev_ideal_target": 4.5,
+      "number": 4081,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scangle_it"
+    }
+  ],
+  "reflns": [
+    {
+      "B_iso_Wilson_estimate": 50.972,
+      "d_resolution_high": 2.0,
+      "d_resolution_low": 20.0,
+      "number_all": 144187,
+      "number_obs": 140049,
+      "pdbx_Rmerge_I_obs": 0.042,
+      "pdbx_diffrn_id": [
+        "1",
+        "2"
+      ],
+      "pdbx_netI_over_sigmaI": 12.49,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 3.2,
+      "percent_possible_obs": 97.13
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 0.352,
+      "d_res_high": 2.0,
+      "d_res_low": 2.1,
+      "meanI_over_sigI_obs": 2.3,
+      "number_measured_obs": 32034,
+      "number_unique_obs": 16916,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.3,
+      "percent_possible_all": 86.7
+    },
+    {
+      "Rmerge_I_obs": 0.247,
+      "d_res_high": 2.1,
+      "d_res_low": 2.2,
+      "meanI_over_sigI_obs": 3.1,
+      "number_measured_obs": 28757,
+      "number_unique_obs": 14955,
+      "pdbx_ordinal": 2,
+      "percent_possible_all": 92.5
+    },
+    {
+      "Rmerge_I_obs": 0.185,
+      "d_res_high": 2.2,
+      "d_res_low": 2.3,
+      "meanI_over_sigI_obs": 3.9,
+      "number_measured_obs": 23770,
+      "number_unique_obs": 12458,
+      "pdbx_ordinal": 3,
+      "percent_possible_all": 92.5
+    },
+    {
+      "Rmerge_I_obs": 0.139,
+      "d_res_high": 2.3,
+      "d_res_low": 2.4,
+      "meanI_over_sigI_obs": 4.8,
+      "number_measured_obs": 20512,
+      "number_unique_obs": 10673,
+      "pdbx_ordinal": 4,
+      "percent_possible_all": 94.5
+    },
+    {
+      "Rmerge_I_obs": 0.11,
+      "d_res_high": 2.4,
+      "d_res_low": 2.5,
+      "meanI_over_sigI_obs": 5.7,
+      "number_measured_obs": 17661,
+      "number_unique_obs": 9176,
+      "pdbx_ordinal": 5,
+      "percent_possible_all": 95.3
+    },
+    {
+      "Rmerge_I_obs": 0.08,
+      "d_res_high": 2.5,
+      "d_res_low": 2.7,
+      "meanI_over_sigI_obs": 7.2,
+      "number_measured_obs": 27706,
+      "number_unique_obs": 14477,
+      "pdbx_ordinal": 6,
+      "percent_possible_all": 95.8
+    },
+    {
+      "Rmerge_I_obs": 0.057,
+      "d_res_high": 2.7,
+      "d_res_low": 3.0,
+      "meanI_over_sigI_obs": 11.2,
+      "number_measured_obs": 31847,
+      "number_unique_obs": 15432,
+      "pdbx_ordinal": 7,
+      "percent_possible_all": 97.0
+    },
+    {
+      "Rmerge_I_obs": 0.046,
+      "d_res_high": 3.0,
+      "d_res_low": 4.0,
+      "meanI_over_sigI_obs": 24.8,
+      "number_measured_obs": 89547,
+      "number_unique_obs": 24199,
+      "pdbx_ordinal": 8,
+      "percent_possible_all": 98.1
+    },
+    {
+      "Rmerge_I_obs": 0.034,
+      "d_res_high": 4.0,
+      "d_res_low": 5.0,
+      "meanI_over_sigI_obs": 33.3,
+      "number_measured_obs": 33419,
+      "number_unique_obs": 8768,
+      "pdbx_ordinal": 9,
+      "percent_possible_all": 98.6
+    },
+    {
+      "Rmerge_I_obs": 0.036,
+      "d_res_high": 5.0,
+      "d_res_low": 6.0,
+      "meanI_over_sigI_obs": 32.7,
+      "number_measured_obs": 14595,
+      "number_unique_obs": 3829,
+      "pdbx_ordinal": 10,
+      "percent_possible_all": 98.0
+    },
+    {
+      "Rmerge_I_obs": 0.034,
+      "d_res_high": 6.0,
+      "meanI_over_sigI_obs": 32.1,
+      "number_measured_obs": 15064,
+      "number_unique_obs": 4162,
+      "pdbx_ordinal": 11,
+      "percent_possible_all": 97.0
+    }
+  ],
+  "software": [
+    {
+      "classification": "data scaling",
+      "contact_author": "Wolfgang Kabsch",
+      "location": "http://www.mpimf-heidelberg.mpg.de/~kabsch/xds/xscale_program.html",
+      "name": "XSCALE",
+      "pdbx_ordinal": 1,
+      "type": "program"
+    },
+    {
+      "classification": "refinement",
+      "contact_author": "Murshudov, G.N.",
+      "contact_author_email": "ccp4@dl.ac.uk",
+      "language": "Fortran",
+      "location": "http://www.ccp4.ac.uk/main.html",
+      "name": "REFMAC",
+      "pdbx_ordinal": 2,
+      "type": "program",
+      "version": "5.2.0005"
+    },
+    {
+      "classification": "data extraction",
+      "contact_author": "PDB",
+      "contact_author_email": "sw-help@rcsb.rutgers.edu",
+      "date": "Nov. 1, 2005",
+      "language": "C++",
+      "location": "http://pdb.rutgers.edu/software/",
+      "name": "PDB_EXTRACT",
+      "pdbx_ordinal": 3,
+      "type": "package",
+      "version": "1.701"
+    },
+    {
+      "classification": "data reduction",
+      "name": "XDS",
+      "pdbx_ordinal": 4
+    },
+    {
+      "classification": "data reduction",
+      "name": "MOSFLM",
+      "pdbx_ordinal": 5
+    },
+    {
+      "classification": "data scaling",
+      "name": "CCP4",
+      "pdbx_ordinal": 6,
+      "version": "(SCALA)"
+    },
+    {
+      "classification": "phasing",
+      "name": "SHELXD",
+      "pdbx_ordinal": 7
+    },
+    {
+      "classification": "phasing",
+      "name": "SHARP",
+      "pdbx_ordinal": 8
+    }
+  ],
+  "struct": {
+    "title": "Escherichia coli SecA, the preprotein translocase dimeric ATPase"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "PROTEIN TRANSPORT",
+    "text": "ATPase, DNA-RNA helicase, Protein translocation, SecA, PROTEIN TRANSPORT"
+  },
+  "symmetry": {
+    "Int_Tables_number": 4,
+    "space_group_name_H_M": "P 1 21 1"
+  },
+  "rcsb_id": "2FSF"
+}

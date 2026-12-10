@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6a8cff"/>
+      <stop offset=".5" stop-color="#c58cff"/>
+      <stop offset="1" stop-color="#5fd6ff"/>
+    </linearGradient>
+    <linearGradient id="protein" x1="18" y1="14" x2="47" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff4a8"/>
+      <stop offset=".35" stop-color="#ff8fc5"/>
+      <stop offset=".65" stop-color="#8cf1c4"/>
+      <stop offset="1" stop-color="#9db7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <path d="M17 44c9-1 4-14 13-16 10-2 5-9 16-10" fill="none" stroke="url(#protein)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M18 20c8 2 6 8 13 10 8 3 7 11 17 13" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="18" cy="44" r="4" fill="#fff4a8"/>
+  <circle cx="46" cy="18" r="4" fill="#9db7ff"/>
+</svg>

@@ -1,0 +1,479 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0001-8106-1187",
+      "name": "Cassidy, C.K.",
+      "pdbx_ordinal": 1
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Commun Biol",
+      "journal_id_ISSN": "2399-3642",
+      "journal_volume": "3",
+      "page_first": "24",
+      "page_last": "24",
+      "pdbx_database_id_DOI": "10.1038/s42003-019-0748-0",
+      "pdbx_database_id_PubMed": 31925330,
+      "rcsb_authors": [
+        "Cassidy, C.K.",
+        "Himes, B.A.",
+        "Sun, D.",
+        "Ma, J.",
+        "Zhao, G.",
+        "Parkinson, J.S.",
+        "Stansfeld, P.J.",
+        "Luthey-Schulten, Z.",
+        "Zhang, P."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Commun Biol",
+      "title": "Structure and dynamics of the E. coli chemotaxis core signaling complex by cryo-electron tomography and molecular simulations.",
+      "year": 2020
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "6S1K",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb6s1k/pdb",
+      "pdbx_database_accession": "pdb_00006s1k"
+    },
+    {
+      "database_code": "D_1292102876",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-10050",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "details": "MDFF was used to flexible fit atomic models of E. coli chemosensory proteins",
+      "id": "1",
+      "ref_protocol": "FLEXIBLE FIT",
+      "ref_space": "REAL",
+      "target_criteria": "global correlation coefficeint"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 91636,
+      "resolution": 8.38,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2",
+        "3"
+      ],
+      "id": "1",
+      "name": "core signaling complex of bacterial chemotaxis",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "2D ARRAY",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SUBTOMOGRAM AVERAGING"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 1.3,
+      "film_or_detector_model": "GATAN ULTRASCAN 4000 (4k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "c2_aperture_diameter": 100.0,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI POLARA 300",
+      "mode": "BRIGHT FIELD",
+      "nominal_cs": 2.0,
+      "specimen_id": "1"
+    }
+  ],
+  "em_single_particle_entity": [
+    {
+      "id": 1,
+      "image_processing_id": "1",
+      "point_symmetry": "C2"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "CRYSTALLOGRAPHY MERGING",
+      "fitting_id": "1",
+      "id": "1",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "7"
+    },
+    {
+      "category": "OTHER",
+      "id": "8"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "details": "implemented in NAMD",
+      "fitting_id": "1",
+      "id": "9",
+      "name": "MDFF"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1"
+    }
+  ],
+  "em_specimen": [
+    {
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "cryogen_name": "ETHANE",
+      "id": "1",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "6S1K"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2020-01-22T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2024-05-15T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United Kingdom",
+      "funding_organization": "Biotechnology and Biological Sciences Research Council",
+      "grant_number": "BB/S003339/1",
+      "ordinal": 1
+    },
+    {
+      "country": "United States",
+      "funding_organization": "National Science Foundation (United States)",
+      "grant_number": "PHY1430124",
+      "ordinal": 2
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-10050",
+      "db_name": "EMDB"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2019-06-18T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-05T18:34:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.088,
+      "atom_inclusion_all_atoms": 0.55,
+      "atom_inclusion_backbone": 0.697,
+      "contour_level_primary_map": 2.15,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.55,
+      "bonds_RMSZ": 0.88,
+      "clashscore": -1.0,
+      "num_H_reduce": 17322,
+      "num_angles_RMSZ": 22952,
+      "num_bonds_RMSZ": 16982,
+      "percent_ramachandran_outliers": 0.4,
+      "percent_rotamer_outliers": 0.72
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2019-06-18T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2020-01-22T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2024-05-15T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-10050"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "6S1K",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pubmed_id": 31925330,
+    "rcsb_id": "6S1K"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 16884,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 2280,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 16,
+    "deposited_polymer_monomer_count": 8254,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 5974,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 893.05,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 3,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 3,
+    "polymer_entity_taxonomy_count": 3,
+    "polymer_molecular_weight_maximum": 71.45,
+    "polymer_molecular_weight_minimum": 18.1,
+    "polymer_monomer_count_maximum": 654,
+    "polymer_monomer_count_minimum": 167,
+    "resolution_combined": [
+      8.38
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "MDFF"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-10050",
+      "link": "https://www.emdataresource.org/EMD-10050",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Commun Biol",
+    "journal_id_ISSN": "2399-3642",
+    "journal_volume": "3",
+    "page_first": "24",
+    "page_last": "24",
+    "pdbx_database_id_DOI": "10.1038/s42003-019-0748-0",
+    "pdbx_database_id_PubMed": 31925330,
+    "rcsb_ORCID_identifiers": [
+      "0000-0001-8106-1187",
+      "?",
+      "0000-0003-0220-8844",
+      "?",
+      "0000-0003-0330-1581",
+      "0000-0001-8788-7844",
+      "0000-0001-8800-7669",
+      "0000-0001-9749-8367",
+      "0000-0003-1803-691X"
+    ],
+    "rcsb_authors": [
+      "Cassidy, C.K.",
+      "Himes, B.A.",
+      "Sun, D.",
+      "Ma, J.",
+      "Zhao, G.",
+      "Parkinson, J.S.",
+      "Stansfeld, P.J.",
+      "Luthey-Schulten, Z.",
+      "Zhang, P."
+    ],
+    "rcsb_journal_abbrev": "Commun Biol",
+    "title": "Structure and dynamics of the E. coli chemotaxis core signaling complex by cryo-electron tomography and molecular simulations.",
+    "year": 2020
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "E. coli Core Signaling Unit, carrying QQQQ receptor mutation"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "SIGNALING PROTEIN",
+    "text": "chemotaxis, methyl-accepting chemotaxis protein, histidine kinase, SIGNALING PROTEIN"
+  },
+  "rcsb_id": "6S1K"
+}

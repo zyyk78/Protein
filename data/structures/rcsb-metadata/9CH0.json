@@ -1,0 +1,757 @@
+{
+  "audit_author": [
+    {
+      "name": "Crone, K.K.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Labonte, J.W.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Elias, M.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Freeman, M.F.",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "cell": {
+    "Z_PDB": 4,
+    "angle_alpha": 90.01,
+    "angle_beta": 93.41,
+    "angle_gamma": 89.95,
+    "length_a": 52.13,
+    "length_b": 108.02,
+    "length_c": 58.59
+  },
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Protein Sci.",
+      "journal_id_ASTM": "PRCIEI",
+      "journal_id_CSD": "0795",
+      "journal_id_ISSN": "1469-896X",
+      "journal_volume": "34",
+      "page_first": "e70021",
+      "page_last": "e70021",
+      "pdbx_database_id_DOI": "10.1002/pro.70021",
+      "pdbx_database_id_PubMed": 39840790,
+      "rcsb_authors": [
+        "Crone, K.K.",
+        "Labonte, J.W.",
+        "Elias, M.H.",
+        "Freeman, M.F."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Protein Sci",
+      "title": "alpha-N-Methyltransferase regiospecificity is mediated by proximal, redundant enzyme-substrate interactions.",
+      "year": 2025
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "9CH0",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb9ch0/pdb",
+      "pdbx_database_accession": "pdb_00009ch0"
+    },
+    {
+      "database_code": "D_1000285493",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1",
+      "pdbx_serial_crystal_experiment": "N"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "PIXEL",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2021-11-16T00:00:00.000+00:00",
+      "type": "DECTRIS EIGER X 16M"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "23-ID-D",
+      "pdbx_synchrotron_site": "APS",
+      "pdbx_wavelength_list": "1.033167",
+      "source": "SYNCHROTRON",
+      "type": "APS BEAMLINE 23-ID-D"
+    }
+  ],
+  "entry": {
+    "id": "9CH0"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.17,
+      "density_percent_sol": 43.33,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pH": 5.5,
+      "pdbx_details": "240 mM sodium malonate pH 5.5 with 14% PEG 3350",
+      "temp": 298.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_struct_assembly_gen",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_struct_assembly_prop",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2025-01-29T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2025-02-05T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of General Medical Sciences (NIH/NIGMS)",
+      "grant_number": "R35GM133475",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "9CGW",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM) and RiPP precursor (SonA-I65W) heteromeric complex (no cofactor)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "7LTE",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM) and RiPP precursor (SonA) heteromeric complex (with SAH)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "7LTF",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM mutant Y58F) and RiPP precursor (SonA) heteromeric complex (no cofactor)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "7LTH",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM mutant Y93F) and RiPP precursor (SonA) heteromeric complex (no cofactor)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "7LTR",
+      "db_name": "PDB",
+      "details": "Structure of the heteromeric complex between the alpha-N-methyltransferase (SonM) and a truncated construct of the RiPP precursor (SonA) (with SAM)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "7LTS",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM mutant R67A) and RiPP precursor (SonA) heteromeric complex (with SAH)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "8T1T",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM) and RiPP precursor (SonA with QSY deletion) heteromeric complex (bound to SAM)"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "8T1S",
+      "db_name": "PDB",
+      "details": "Structure of the alpha-N-methyltransferase (SonM) and RiPP precursor (SonA with QSY deletion) heteromeric complex (bound to SAH)"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2024-07-01T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "7LTE",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,buster-report,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-05T16:58:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.3228,
+      "DCC_Rfree": 0.3521,
+      "EDS_R": 0.278,
+      "EDS_res_high": 2.2,
+      "EDS_res_low": 19.84,
+      "Fo_Fc_correlation": 0.907,
+      "I_over_sigma": "3.67(2.19A)",
+      "Padilla_Yeates_L2_mean": 0.502,
+      "Padilla_Yeates_L_mean": 0.639,
+      "Wilson_B_aniso": "[20.511,18.976,20.748,4.091,-0.428,-1.591]",
+      "Wilson_B_estimate": 19.953,
+      "acentric_outliers": 151,
+      "bulk_solvent_b": 8.217,
+      "bulk_solvent_k": 0.348,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.088,
+      "data_completeness": 97.27,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 63135,
+      "number_reflns_R_free": 3063,
+      "percent_RSRZ_outliers": 0.24,
+      "percent_free_reflections": 3.98,
+      "trans_NCS_details": "The analyses of the Patterson function reveals a significant off-origin peak that is 62.63 % of the origin peak, indicating pseudo-translational symmetry.  The chance of finding a peak of this or larger height by random in a structure without pseudo-translational symmetry is equal to 1.0947e-05. The detected translational NCS is most likely also responsible for the elevated intensity ratio.  See the relevant section of the logfile for more details.",
+      "twin_fraction": "-h,k,-l:0.137"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.87,
+      "bonds_RMSZ": 0.44,
+      "clashscore": 11.17,
+      "num_H_reduce": 9816,
+      "num_angles_RMSZ": 13677,
+      "num_bonds_RMSZ": 10070,
+      "percent_ramachandran_outliers": 0.24,
+      "percent_rotamer_outliers": 1.99
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2024-07-01T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2025-01-29T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2025-02-05T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1",
+      "2"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "entry_id": "9CH0",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "4",
+      "5"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pubmed_id": 39840790,
+    "rcsb_id": "9CH0"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 2,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 10132,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 1263,
+    "deposited_nonpolymer_entity_instance_count": 6,
+    "deposited_polymer_entity_instance_count": 8,
+    "deposited_polymer_monomer_count": 1364,
+    "deposited_solvent_atom_count": 170,
+    "deposited_unmodeled_polymer_monomer_count": 101,
+    "diffrn_radiation_wavelength_maximum": 1.0332,
+    "diffrn_radiation_wavelength_minimum": 1.0332,
+    "disulfide_bond_count": 0,
+    "entity_count": 6,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 2,
+    "inter_mol_metalic_bond_count": 7,
+    "molecular_weight": 153.39,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "ZN"
+    ],
+    "nonpolymer_entity_count": 2,
+    "nonpolymer_molecular_weight_maximum": 0.38,
+    "nonpolymer_molecular_weight_minimum": 0.07,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 3,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 3,
+    "polymer_entity_taxonomy_count": 4,
+    "polymer_molecular_weight_maximum": 29.07,
+    "polymer_molecular_weight_minimum": 8.86,
+    "polymer_monomer_count_maximum": 263,
+    "polymer_monomer_count_minimum": 78,
+    "resolution_combined": [
+      2.2
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "MOLREP",
+      "REFMAC",
+      "XDS",
+      "XSCALE"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.2
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Protein Sci.",
+    "journal_id_ASTM": "PRCIEI",
+    "journal_id_CSD": "0795",
+    "journal_id_ISSN": "1469-896X",
+    "journal_volume": "34",
+    "page_first": "e70021",
+    "page_last": "e70021",
+    "pdbx_database_id_DOI": "10.1002/pro.70021",
+    "pdbx_database_id_PubMed": 39840790,
+    "rcsb_ORCID_identifiers": [
+      "0000-0001-9888-4710",
+      "?",
+      "0000-0003-0406-7539",
+      "0000-0002-0491-9618"
+    ],
+    "rcsb_authors": [
+      "Crone, K.K.",
+      "Labonte, J.W.",
+      "Elias, M.H.",
+      "Freeman, M.F."
+    ],
+    "rcsb_journal_abbrev": "Protein Sci",
+    "title": "alpha-N-Methyltransferase regiospecificity is mediated by proximal, redundant enzyme-substrate interactions.",
+    "year": 2025
+  },
+  "refine": [
+    {
+      "B_iso_mean": 26.793,
+      "aniso_B_1_1": -7.77,
+      "aniso_B_1_2": 10.72,
+      "aniso_B_1_3": 0.63,
+      "aniso_B_2_2": 7.8,
+      "aniso_B_2_3": -4.88,
+      "aniso_B_3_3": -0.04,
+      "correlation_coeff_Fo_to_Fc": 0.902,
+      "correlation_coeff_Fo_to_Fc_free": 0.901,
+      "details": "HYDROGENS HAVE BEEN ADDED IN THE RIDING POSITIONS",
+      "ls_R_factor_R_free": 0.32685,
+      "ls_R_factor_R_work": 0.2918,
+      "ls_R_factor_obs": 0.29361,
+      "ls_d_res_high": 2.2,
+      "ls_d_res_low": 19.84,
+      "ls_number_reflns_R_free": 2767,
+      "ls_number_reflns_obs": 53537,
+      "ls_percent_reflns_R_free": 4.9,
+      "ls_percent_reflns_obs": 86.82,
+      "overall_SU_B": 8.389,
+      "overall_SU_ML": 0.225,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "THROUGHOUT",
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_overall_ESU_R": 0.128,
+      "pdbx_overall_ESU_R_Free": 0.071,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_ion_probe_radii": 0.8,
+      "pdbx_solvent_shrinkage_radii": 0.8,
+      "pdbx_solvent_vdw_probe_radii": 1.2,
+      "pdbx_stereochemistry_target_values": "MAXIMUM LIKELIHOOD",
+      "solvent_model_details": "BABINET MODEL WITH MASK"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "1",
+      "d_res_high": 2.2,
+      "d_res_low": 19.84,
+      "number_atoms_solvent": 170,
+      "number_atoms_total": 10132,
+      "pdbx_number_atoms_ligand": 2,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 9960,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.002,
+      "dev_ideal_target": 0.012,
+      "number": 10192,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_bond_refined_d"
+    },
+    {
+      "dev_ideal": 0.0,
+      "dev_ideal_target": 0.016,
+      "number": 9617,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_bond_other_d"
+    },
+    {
+      "dev_ideal": 0.849,
+      "dev_ideal_target": 1.81,
+      "number": 13861,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_angle_refined_deg"
+    },
+    {
+      "dev_ideal": 0.271,
+      "dev_ideal_target": 1.741,
+      "number": 22143,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_angle_other_deg"
+    },
+    {
+      "dev_ideal": 5.812,
+      "dev_ideal_target": 5.0,
+      "number": 1251,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_1_deg"
+    },
+    {
+      "dev_ideal": 5.811,
+      "dev_ideal_target": 5.0,
+      "number": 40,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_2_deg"
+    },
+    {
+      "dev_ideal": 13.839,
+      "dev_ideal_target": 10.0,
+      "number": 1668,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_3_deg"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_4_deg"
+    },
+    {
+      "dev_ideal": 0.038,
+      "dev_ideal_target": 0.2,
+      "number": 1557,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.002,
+      "dev_ideal_target": 0.02,
+      "number": 11920,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_gen_planes_refined"
+    },
+    {
+      "dev_ideal": 0.0,
+      "dev_ideal_target": 0.02,
+      "number": 2268,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_gen_planes_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbd_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbd_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbtor_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbtor_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_xyhbond_nbd_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_xyhbond_nbd_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_metal_ion_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_metal_ion_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_vdw_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_vdw_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_hbond_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_hbond_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_metal_ion_refined"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_metal_ion_other"
+    },
+    {
+      "dev_ideal": 2.464,
+      "dev_ideal_target": 2.598,
+      "number": 5053,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcbond_it"
+    },
+    {
+      "dev_ideal": 2.462,
+      "dev_ideal_target": 2.598,
+      "number": 5053,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcbond_other"
+    },
+    {
+      "dev_ideal": 3.716,
+      "dev_ideal_target": 4.651,
+      "number": 6290,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcangle_it"
+    },
+    {
+      "dev_ideal": 3.716,
+      "dev_ideal_target": 4.652,
+      "number": 6291,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcangle_other"
+    },
+    {
+      "dev_ideal": 2.558,
+      "dev_ideal_target": 2.885,
+      "number": 5139,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scbond_it"
+    },
+    {
+      "dev_ideal": 2.558,
+      "dev_ideal_target": 2.886,
+      "number": 5140,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scbond_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scangle_it"
+    },
+    {
+      "dev_ideal": 3.998,
+      "dev_ideal_target": 5.194,
+      "number": 7572,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scangle_other"
+    },
+    {
+      "dev_ideal": 6.162,
+      "dev_ideal_target": 28.05,
+      "number": 11553,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_long_range_B_refined"
+    },
+    {
+      "dev_ideal": 6.158,
+      "dev_ideal_target": 28.06,
+      "number": 11543,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_long_range_B_other"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_rigid_bond_restr"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_sphericity_free"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_sphericity_bonded"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 2.2,
+      "d_resolution_low": 19.84,
+      "number_obs": 56305,
+      "pdbx_CC_half": 0.995,
+      "pdbx_Rrim_I_all": 0.134,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 10.29,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.29,
+      "percent_possible_obs": 86.9
+    }
+  ],
+  "reflns_shell": [
+    {
+      "d_res_high": 2.2,
+      "d_res_low": 2.3,
+      "number_unique_obs": 6602,
+      "pdbx_CC_half": 0.935,
+      "pdbx_Rrim_I_all": 0.476,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1
+    }
+  ],
+  "software": [
+    {
+      "classification": "refinement",
+      "name": "REFMAC",
+      "pdbx_ordinal": 1,
+      "version": "5.8.0419"
+    },
+    {
+      "classification": "data reduction",
+      "name": "XDS",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "data scaling",
+      "name": "XSCALE",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "phasing",
+      "name": "MOLREP",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Structure of the alpha-N-methyltransferase (SonM) and RiPP precursor (SonA-I65W) heteromeric complex (bound to SAH)"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "Alpha-N-methyltransferase, TRANSFERASE"
+  },
+  "symmetry": {
+    "Int_Tables_number": 1,
+    "space_group_name_H_M": "P 1"
+  },
+  "rcsb_id": "9CH0"
+}

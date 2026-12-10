@@ -1,0 +1,838 @@
+{
+  "audit_author": [
+    {
+      "name": "Shuman, S.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Nandakumar, J.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Nair, P.A.",
+      "pdbx_ordinal": 3
+    }
+  ],
+  "cell": {
+    "Z_PDB": 4,
+    "angle_alpha": 90.0,
+    "angle_beta": 105.33,
+    "angle_gamma": 90.0,
+    "length_a": 110.441,
+    "length_b": 99.273,
+    "length_c": 86.245
+  },
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Mol.Cell",
+      "journal_id_ASTM": "MOCEFL",
+      "journal_id_CSD": "2168",
+      "journal_id_ISSN": "1097-2765",
+      "journal_volume": "26",
+      "page_first": "257",
+      "page_last": "271",
+      "pdbx_database_id_DOI": "10.1016/j.molcel.2007.02.026",
+      "pdbx_database_id_PubMed": 17466627,
+      "rcsb_authors": [
+        "Nandakumar, J.",
+        "Nair, P.A.",
+        "Shuman, S."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Mol Cell",
+      "title": "Last Stop on the Road to Repair: Structure of E. coli DNA Ligase Bound to Nicked DNA-Adenylate.",
+      "year": 2007
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2OWO",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2owo/pdb",
+      "pdbx_database_accession": "pdb_00002owo"
+    },
+    {
+      "database_code": "PD0978",
+      "database_id": "NDB"
+    },
+    {
+      "database_code": "RCSB041677",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000041677",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2006-12-19T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 4"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "monochromator": "SI(111)",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "24-ID-C",
+      "pdbx_synchrotron_site": "APS",
+      "pdbx_wavelength_list": "0.9792",
+      "source": "SYNCHROTRON",
+      "type": "APS BEAMLINE 24-ID-C"
+    }
+  ],
+  "entry": {
+    "id": "2OWO"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.52,
+      "density_percent_sol": 51.28,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, SITTING DROP",
+      "pH": 6.0,
+      "pdbx_details": "EcoLigA (0.3 mM) was reacted with 5 mM MgCl2 and 0.3 mM NAD+ for 30 min at 22  C. The ligase-adenylylation reaction was then quenched by adding 10 mM EDTA. The mixture was supplemented with 26-bp nicked duplex DNA (0.318 mM). This LigA-nucleic acid solution was mixed 1:2 with a well solution containing 200 mM ammonium sulfate, 50 mM sodium acetate, 24% PEG-4000. Crystals were grown at 22  C by the sitting drop vapor diffusion method. Crystals appeared after 3 days. The crystals were transferred serially to solutions containing 5% glycerol/24% PEG-4000, 10% glycerol/26% PEG-4000, 15% glycerol/28% PEG-4000, and 20% glycerol/30% PEG-4000 in 100 mM ammonium sulfate, 50 mM sodium acetate, after which they were flash-frozen in liquid nitrogen. , pH 6.0, VAPOR DIFFUSION, SITTING DROP, temperature 295K",
+      "temp": 295.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "software",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_struct_conn_angle",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_conn",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Source and taxonomy",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2007-05-15T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-05-01T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2017-10-18T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2023-08-30T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_auth_seq_id",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_seq_id",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_auth_seq_id",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_seq_id",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.value",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_dist_value",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_leaving_atom_flag",
+      "ordinal": 9,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_comp_id",
+      "ordinal": 10,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_seq_id",
+      "ordinal": 11,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_asym_id",
+      "ordinal": 12,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_atom_id",
+      "ordinal": 13,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_comp_id",
+      "ordinal": 14,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_seq_id",
+      "ordinal": 15,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_comp_id",
+      "ordinal": 16,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_seq_id",
+      "ordinal": 17,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_asym_id",
+      "ordinal": 18,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_atom_id",
+      "ordinal": 19,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_comp_id",
+      "ordinal": 20,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_seq_id",
+      "ordinal": 21,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_asym_id",
+      "ordinal": 22,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_comp_id",
+      "ordinal": 23,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_site.pdbx_auth_seq_id",
+      "ordinal": 24,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2007-02-16T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "1TA8",
+      "details": "1. EfaLigA (aa 71-317 from PDB 1TA8)  2. TfiLigA (aa 433-584 and 321-391 from PDB 1V9P)",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    },
+    {
+      "accession_code": "1V9P",
+      "details": "1. EfaLigA (aa 71-317 from PDB 1TA8)  2. TfiLigA (aa 433-584 and 321-391 from PDB 1V9P)",
+      "id": 2,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,buster-report,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-09T14:25:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2222,
+      "DCC_Rfree": 0.2202,
+      "EDS_R": 0.2172,
+      "EDS_res_high": 2.3,
+      "EDS_res_low": 30.34,
+      "Fo_Fc_correlation": 0.936,
+      "I_over_sigma": "3.62(2.31A)",
+      "Padilla_Yeates_L2_mean": 0.327,
+      "Padilla_Yeates_L_mean": 0.494,
+      "Wilson_B_aniso": "[28.807,33.412,37.427,0.000,3.284,0.000]",
+      "Wilson_B_estimate": 32.731,
+      "acentric_outliers": 0,
+      "bulk_solvent_b": 42.813,
+      "bulk_solvent_k": 0.334,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.26,
+      "data_completeness": 98.44,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 39098,
+      "number_reflns_R_free": 1955,
+      "percent_RSRZ_outliers": 5.34,
+      "percent_free_reflections": 5.0,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 5.07% of the height of the origin peak. No significant pseudotranslation is detected."
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.91,
+      "bonds_RMSZ": 0.39,
+      "clashscore": 13.84,
+      "num_H_reduce": 5170,
+      "num_angles_RMSZ": 8100,
+      "num_bonds_RMSZ": 5817,
+      "percent_ramachandran_outliers": 0.86,
+      "percent_rotamer_outliers": 3.9
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2007-02-16T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2007-05-15T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2023-08-30T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "entry_id": "2OWO",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "5",
+      "6",
+      "7"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pubmed_id": 17466627,
+    "rcsb_id": "2OWO"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 5991,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 638,
+    "deposited_nonpolymer_entity_instance_count": 6,
+    "deposited_polymer_entity_instance_count": 4,
+    "deposited_polymer_monomer_count": 723,
+    "deposited_solvent_atom_count": 320,
+    "deposited_unmodeled_polymer_monomer_count": 85,
+    "diffrn_radiation_wavelength_maximum": 0.9792,
+    "diffrn_radiation_wavelength_minimum": 0.9792,
+    "disulfide_bond_count": 0,
+    "entity_count": 8,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 3,
+    "inter_mol_metalic_bond_count": 4,
+    "molecular_weight": 90.46,
+    "na_polymer_entity_types": "Other",
+    "ndb_struct_conf_na_feature_combined": [
+      "b-form double helix",
+      "double helix"
+    ],
+    "nonpolymer_bound_components": [
+      "AMP",
+      "ZN"
+    ],
+    "nonpolymer_entity_count": 3,
+    "nonpolymer_molecular_weight_maximum": 0.35,
+    "nonpolymer_molecular_weight_minimum": 0.07,
+    "polymer_composition": "protein/NA",
+    "polymer_entity_count": 4,
+    "polymer_entity_count_DNA": 3,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 3,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 73.7,
+    "polymer_molecular_weight_minimum": 3.95,
+    "polymer_monomer_count_maximum": 671,
+    "polymer_monomer_count_minimum": 13,
+    "resolution_combined": [
+      2.3
+    ],
+    "selected_polymer_entity_types": "Protein/NA",
+    "software_programs_combined": [
+      "ADSC",
+      "CNS",
+      "DENZO",
+      "MOLREP",
+      "PDB_EXTRACT",
+      "SCALEPACK"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.3
+    }
+  },
+  "rcsb_external_references": [
+    {
+      "id": "2OWO",
+      "link": "https://nakb.org/atlas=2OWO",
+      "type": "NAKB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Mol.Cell",
+    "journal_id_ASTM": "MOCEFL",
+    "journal_id_CSD": "2168",
+    "journal_id_ISSN": "1097-2765",
+    "journal_volume": "26",
+    "page_first": "257",
+    "page_last": "271",
+    "pdbx_database_id_DOI": "10.1016/j.molcel.2007.02.026",
+    "pdbx_database_id_PubMed": 17466627,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Nandakumar, J.",
+      "Nair, P.A.",
+      "Shuman, S."
+    ],
+    "rcsb_journal_abbrev": "Mol Cell",
+    "title": "Last Stop on the Road to Repair: Structure of E. coli DNA Ligase Bound to Nicked DNA-Adenylate.",
+    "year": 2007
+  },
+  "refine": [
+    {
+      "B_iso_mean": 39.4,
+      "aniso_B_1_1": -2.82,
+      "aniso_B_1_2": 0.0,
+      "aniso_B_1_3": 4.85,
+      "aniso_B_2_2": -0.38,
+      "aniso_B_2_3": 0.0,
+      "aniso_B_3_3": 3.2,
+      "ls_R_factor_R_free": 0.254,
+      "ls_R_factor_R_free_error": 0.006,
+      "ls_R_factor_R_work": 0.217,
+      "ls_d_res_high": 2.3,
+      "ls_d_res_low": 30.34,
+      "ls_number_reflns_R_free": 1959,
+      "ls_number_reflns_all": 39734,
+      "ls_number_reflns_obs": 39098,
+      "ls_percent_reflns_R_free": 5.0,
+      "ls_percent_reflns_obs": 98.4,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_data_cutoff_high_absF": 1955275.25,
+      "pdbx_data_cutoff_low_absF": 0.0,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_isotropic_thermal_model": "RESTRAINED",
+      "pdbx_ls_cross_valid_method": "THROUGHOUT",
+      "pdbx_ls_sigma_F": 0.0,
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_starting_model": "1. EfaLigA (aa 71-317 from PDB 1TA8) \n2. TfiLigA (aa 433-584 and 321-391 from PDB 1V9P)",
+      "solvent_model_details": "FLAT MODEL",
+      "solvent_model_param_bsol": 34.033,
+      "solvent_model_param_ksol": 0.328
+    }
+  ],
+  "refine_analyze": [
+    {
+      "Luzzati_coordinate_error_free": 0.37,
+      "Luzzati_coordinate_error_obs": 0.3,
+      "Luzzati_d_res_low_obs": 5.0,
+      "Luzzati_sigma_a_free": 0.35,
+      "Luzzati_sigma_a_obs": 0.3,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 2.3,
+      "d_res_low": 30.34,
+      "number_atoms_solvent": 320,
+      "number_atoms_total": 5991,
+      "pdbx_number_atoms_ligand": 44,
+      "pdbx_number_atoms_nucleic_acid": 1062,
+      "pdbx_number_atoms_protein": 4565,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.006,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_bond_d"
+    },
+    {
+      "dev_ideal": 1.2,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_angle_deg"
+    },
+    {
+      "dev_ideal": 21.4,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 1.01,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_improper_angle_d"
+    },
+    {
+      "dev_ideal": 1.34,
+      "dev_ideal_target": 1.5,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_mcbond_it"
+    },
+    {
+      "dev_ideal": 2.18,
+      "dev_ideal_target": 2.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_mcangle_it"
+    },
+    {
+      "dev_ideal": 2.05,
+      "dev_ideal_target": 2.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_scbond_it"
+    },
+    {
+      "dev_ideal": 3.06,
+      "dev_ideal_target": 2.5,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_scangle_it"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 2.3,
+      "d_resolution_low": 40.0,
+      "number_all": 39615,
+      "number_obs": 39100,
+      "observed_criterion_sigma_F": -3.0,
+      "pdbx_Rmerge_I_obs": 0.084,
+      "pdbx_chi_squared": 1.503,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 12.0,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 4.0,
+      "percent_possible_obs": 98.7
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 0.422,
+      "d_res_high": 2.3,
+      "d_res_low": 2.38,
+      "number_unique_all": 3598,
+      "pdbx_chi_squared": 1.103,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 3.5,
+      "percent_possible_all": 91.2
+    }
+  ],
+  "software": [
+    {
+      "classification": "data reduction",
+      "contact_author": "Zbyszek Otwinowski",
+      "contact_author_email": "zbyszek@mix.swmed.edu",
+      "location": "http://www.lnls.br/infra/linhasluz/denzo-hkl.htm",
+      "name": "DENZO",
+      "pdbx_ordinal": 1,
+      "type": "package"
+    },
+    {
+      "classification": "data scaling",
+      "contact_author": "Zbyszek Otwinowski",
+      "contact_author_email": "zbyszek@mix.swmed.edu",
+      "location": "http://www.lnls.br/infra/linhasluz/denzo-hkl.htm",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 2,
+      "type": "package"
+    },
+    {
+      "classification": "refinement",
+      "contact_author": "Axel T. Brunger",
+      "contact_author_email": "axel.brunger@yale.edu",
+      "language": "Fortran_77",
+      "location": "http://cns.csb.yale.edu/v1.1/",
+      "name": "CNS",
+      "pdbx_ordinal": 3,
+      "type": "package",
+      "version": "1.1"
+    },
+    {
+      "classification": "data extraction",
+      "contact_author": "PDB",
+      "contact_author_email": "sw-help@rcsb.rutgers.edu",
+      "date": "April. 3, 2006",
+      "language": "C++",
+      "location": "http://pdb.rutgers.edu/software/",
+      "name": "PDB_EXTRACT",
+      "pdbx_ordinal": 4,
+      "type": "package",
+      "version": "2.000"
+    },
+    {
+      "classification": "data collection",
+      "name": "ADSC",
+      "pdbx_ordinal": 5,
+      "version": "QUANTUM"
+    },
+    {
+      "classification": "phasing",
+      "name": "MOLREP",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "struct": {
+    "title": "Last Stop on the Road to Repair: Structure of E.coli DNA Ligase Bound to Nicked DNA-Adenylate"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "LIGASE/DNA",
+    "text": "DNA, Ligase, Protein-DNA complex, LIGASE-DNA COMPLEX"
+  },
+  "symmetry": {
+    "Int_Tables_number": 5,
+    "space_group_name_H_M": "C 1 2 1"
+  },
+  "rcsb_id": "2OWO"
+}

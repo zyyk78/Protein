@@ -1,0 +1,731 @@
+{
+  "audit_author": [
+    {
+      "name": "Skordalakes, E.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Berger, J.M.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "cell": {
+    "Z_PDB": 24,
+    "angle_alpha": 90.0,
+    "angle_beta": 95.86,
+    "angle_gamma": 90.0,
+    "length_a": 118.556,
+    "length_b": 204.327,
+    "length_c": 147.37
+  },
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Cell(Cambridge,Mass.)",
+      "journal_id_ASTM": "CELLB5",
+      "journal_id_CSD": "0998",
+      "journal_id_ISSN": "0092-8674",
+      "journal_volume": "114",
+      "page_first": "135",
+      "page_last": "146",
+      "pdbx_database_id_DOI": "10.1016/S0092-8674(03)00512-9",
+      "pdbx_database_id_PubMed": 12859904,
+      "rcsb_authors": [
+        "Skordalakes, E.",
+        "Berger, J.M."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Cell",
+      "title": "Structure of the Rho transcription terminator: mechanism of mRNA recognition and helicase loading",
+      "year": 2003
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "1PV4",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb1pv4/pdb",
+      "pdbx_database_accession": "pdb_00001pv4"
+    },
+    {
+      "database_code": "PD0456",
+      "database_id": "NDB"
+    },
+    {
+      "database_code": "RCSB019595",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000019595",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 95.0,
+      "crystal_id": "1",
+      "id": "1"
+    },
+    {
+      "crystal_id": "1",
+      "id": "2"
+    },
+    {
+      "crystal_id": "1",
+      "id": "1,2"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "details": "mirrors",
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2002-02-10T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 4"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "MAD",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    },
+    {
+      "diffrn_id": "2",
+      "pdbx_diffrn_protocol": "SAD",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "8.3.1",
+      "pdbx_synchrotron_site": "ALS",
+      "pdbx_wavelength_list": "1.05, 1.0, 0.9794",
+      "source": "SYNCHROTRON",
+      "type": "ALS BEAMLINE 8.3.1"
+    }
+  ],
+  "entry": {
+    "id": "1PV4"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 3.06,
+      "density_percent_sol": 59.84,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pH": 6.5,
+      "pdbx_details": "0.05M Nacacodylate (pH 6.5), 0.05M NaCl, 2.5% PEG 8K, 20% glycerol, 0.3mM n-Nonyl-beta-D-thiomaltoside, 1mM TCEP,\nVAPOR DIFFUSION, HANGING DROP, temperature 18K",
+      "temp": 291.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "exptl_crystal_grow",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_modification_feature",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_conn",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Advisory",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 7,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2003-07-22T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-04-29T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2018-01-31T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2024-10-09T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.pdbx_details",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.temp",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 4,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_leaving_atom_flag",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "1PVO",
+      "db_name": "PDB",
+      "details": "X-ray crystal structure of Rho transcription termination factor in complex with ssRNA substrate and ANPPNP"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2003-06-26T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-06T22:16:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "PARTIAL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2444,
+      "DCC_Rfree": 0.2684,
+      "EDS_R": 0.2566,
+      "EDS_res_high": 3.0,
+      "EDS_res_low": 20.0,
+      "Fo_Fc_correlation": 0.911,
+      "I_over_sigma": "1.97(2.90A)",
+      "Padilla_Yeates_L2_mean": 0.335,
+      "Padilla_Yeates_L_mean": 0.501,
+      "Wilson_B_aniso": "[83.034,97.248,83.009,0.000,-7.510,0.000]",
+      "Wilson_B_estimate": 86.651,
+      "acentric_outliers": 0,
+      "bulk_solvent_b": 89.483,
+      "bulk_solvent_k": 0.29,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.162,
+      "data_completeness": 96.65,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 74391,
+      "number_reflns_R_free": 3735,
+      "percent_RSRZ_outliers": 3.98,
+      "percent_free_reflections": 5.02,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 3.08% of the height of the origin peak. No significant pseudotranslation is detected."
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.09,
+      "bonds_RMSZ": 0.83,
+      "clashscore": 42.85,
+      "num_H_reduce": 19396,
+      "num_angles_RMSZ": 25765,
+      "num_bonds_RMSZ": 19229,
+      "percent_ramachandran_outliers": 3.02,
+      "percent_rotamer_outliers": 16.59
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2003-06-26T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2003-07-22T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 4,
+    "revision_date": "2024-10-09T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "1PV4",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "pubmed_id": 12859904,
+    "rcsb_id": "1PV4"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 1,
+    "deposited_atom_count": 19077,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 2407,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 11,
+    "deposited_polymer_monomer_count": 2524,
+    "deposited_solvent_atom_count": 41,
+    "deposited_unmodeled_polymer_monomer_count": 117,
+    "diffrn_radiation_wavelength_maximum": 1.05,
+    "diffrn_radiation_wavelength_minimum": 0.9794,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 169,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 289.59,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "protein/NA",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 1,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 1,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 47.82,
+    "polymer_molecular_weight_minimum": 0.53,
+    "polymer_monomer_count_maximum": 419,
+    "polymer_monomer_count_minimum": 2,
+    "resolution_combined": [
+      3.0
+    ],
+    "selected_polymer_entity_types": "Protein/NA",
+    "software_programs_combined": [
+      "HKL-2000",
+      "MLPHARE",
+      "REFMAC",
+      "SCALEPACK",
+      "SHARP",
+      "SOLVE"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 3.0
+    }
+  },
+  "rcsb_external_references": [
+    {
+      "id": "1PV4",
+      "link": "https://nakb.org/atlas=1PV4",
+      "type": "NAKB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Cell(Cambridge,Mass.)",
+    "journal_id_ASTM": "CELLB5",
+    "journal_id_CSD": "0998",
+    "journal_id_ISSN": "0092-8674",
+    "journal_volume": "114",
+    "page_first": "135",
+    "page_last": "146",
+    "pdbx_database_id_DOI": "10.1016/S0092-8674(03)00512-9",
+    "pdbx_database_id_PubMed": 12859904,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Skordalakes, E.",
+      "Berger, J.M."
+    ],
+    "rcsb_journal_abbrev": "Cell",
+    "title": "Structure of the Rho transcription terminator: mechanism of mRNA recognition and helicase loading",
+    "year": 2003
+  },
+  "refine": [
+    {
+      "B_iso_mean": 62.668,
+      "aniso_B_1_1": -1.14,
+      "aniso_B_1_2": 0.0,
+      "aniso_B_1_3": -2.27,
+      "aniso_B_2_2": 2.01,
+      "aniso_B_2_3": 0.0,
+      "aniso_B_3_3": -1.33,
+      "correlation_coeff_Fo_to_Fc": 0.887,
+      "correlation_coeff_Fo_to_Fc_free": 0.864,
+      "ls_R_factor_R_free": 0.29633,
+      "ls_R_factor_R_work": 0.26997,
+      "ls_R_factor_all": 0.27132,
+      "ls_R_factor_obs": 0.27132,
+      "ls_d_res_high": 3.0,
+      "ls_d_res_low": 20.0,
+      "ls_number_reflns_R_free": 3379,
+      "ls_number_reflns_all": 77075,
+      "ls_number_reflns_obs": 63958,
+      "ls_percent_reflns_R_free": 5.0,
+      "ls_percent_reflns_obs": 97.9,
+      "overall_SU_B": 19.137,
+      "overall_SU_ML": 0.365,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_TLS_residual_ADP_flag": "LIKELY RESIDUAL",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "THROUGHOUT",
+      "pdbx_ls_sigma_F": 0.0,
+      "pdbx_method_to_determine_struct": "SIR, MAD",
+      "pdbx_overall_ESU_R_Free": 0.499,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_ion_probe_radii": 0.8,
+      "pdbx_solvent_shrinkage_radii": 0.8,
+      "pdbx_solvent_vdw_probe_radii": 1.4,
+      "pdbx_stereochemistry_target_values": "MAXIMUM LIKELIHOOD",
+      "solvent_model_details": "BABINET MODEL WITH MASK"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 3.0,
+      "d_res_low": 20.0,
+      "number_atoms_solvent": 41,
+      "number_atoms_total": 19077,
+      "pdbx_number_atoms_ligand": 0,
+      "pdbx_number_atoms_nucleic_acid": 190,
+      "pdbx_number_atoms_protein": 18846,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.014,
+      "dev_ideal_target": 0.022,
+      "number": 19317,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_bond_refined_d"
+    },
+    {
+      "dev_ideal": 1.467,
+      "dev_ideal_target": 1.989,
+      "number": 26029,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_angle_refined_deg"
+    },
+    {
+      "dev_ideal": 5.735,
+      "dev_ideal_target": 5.0,
+      "number": 2373,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_dihedral_angle_1_deg"
+    },
+    {
+      "dev_ideal": 0.103,
+      "dev_ideal_target": 0.2,
+      "number": 2989,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.007,
+      "dev_ideal_target": 0.02,
+      "number": 14170,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_gen_planes_refined"
+    },
+    {
+      "dev_ideal": 0.311,
+      "dev_ideal_target": 0.2,
+      "number": 10432,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_nbd_refined"
+    },
+    {
+      "dev_ideal": 0.21,
+      "dev_ideal_target": 0.2,
+      "number": 931,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_xyhbond_nbd_refined"
+    },
+    {
+      "dev_ideal": 0.343,
+      "dev_ideal_target": 0.2,
+      "number": 69,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_vdw_refined"
+    },
+    {
+      "dev_ideal": 0.27,
+      "dev_ideal_target": 0.2,
+      "number": 6,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_symmetry_hbond_refined"
+    },
+    {
+      "dev_ideal": 0.796,
+      "dev_ideal_target": 1.5,
+      "number": 11903,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcbond_it"
+    },
+    {
+      "dev_ideal": 1.533,
+      "dev_ideal_target": 2.0,
+      "number": 19211,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_mcangle_it"
+    },
+    {
+      "dev_ideal": 2.16,
+      "dev_ideal_target": 3.0,
+      "number": 7414,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scbond_it"
+    },
+    {
+      "dev_ideal": 3.767,
+      "dev_ideal_target": 4.5,
+      "number": 6818,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "r_scangle_it"
+    }
+  ],
+  "reflns": [
+    {
+      "B_iso_Wilson_estimate": 89.4,
+      "d_resolution_high": 3.0,
+      "d_resolution_low": 50.0,
+      "number_all": 74391,
+      "number_obs": 63958,
+      "observed_criterion_sigma_F": 3.0,
+      "observed_criterion_sigma_I": 3.0,
+      "pdbx_Rsym_value": 0.046,
+      "pdbx_diffrn_id": [
+        "1",
+        "2"
+      ],
+      "pdbx_netI_over_sigmaI": 15.5,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.2,
+      "percent_possible_obs": 96.1
+    }
+  ],
+  "reflns_shell": [
+    {
+      "d_res_high": 3.0,
+      "d_res_low": 3.12,
+      "meanI_over_sigI_obs": 3.5,
+      "pdbx_Rsym_value": 0.272,
+      "pdbx_diffrn_id": [
+        "1",
+        "2"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.2,
+      "percent_possible_all": 98.5
+    }
+  ],
+  "software": [
+    {
+      "classification": "refinement",
+      "name": "REFMAC",
+      "pdbx_ordinal": 1,
+      "version": "5.1.24"
+    },
+    {
+      "classification": "data reduction",
+      "name": "HKL-2000",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "data scaling",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "phasing",
+      "name": "SOLVE",
+      "pdbx_ordinal": 4
+    },
+    {
+      "classification": "phasing",
+      "name": "MLPHARE",
+      "pdbx_ordinal": 5
+    },
+    {
+      "classification": "phasing",
+      "name": "SHARP",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "struct": {
+    "title": "X-ray crystal structure of the Rho transcription termination factor in complex with single stranded DNA"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "Transcription/DNA",
+    "text": "PROTEIN-ssDNA COMPLEX, Transcription-DNA COMPLEX"
+  },
+  "symmetry": {
+    "Int_Tables_number": 5,
+    "space_group_name_H_M": "C 1 2 1"
+  },
+  "rcsb_id": "1PV4"
+}

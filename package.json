@@ -1,0 +1,16 @@
+{
+  "name": "hvv-acgn100b",
+  "version": "1.0.0",
+  "private": true,
+  "description": "大肠杆菌 K-12 KEGG 蛋白抽卡图鉴：1,253 个蛋白、43 条通路、RCSB 与 AlphaFold 结构卡面",
+  "scripts": {
+    "start": "node server.js 8787",
+    "art": "node download-art.js",
+    "build:pool": "node scripts/build-kegg-pool.mjs",
+    "fetch:structures": "node scripts/fetch-alphafold.mjs",
+    "fetch:variants": "node scripts/fetch-structure-variants.mjs",
+    "render:cards": "node scripts/render-protein-cards.mjs",
+    "render:common": "node scripts/render-protein-cards.mjs --common-only",
+    "check": "node scripts/check-pool.mjs"
+  }
+}

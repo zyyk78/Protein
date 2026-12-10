@@ -1,0 +1,520 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0002-0240-6528",
+      "name": "Heikkinen, H.A.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0001-9425-3524",
+      "name": "Aranko, S.A.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "identifier_ORCID": "0000-0001-7376-5264",
+      "name": "Iwai, H.",
+      "pdbx_ordinal": 3
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "J.Magn.Reson.",
+      "journal_id_ASTM": "JOMRA4",
+      "journal_id_CSD": "0624",
+      "journal_id_ISSN": "0022-2364",
+      "journal_volume": "338",
+      "page_first": "107195",
+      "page_last": "107195",
+      "pdbx_database_id_DOI": "10.1016/j.jmr.2022.107195",
+      "pdbx_database_id_PubMed": 35398651,
+      "rcsb_authors": [
+        "Heikkinen, H.A.",
+        "Aranko, A.S.",
+        "Iwai, H."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "J Magn Reson (1969",
+      "title": "The NMR structure of the engineered halophilic DnaE intein for segmental isotopic labeling using conditional protein splicing.",
+      "year": 2022
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "7QIL",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb7qil/pdb",
+      "pdbx_database_accession": "pdb_00007qil"
+    },
+    {
+      "database_code": "D_1292119718",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "34695",
+      "database_id": "BMRB",
+      "pdbx_DOI": "10.13018/BMR34695"
+    }
+  ],
+  "entry": {
+    "id": "7QIL"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2022-04-27T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2024-06-19T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "funding_organization": "Academy of Finland",
+      "grant_number": "131413",
+      "ordinal": 1
+    },
+    {
+      "funding_organization": "Academy of Finland",
+      "grant_number": "137995",
+      "ordinal": 2
+    },
+    {
+      "funding_organization": "Academy of Finland",
+      "grant_number": "277335",
+      "ordinal": 3
+    },
+    {
+      "funding_organization": "Novo Nordisk Foundation",
+      "grant_number": "NNF17OC0027550",
+      "ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "34695",
+      "db_name": "BMRB",
+      "details": "Solution NMR structure of halophilic DnaE intein"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "PDBE",
+    "pdb_format_compatible": "Y",
+    "process_site": "PDBE",
+    "recvd_initial_deposition_date": "2021-12-15T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_cs": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "all calculated structures submitted",
+    "conformers_calculated_total_number": 20,
+    "conformers_submitted_total_number": 20
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "2D 1H-13C HSQC"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "2D 1H-15N HSQC"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "3",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D 1H-13C NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "4",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D 1H-15N NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "5",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HCCH-COSY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "10",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D CBCA(CO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "9",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HCCH-TOCSY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "8",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HN(CO)CA"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "7",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HNCACB"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "6",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HN(CO)CA"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "13",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HNCA"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "12",
+      "sample_state": "isotropic",
+      "solution_id": "1",
+      "spectrometer_id": 1,
+      "type": "3D HNCO"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "ionic_strength": "2 M NaCl",
+      "ionic_strength_units": "M",
+      "label": "2 M NaCl",
+      "pH": "6.0",
+      "pH_units": "pH",
+      "pressure": "1",
+      "pressure_units": "bar",
+      "temperature": "303",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "method": "DGSA-distance geometry simulated annealing",
+      "software_ordinal": 5
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "closest to the average"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "1.6 mM [20% 13C], [U-15N] DnaE intein, 95% H2O/5% D2O",
+      "label": "20%13C_100%15N_sample",
+      "solution_id": "1",
+      "solvent_system": "95% H2O/5% D2O",
+      "type": "solution"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "Bruker Biospin",
+      "classification": "collection",
+      "name": "TopSpin",
+      "ordinal": 1,
+      "version": "3.2"
+    },
+    {
+      "authors": "Guntert, Mumenthaler and Wuthrich",
+      "classification": "structure calculation",
+      "name": "CYANA",
+      "ordinal": 2
+    },
+    {
+      "authors": "CCPN",
+      "classification": "chemical shift assignment",
+      "name": "CcpNmr Analysis",
+      "ordinal": 3
+    },
+    {
+      "authors": "CCPN",
+      "classification": "peak picking",
+      "name": "CcpNmr Analysis",
+      "ordinal": 4
+    },
+    {
+      "authors": "Case, Darden, Cheatham III, Simmerling, Wang, Duke, Luo, ... and Kollman",
+      "classification": "refinement",
+      "name": "Amber",
+      "ordinal": 5
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 850.0,
+      "manufacturer": "Bruker",
+      "model": "AVANCE III HD",
+      "spectrometer_id": "1"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-05T18:22:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.52,
+      "bonds_RMSZ": 0.87,
+      "clashscore": 0.2,
+      "clashscore_full_length": 0.19,
+      "num_H_reduce": 19680,
+      "num_angles_RMSZ": 29860,
+      "num_bonds_RMSZ": 22040,
+      "percent_ramachandran_outliers": 0.53,
+      "percent_ramachandran_outliers_full_length": 0.87,
+      "percent_rotamer_outliers": 12.83,
+      "percent_rotamer_outliers_full_length": 12.48
+    }
+  ],
+  "pdbx_vrpt_summary_nmr": [
+    {
+      "chemical_shift_completeness": 89.17,
+      "chemical_shift_completeness_full_length": 88.68,
+      "cyrange_number_of_domains": 1,
+      "exp_method": "nmr",
+      "medoid_model": 13,
+      "nmr_models_consistency_flag": "True",
+      "nmrclust_number_of_clusters": 3,
+      "nmrclust_number_of_models": 20,
+      "nmrclust_number_of_outliers": 2,
+      "nmrclust_representative_model": 13
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2021-12-15T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2022-04-27T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2024-06-19T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "7QIL",
+    "model_ids": [
+      1,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      2,
+      20,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 35398651,
+    "rcsb_id": "7QIL"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 1084,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 984,
+    "deposited_model_count": 20,
+    "deposited_modeled_polymer_monomer_count": 140,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 140,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 15.46,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 15.46,
+    "polymer_molecular_weight_minimum": 15.46,
+    "polymer_monomer_count_maximum": 140,
+    "polymer_monomer_count_minimum": 140,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AMBER",
+      "CCPNMR ANALYSIS",
+      "CYANA",
+      "TOPSPIN"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "34695",
+      "link": "https://bmrb.io/data_library/generate_summary.php?bmrbId=34695",
+      "type": "BMRB"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "J.Magn.Reson.",
+    "journal_id_ASTM": "JOMRA4",
+    "journal_id_CSD": "0624",
+    "journal_id_ISSN": "0022-2364",
+    "journal_volume": "338",
+    "page_first": "107195",
+    "page_last": "107195",
+    "pdbx_database_id_DOI": "10.1016/j.jmr.2022.107195",
+    "pdbx_database_id_PubMed": 35398651,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Heikkinen, H.A.",
+      "Aranko, A.S.",
+      "Iwai, H."
+    ],
+    "rcsb_journal_abbrev": "J Magn Reson (1969",
+    "title": "The NMR structure of the engineered halophilic DnaE intein for segmental isotopic labeling using conditional protein splicing.",
+    "year": 2022
+  },
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Solution NMR structure of halophilic DnaE intein"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "SPLICING",
+    "text": "protein splicing, segmental isotopic labeling, conditional protein splicing, protein engineering, SPLICING"
+  },
+  "rcsb_id": "7QIL"
+}

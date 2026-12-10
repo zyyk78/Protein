@@ -1,0 +1,1254 @@
+b_number,kegg_gene_id,symbol,description,length_aa,ec_numbers,tier,popularity_proxy,catalytic,regulatory,connectivity,functional_core,complexity,significance,primary_pathway,all_pathways,role,tags
+b0344,eco:b0344,lacZ,beta-galactosidase,1024,3.2.1.23,UR,101,62,20,65,80,85,86,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,famous;essential
+b3404,eco:b3404,envZ,sensor histidine kinase EnvZ,450,2.7.13.3,UR,99,72,52,77,99,66,99,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,信号感知与转导,enzyme;sensor;famous;essential
+b1882,eco:b1882,cheY,chemotaxis protein CheY,129,,UR,99,20,52,77,92,21,86,eco02030 细菌趋化性,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor;famous;essential
+b1888,eco:b1888,cheA,chemotaxis protein CheA,654,2.7.13.3,UR,98,64,52,77,99,80,99,eco02030 细菌趋化性,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor;famous;essential
+b3405,eco:b3405,ompR,DNA-binding transcriptional dual regulator OmpR,239,,UR,98,20,57,77,91,35,86,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,RNA 结合与加工,rna;regulator;famous;essential
+b2699,eco:b2699,recA,DNA recombination/repair protein RecA,353,,UR,98,18,20,65,57,55,72,eco03440 同源重组,eco03440 同源重组,辅助与连接,famous
+b3357,eco:b3357,crp,DNA-binding transcriptional dual regulator CRP,210,,UR,97,23,59,81,88,30,88,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应;eco02026 生物膜形成,RNA 结合与加工,rna;regulator;famous;essential
+b0014,eco:b0014,dnaK,chaperone protein DnaK,638,,UR,97,20,22,77,66,79,78,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制;eco04156 整合应激反应信号通路,辅助与连接,famous
+b0184,eco:b0184,dnaE,DNA polymerase III subunit alpha,1160,2.7.7.7,UR,96,67,24,81,91,85,94,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,famous;essential
+b3734,eco:b3734,atpA,ATP synthase F1 complex subunit alpha,513,7.1.2.2;7.2.2.1,UR,96,80,20,65,77,73,86,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme;famous;essential
+b3702,eco:b3702,dnaA,chromosomal replication initiator protein DnaA,467,,UR,96,18,20,65,55,69,72,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,famous
+b4143,eco:b4143,groL,chaperonin GroEL,548,5.6.1.7,UR,95,64,22,77,87,75,92,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制;eco04156 整合应激反应信号通路,代谢催化,famous;essential
+b3988,eco:b3988,rpoC,RNA polymerase subunit beta',1407,2.7.7.6,UR,95,62,20,65,76,86,86,eco03020 RNA 聚合酶,eco03020 RNA 聚合酶,RNA 结合与加工,rna;famous;essential
+b3987,eco:b3987,rpoB,RNA polymerase subunit beta,1342,2.7.7.6,UR,95,62,20,65,72,86,86,eco03020 RNA 聚合酶,eco03020 RNA 聚合酶,RNA 结合与加工,rna;famous;essential
+b1779,eco:b1779,gapA,glyceraldehyde-3-phosphate dehydrogenase A,331,1.2.1.12,UR,95,70,20,65,78,51,86,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,enzyme;famous;essential
+b3863,eco:b3863,polA,DNA polymerase I,928,2.7.7.7,UR,94,69,26,85,99,84,94,eco03030 DNA 复制,eco03030 DNA 复制;eco03410 碱基切除修复;eco03420 核苷酸切除修复;eco03440 同源重组,代谢催化,famous;essential
+b4052,eco:b4052,dnaB,replicative DNA helicase,471,5.6.2.3,UR,94,64,22,77,92,69,92,eco03030 DNA 复制,eco03030 DNA 复制;eco03440 同源重组,RNA 结合与加工,rna;famous;essential
+b2733,eco:b2733,mutS,DNA mismatch repair protein MutS,853,,UR,94,18,20,65,58,83,72,eco03430 错配修复,eco03430 错配修复,辅助与连接,famous
+b0098,eco:b0098,secA,protein translocation ATPase,901,7.4.2.8,UR,93,67,24,81,89,84,94,eco03060 蛋白质输出,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,代谢催化,famous;essential
+b0723,eco:b0723,sdhA,"succinate:quinone oxidoreductase, FAD binding protein",588,1.3.5.1,UR,93,72,22,77,87,77,92,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化,代谢催化,enzyme;famous;essential
+b0720,eco:b0720,gltA,citrate synthase,427,2.3.3.16,UR,93,70,20,65,72,64,86,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,enzyme;famous;essential
+b4058,eco:b4058,uvrA,UvrABC excision nuclease subunit A,940,,UR,93,18,32,65,57,84,72,eco03420 核苷酸切除修复,eco03420 核苷酸切除修复,膜运输,transport;famous
+b3067,eco:b3067,rpoD,RNA polymerase sigma factor RpoD,613,,UR,92,18,55,65,77,78,80,eco02040 鞭毛组装,eco02040 鞭毛组装,RNA 结合与加工,rna;regulator;famous
+b1891,eco:b1891,flhC,DNA-binding transcriptional dual regulator FlhC,192,,UR,91,25,61,85,99,28,88,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应;eco02026 生物膜形成;eco02040 鞭毛组装,RNA 结合与加工,rna;regulator;famous;essential
+b4059,eco:b4059,ssb,ssDNA-binding protein,178,,UR,91,23,59,81,88,27,88,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,基因表达调控,regulator;famous;essential
+b2411,eco:b2411,ligA,DNA ligase,671,6.5.1.2,UR,90,77,26,85,99,80,94,eco03030 DNA 复制,eco03030 DNA 复制;eco03410 碱基切除修复;eco03420 核苷酸切除修复;eco03430 错配修复,代谢催化,enzyme;famous;essential
+b1892,eco:b1892,flhD,DNA-binding transcriptional dual regulator FlhD,116,,UR,90,25,61,85,99,20,88,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应;eco02026 生物膜形成;eco02040 鞭毛组装,RNA 结合与加工,rna;regulator;famous;essential
+b3295,eco:b3295,rpoA,RNA polymerase subunit alpha,329,2.7.7.6,UR,90,62,20,65,76,51,86,eco03020 RNA 聚合酶,eco03020 RNA 聚合酶,RNA 结合与加工,rna;famous;essential
+b3035,eco:b3035,tolC,outer membrane channel TolC,493,,UR,90,20,34,77,72,81,78,eco03070 细菌分泌系统,eco02020 双组分信号系统;eco03070 细菌分泌系统,膜运输,transport;membrane;famous
+b0911,eco:b0911,rpsA,30S ribosomal subunit protein S1,557,,UR,90,18,20,65,60,76,72,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna;famous
+b0929,eco:b0929,ompF,outer membrane porin F,362,,UR,90,18,32,65,60,66,72,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane;famous
+b3066,eco:b3066,dnaG,DNA primase,581,2.7.7.101,UR,89,64,22,77,90,77,92,eco03030 DNA 复制,eco03030 DNA 复制;eco03440 同源重组,代谢催化,famous;essential
+b3783,eco:b3783,rho,transcription termination factor Rho,419,,UR,89,18,55,65,79,63,80,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna;regulator;famous
+b3916,eco:b3916,pfkA,6-phosphofructokinase 1,320,2.7.1.11,UR,88,77,26,85,99,49,94,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径;eco00052 半乳糖代谢;eco03018 RNA 降解与蛋白质质量控制,代谢催化,enzyme;famous;essential
+b1923,eco:b1923,fliC,flagellar filament structural protein,498,,UR,88,20,22,77,70,81,78,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02040 鞭毛组装,膜与细胞结构,membrane;famous
+b4170,eco:b4170,mutL,DNA mismatch repair protein MutL,615,,UR,88,18,20,65,55,79,72,eco03430 错配修复,eco03430 错配修复,辅助与连接,famous
+b2215,eco:b2215,ompC,outer membrane porin C,367,,UR,88,18,32,65,56,67,72,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane;famous
+b0114,eco:b0114,aceE,pyruvate dehydrogenase E1 component,887,1.2.4.1,UR,87,75,24,81,90,84,94,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,enzyme;famous;essential
+b3236,eco:b3236,mdh,malate dehydrogenase,312,1.1.1.37,UR,87,75,24,81,86,47,94,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00270 半胱氨酸和甲硫氨酸代谢;eco00620 丙酮酸代谢,代谢催化,enzyme;famous;essential
+b1676,eco:b1676,pykF,pyruvate kinase 1,470,2.7.1.40,UR,87,72,22,77,92,69,92,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,代谢催化,enzyme;famous;essential
+b3984,eco:b3984,rplA,50S ribosomal subunit protein L1,234,,UR,87,18,20,65,58,34,72,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna;famous
+b1887,eco:b1887,cheW,chemotaxis protein CheW,167,,UR,86,20,52,77,94,25,86,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor;famous;essential
+b2741,eco:b2741,rpoS,RNA polymerase sigma factor RpoS,330,,UR,86,18,55,65,78,51,80,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator;famous
+b1886,eco:b1886,tar,methyl-accepting chemotaxis protein Tar,553,,UR,85,20,52,77,90,76,86,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor;famous;essential
+b1860,eco:b1860,ruvB,Holliday junction branch migration complex subunit RuvB,336,5.6.2.4,UR,85,62,20,65,78,52,86,eco03440 同源重组,eco03440 同源重组,代谢催化,famous;essential
+b1861,eco:b1861,ruvA,Holliday junction branch migration complex subunit RuvA,203,,UR,85,18,20,65,53,29,72,eco03440 同源重组,eco03440 同源重组,辅助与连接,famous
+b1084,eco:b1084,rne,ribonuclease E,1061,3.1.26.12,UR,85,62,20,65,51,85,66,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna
+b0779,eco:b0779,uvrB,UvrABC excision nuclease subunit B,673,,UR,85,18,32,65,26,80,52,eco03420 核苷酸切除修复,eco03420 核苷酸切除修复,膜运输,transport
+b0115,eco:b0115,aceF,"pyruvate dehydrogenase, E2 subunit",630,2.3.1.12,UR,84,75,24,81,57,79,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b4069,eco:b4069,acs,acetyl-CoA synthetase (AMP-forming),652,6.2.1.1,UR,84,64,22,77,60,79,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,代谢催化,
+b3870,eco:b3870,glnA,glutamine synthetase,469,6.3.1.2,UR,84,64,22,77,56,69,72,eco02020 双组分信号系统,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco02020 双组分信号系统,代谢催化,
+b2784,eco:b2784,relA,GDP/GTP pyrophosphokinase,744,2.7.6.5,UR,84,70,20,65,47,81,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3189,eco:b3189,murA,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,419,2.5.1.7,UR,83,72,22,77,59,63,72,eco00550 肽聚糖生物合成,eco00520 氨基糖与核苷酸糖代谢;eco00550 肽聚糖生物合成,代谢催化,enzyme
+b4401,eco:b4401,arcA,DNA-binding transcriptional dual regulator ArcA,238,,SSR,83,20,57,77,60,35,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b1913,eco:b1913,uvrC,UvrABC excision nuclease subunit C,610,,SSR,83,18,32,65,26,78,52,eco03420 核苷酸切除修复,eco03420 核苷酸切除修复,膜运输,transport
+b3210,eco:b3210,arcB,sensor histidine kinase ArcB,778,2.7.13.3,SSR,82,72,52,77,86,82,80,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,信号感知与转导,enzyme;sensor
+b1421,eco:b1421,trg,methyl-accepting chemotaxis protein Trg,546,,SSR,82,20,52,77,65,75,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor
+b2696,eco:b2696,csrA,carbon storage regulator,61,,SSR,82,20,57,77,62,17,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,基因表达调控,regulator
+b0726,eco:b0726,sucA,subunit of E1(0) component of 2-oxoglutarate dehydrogenase,933,1.2.4.2,SSR,82,70,20,65,50,84,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,enzyme
+b3650,eco:b3650,spoT,bifunctional (p)ppGpp synthase/hydrolase SpoT,702,2.7.6.5;3.1.7.2,SSR,82,80,20,65,46,81,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0399,eco:b0399,phoB,DNA-binding transcriptional dual regulator PhoB,229,,SSR,82,18,55,65,51,33,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b4172,eco:b4172,hfq,RNA-binding protein Hfq,102,,SSR,82,20,22,77,38,19,58,eco02024 群体感应,eco02024 群体感应;eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna
+b3164,eco:b3164,pnp,polynucleotide phosphorylase,711,2.7.7.8,SSR,81,64,22,77,58,81,72,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制;eco03440 同源重组,代谢催化,
+b2288,eco:b2288,nuoA,NADH:quinone oxidoreductase subunit A,147,7.1.1.2,SSR,81,70,20,65,52,23,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b3912,eco:b3912,cpxR,DNA-binding transcriptional dual regulator CpxR,232,,SSR,81,18,55,65,54,34,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b3911,eco:b3911,cpxA,sensor histidine kinase CpxA,457,2.7.13.3,SSR,80,70,50,65,70,67,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b0400,eco:b0400,phoR,sensor histidine kinase PhoR,431,2.7.13.3,SSR,80,70,50,65,75,64,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b3202,eco:b3202,rpoN,RNA polymerase sigma factor RpoN,477,,SSR,80,20,57,77,61,70,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02040 鞭毛组装,RNA 结合与加工,rna;regulator
+b1288,eco:b1288,fabI,enoyl-[acyl-carrier-protein] reductase,262,1.3.1.10;1.3.1.9,SSR,80,80,20,65,48,39,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b1890,eco:b1890,motA,motility protein A,295,,SSR,80,23,24,81,36,44,60,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性;eco02040 鞭毛组装,辅助与连接,
+b1889,eco:b1889,motB,motility protein B,308,,SSR,80,20,22,77,41,46,58,eco02030 细菌趋化性,eco02030 细菌趋化性;eco02040 鞭毛组装,辅助与连接,
+b1040,eco:b1040,csgD,DNA-binding transcriptional dual regulator CsgD,216,,SSR,79,18,55,65,50,31,60,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b0145,eco:b0145,dksA,RNA polymerase-binding transcription factor DksA,151,,SSR,79,18,55,65,52,23,60,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b0002,eco:b0002,thrA,fused aspartate kinase/homoserine dehydrogenase 1,820,1.1.1.3;2.7.2.4,SSR,78,85,24,81,64,83,74,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢;eco00300 赖氨酸生物合成,代谢催化,enzyme;essential
+b4025,eco:b4025,pgi,glucose-6-phosphate isomerase,549,5.3.1.9,SSR,78,75,24,81,64,75,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme;essential
+b1101,eco:b1101,ptsG,glucose-specific PTS enzyme IIBC component,477,2.7.1.199,SSR,78,75,36,81,59,70,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport;essential
+b2779,eco:b2779,eno,enolase,432,4.2.1.11,SSR,78,64,22,77,57,64,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco03018 RNA 降解与蛋白质质量控制,代谢催化,
+b0185,eco:b0185,accA,acetyl-CoA carboxyltransferase subunit alpha,319,2.1.3.15;6.4.1.2,SSR,78,82,22,77,58,49,72,eco00620 丙酮酸代谢,eco00061 脂肪酸生物合成;eco00620 丙酮酸代谢,代谢催化,enzyme
+b0724,eco:b0724,sdhB,"succinate:quinone oxidoreductase, iron-sulfur cluster binding protein",238,1.3.5.1,SSR,78,72,22,77,63,35,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化,代谢催化,enzyme
+b0727,eco:b0727,sucB,dihydrolipoyltranssuccinylase,405,2.3.1.61,SSR,78,62,20,65,45,61,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,
+b1221,eco:b1221,narL,DNA-binding transcriptional dual regulator NarL,216,,SSR,78,18,55,65,54,31,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2687,eco:b2687,luxS,S-ribosylhomocysteine lyase,171,4.4.1.21,SSR,77,75,24,81,58,26,74,eco02024 群体感应,eco00270 半胱氨酸和甲硫氨酸代谢;eco02024 群体感应;eco02026 生物膜形成,代谢催化,enzyme;essential
+b1264,eco:b1264,trpE,anthranilate synthase subunit TrpE,520,4.1.3.27,SSR,77,72,22,77,63,73,72,eco02024 群体感应,eco00400 芳香族氨基酸生物合成;eco02024 群体感应,代谢催化,enzyme
+b2312,eco:b2312,purF,amidophosphoribosyltransferase,505,2.4.2.14,SSR,77,72,22,77,61,72,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b1854,eco:b1854,pykA,pyruvate kinase 2,480,2.7.1.40,SSR,77,72,22,77,56,70,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,代谢催化,enzyme
+b4179,eco:b4179,rnr,RNase R,813,3.1.13.1,SSR,77,62,20,65,47,83,66,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna
+b1042,eco:b1042,csgA,"curlin, major subunit",151,,SSR,77,18,20,65,25,23,52,eco02026 生物膜形成,eco02026 生物膜形成,辅助与连接,
+b0694,eco:b0694,kdpE,DNA-binding transcriptional activator KdpE,225,,SSR,76,20,57,77,64,33,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应,RNA 结合与加工,rna;regulator
+b2416,eco:b2416,ptsI,PTS enzyme I,575,2.7.3.9,SSR,76,70,32,65,51,77,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b0096,eco:b0096,lpxC,UDP-3-O-acyl-N-acetylglucosamine deacetylase,305,3.5.1.108,SSR,76,62,20,65,50,45,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,
+b3770,eco:b3770,ilvE,branched-chain-amino-acid aminotransferase,309,2.6.1.42,SSR,75,72,22,77,61,46,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢;eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b0062,eco:b0062,araA,L-arabinose isomerase,500,5.3.1.4,SSR,75,70,20,65,49,72,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,enzyme
+b1852,eco:b1852,zwf,NADP(+)-dependent glucose-6-phosphate dehydrogenase,491,1.1.1.363;1.1.1.49,SSR,75,80,20,65,45,71,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b0143,eco:b0143,pcnB,poly(A) polymerase I,465,2.7.7.19,SSR,75,62,20,65,49,68,66,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,代谢催化,
+b1611,eco:b1611,fumC,fumarase C,467,4.2.1.2,SSR,74,64,22,77,56,69,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,
+b4245,eco:b4245,pyrB,aspartate carbamoyltransferase catalytic subunit,311,2.1.3.2,SSR,74,72,22,77,62,47,72,eco00240 嘧啶代谢,eco00240 嘧啶代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b2415,eco:b2415,ptsH,phosphocarrier protein HPr,85,,SSR,74,18,20,65,27,17,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,辅助与连接,
+b1702,eco:b1702,ppsA,phosphoenolpyruvate synthetase,792,2.7.9.2,SSR,73,64,22,77,60,82,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,代谢催化,
+b1922,eco:b1922,fliA,RNA polymerase sigma factor FliA,239,,SSR,73,23,59,81,62,35,68,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成;eco02040 鞭毛组装,RNA 结合与加工,rna;regulator;essential
+b3300,eco:b3300,secY,Sec translocon subunit SecY,443,,SSR,73,23,24,81,42,65,60,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b4124,eco:b4124,dcuR,DNA-binding transcriptional activator DcuR,239,,SSR,73,18,55,65,56,35,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b0695,eco:b0695,kdpD,sensor histidine kinase KdpD,894,2.7.13.3,SSR,72,70,50,65,76,84,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1222,eco:b1222,narX,sensor histidine kinase NarX,598,2.7.13.3,SSR,72,70,50,65,69,78,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b3162,eco:b3162,deaD,ATP-dependent RNA helicase DeaD,629,5.6.2.7,SSR,72,62,20,65,47,79,66,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna
+b0214,eco:b0214,rnhA,ribonuclease HI,155,3.1.26.4,SSR,72,62,20,65,45,24,66,eco03030 DNA 复制,eco03030 DNA 复制,RNA 结合与加工,rna
+b0721,eco:b0721,sdhC,"succinate:quinone oxidoreductase, membrane protein SdhC",129,,SSR,72,28,22,77,40,31,58,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化,膜与细胞结构,enzyme;membrane
+b2925,eco:b2925,fbaA,fructose-bisphosphate aldolase class II,359,4.1.2.13,SSR,71,64,22,77,56,56,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径,代谢催化,
+b3919,eco:b3919,tpiA,triose-phosphate isomerase,255,5.3.1.1,SSR,71,70,20,65,51,38,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,enzyme
+b2417,eco:b2417,crr,Enzyme IIA(Glc),169,,SSR,71,33,26,85,60,25,60,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00520 氨基糖与核苷酸糖代谢;eco02026 生物膜形成;eco02060 磷酸转移酶系统（PTS）,辅助与连接,enzyme
+b3609,eco:b3609,secB,protein export chaperone SecB,155,,SSR,71,23,24,81,36,24,60,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b0722,eco:b0722,sdhD,"succinate:quinone oxidoreductase, membrane protein SdhD",115,,SSR,71,28,22,77,44,30,58,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化,膜与细胞结构,enzyme;membrane
+b3780,eco:b3780,rhlB,ATP-dependent RNA helicase RhlB,421,5.6.2.7,SSR,70,62,20,65,44,63,66,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna
+b0183,eco:b0183,rnhB,RNase HII,198,3.1.26.4,SSR,70,62,20,65,47,29,66,eco03030 DNA 复制,eco03030 DNA 复制,RNA 结合与加工,rna
+b2079,eco:b2079,baeR,DNA-binding transcriptional activator BaeR,240,,SSR,70,18,55,65,48,35,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b0995,eco:b0995,torR,DNA-binding transcriptional dual regulator TorR,230,,SSR,70,18,55,65,50,33,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2193,eco:b2193,narP,DNA-binding transcriptional dual regulator NarP,215,,SSR,70,18,55,65,54,31,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b1041,eco:b1041,csgB,"curlin, minor subunit",151,,SSR,70,18,20,65,30,23,52,eco02026 生物膜形成,eco02026 生物膜形成,辅助与连接,
+b0797,eco:b0797,rhlE,ATP-dependent RNA helicase RhlE,454,5.6.2.7,SSR,69,62,20,65,46,67,66,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna
+b2926,eco:b2926,pgk,phosphoglycerate kinase,387,2.7.2.3,SSR,69,70,20,65,48,60,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,enzyme
+b3981,eco:b3981,secE,Sec translocon subunit SecE,127,,SSR,69,23,24,81,39,21,60,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b0408,eco:b0408,secD,Sec translocon accessory complex subunit SecD,615,,SSR,69,20,22,77,39,79,58,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b0993,eco:b0993,torS,sensor histidine kinase TorS,914,2.7.13.3,SSR,68,70,50,65,71,84,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b4125,eco:b4125,dcuS,sensor histidine kinase DcuS,543,2.7.13.3,SSR,68,70,50,65,71,74,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1612,eco:b1612,fumA,fumarase A,548,4.2.1.2,SSR,68,64,22,77,60,75,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,
+b0755,eco:b0755,gpmA,"2,3-bisphosphoglycerate-dependent phosphoglycerate mutase",250,5.4.2.11,SSR,68,64,22,77,61,37,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,
+b0409,eco:b0409,secF,Sec translocon accessory complex subunit SecF,323,,SSR,68,20,22,77,43,49,58,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b2470,eco:b2470,acrD,multidrug efflux pump RND permease AcrD,1037,,SSR,68,18,32,65,31,85,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b2830,eco:b2830,rppH,RNA pyrophosphohydrolase,176,,SSR,68,26,20,65,31,26,52,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制,RNA 结合与加工,rna;enzyme
+b4399,eco:b4399,creC,sensory histidine kinase CreC,474,2.7.13.3,SSR,67,70,50,65,69,70,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b3025,eco:b3025,qseB,DNA-binding transcriptional activator QseB,219,,SSR,67,20,57,77,64,31,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应,RNA 结合与加工,rna;regulator
+b2463,eco:b2463,maeB,malate dehydrogenase (oxaloacetate-decarboxylating) (NADP(+)),759,1.1.1.40,SSR,67,70,20,65,50,82,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2914,eco:b2914,rpiA,ribose-5-phosphate isomerase A,219,5.3.1.6,SSR,67,70,20,65,45,31,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b1608,eco:b1608,rstA,DNA-binding transcriptional regulator RstA,239,,SSR,67,18,55,65,54,35,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2469,eco:b2469,narQ,sensor histidine kinase NarQ,566,2.7.13.3,SSR,66,70,50,65,71,76,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b2078,eco:b2078,baeS,sensor histidine kinase BaeS,467,2.7.13.3,SSR,66,70,50,65,73,69,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1609,eco:b1609,rstB,sensory histidine kinase RstB,433,2.7.13.3,SSR,66,70,50,65,69,64,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1479,eco:b1479,maeA,malate dehydrogenase (oxaloacetate-decarboxylating),565,1.1.1.38,SSR,66,72,22,77,59,76,72,eco02020 双组分信号系统,eco00620 丙酮酸代谢;eco02020 双组分信号系统,代谢催化,enzyme
+b4122,eco:b4122,fumB,fumarase B,548,4.2.1.2,SSR,65,64,22,77,56,75,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,
+b2169,eco:b2169,fruB,fructose-specific PTS multiphosphoryl transfer protein FruB,376,2.7.1.202,SSR,65,62,32,65,44,58,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,transport
+b4398,eco:b4398,creB,DNA-binding transcriptional regulator CreB,229,,SSR,65,18,55,65,54,33,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b3839,eco:b3839,tatC,twin arginine protein translocation system - TatC protein,258,,SSR,65,20,22,77,38,39,58,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b3836,eco:b3836,tatA,twin arginine protein translocation system - TatA protein,89,,SSR,65,20,22,77,44,18,58,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b3026,eco:b3026,qseC,sensor histidine kinase QseC,449,2.7.13.3,SSR,64,72,52,77,88,66,80,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应,信号感知与转导,enzyme;sensor
+b4004,eco:b4004,zraR,DNA-binding transcriptional activator ZraR,441,,SSR,64,18,55,65,53,65,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b3838,eco:b3838,tatB,twin arginine protein translocation system - TatB protein,171,,SSR,64,20,22,77,43,26,58,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b1941,eco:b1941,fliI,flagellar export ATPase FliI,457,7.4.2.8,SSR,63,62,20,65,50,77,66,eco02040 鞭毛组装,eco02040 鞭毛组装,代谢催化,membrane
+b1513,eco:b1513,lsrA,Autoinducer-2 ABC transporter ATP binding subunit,511,,SSR,63,20,34,77,40,72,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b1924,eco:b1924,fliD,flagellar filament capping protein,468,,SSR,63,18,20,65,25,79,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1817,eco:b1817,manX,mannose-specific PTS enzyme IIAB component,323,2.7.1.191,SSR,62,72,34,77,61,49,72,eco02060 磷酸转移酶系统（PTS）,eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b1939,eco:b1939,fliG,flagellar motor switch protein FliG,331,,SSR,62,20,22,77,43,61,58,eco02030 细菌趋化性,eco02030 细菌趋化性;eco02040 鞭毛组装,膜与细胞结构,membrane
+b4003,eco:b4003,zraS,sensor histidine kinase ZraS,465,2.7.13.3,SSR,61,70,50,65,69,68,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1514,eco:b1514,lsrC,Autoinducer-2 ABC transporter membrane subunit LsrC,342,,SSR,61,20,34,77,44,63,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport;membrane
+b1516,eco:b1516,lsrB,Autoinducer-2 ABC transporter periplasmic binding protein,340,,SSR,61,20,34,77,43,53,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b1819,eco:b1819,manZ,mannose-specific PTS enzyme IID component,283,,SSR,61,28,34,77,40,42,58,eco02060 磷酸转移酶系统（PTS）,eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b1818,eco:b1818,manY,mannose-specific PTS enzyme IIC component,266,,SSR,61,28,34,77,36,40,58,eco02060 磷酸转移酶系统（PTS）,eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b1024,eco:b1024,pgaA,"partially deacetylated poly-beta-1,6-N-acetyl-D-glucosamine export outer membrane porin",807,,SSR,61,18,32,65,25,92,52,eco02026 生物膜形成,eco02026 生物膜形成,膜运输,transport;membrane
+b1023,eco:b1023,pgaB,"poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase and beta-1,6 glycoside hydrolase",672,,SSR,61,26,20,65,30,80,52,eco02026 生物膜形成,eco02026 生物膜形成,辅助与连接,enzyme
+b1938,eco:b1938,fliF,flagellar basal-body MS-ring and collar protein,552,,SSR,61,18,20,65,27,85,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1076,eco:b1076,flgE,flagellar hook protein FlgE,402,,SSR,61,18,20,65,26,71,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1945,eco:b1945,fliM,flagellar motor switch protein FliM,334,,SSR,60,20,22,77,40,62,58,eco02030 细菌趋化性,eco02030 细菌趋化性;eco02040 鞭毛组装,膜与细胞结构,membrane
+b1515,eco:b1515,lsrD,Autoinducer-2 ABC transporter membrane subunit LsrD,330,,SSR,60,20,34,77,39,61,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport;membrane
+b1022,eco:b1022,pgaC,poly-N-acetyl-D-glucosamine synthase subunit PgaC,441,,SSR,60,26,20,65,26,65,52,eco02026 生物膜形成,eco02026 生物膜形成,辅助与连接,enzyme
+b1948,eco:b1948,fliP,flagellar biosynthesis protein FliP,245,,SSR,60,18,20,65,31,47,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1517,eco:b1517,lsrF,"3-hydroxy-2,4-pentadione 5-phosphate thiolase",291,2.3.1.245,SSR,58,62,20,65,46,43,66,eco02024 群体感应,eco02024 群体感应,代谢催化,
+b1946,eco:b1946,fliN,flagellar motor switch protein FliN,137,,SSR,58,20,22,77,44,32,58,eco02030 细菌趋化性,eco02030 细菌趋化性;eco02040 鞭毛组装,膜与细胞结构,membrane
+b1021,eco:b1021,pgaD,poly-N-acetyl-D-glucosamine synthase subunit PgaD,137,,SSR,58,26,20,65,31,22,52,eco02026 生物膜形成,eco02026 生物膜形成,辅助与连接,enzyme
+b1878,eco:b1878,flhE,flagellar protein FlhE,130,,SSR,57,18,20,65,30,31,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1078,eco:b1078,flgG,flagellar basal-body rod protein FlgG,260,,SSR,56,18,20,65,25,49,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1073,eco:b1073,flgB,flagellar basal-body rod protein FlgB,138,,SSR,56,18,20,65,32,32,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1074,eco:b1074,flgC,flagellar basal-body rod protein FlgC,134,,SSR,56,18,20,65,27,31,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1940,eco:b1940,fliH,flagellar biosynthesis protein FliH,228,,SSR,55,18,20,65,26,43,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1925,eco:b1925,fliS,flagellar biosynthesis protein FliS,136,,SSR,55,18,20,65,29,32,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1937,eco:b1937,fliE,flagellar protein FliE,104,,SSR,55,18,20,65,32,29,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1949,eco:b1949,fliQ,flagellar biosynthesis protein FliQ,89,,SSR,55,18,20,65,26,28,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1943,eco:b1943,fliK,flagellar hook-length control protein,375,,SSR,54,18,20,65,29,68,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1950,eco:b1950,fliR,flagellar biosynthesis protein FliR,261,,SSR,54,18,20,65,30,49,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1077,eco:b1077,flgF,flagellar basal-body rod protein FlgF,251,,SSR,54,18,20,65,30,47,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1075,eco:b1075,flgD,"flagellar biosynthesis, initiation of hook assembly",231,,SSR,54,18,20,65,31,44,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1072,eco:b1072,flgA,flagellar basal body P-ring formation protein FlgA,219,,SSR,54,18,20,65,28,41,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1944,eco:b1944,fliL,flagellar protein FliL,154,,SSR,53,18,20,65,24,34,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1942,eco:b1942,fliJ,flagellar biosynthesis protein FliJ,147,,SSR,53,18,20,65,25,33,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b2610,eco:b2610,ffh,signal recognition particle protein component,453,3.6.5.4,SSR,52,67,54,81,80,67,82,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,信号感知与转导,sensor;essential
+b1947,eco:b1947,fliO,flagellar biosynthesis protein FliO,121,,SSR,52,18,20,65,27,30,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b1926,eco:b1926,fliT,flagellar biosynthesis protein FliT,121,,SR,52,18,20,65,24,30,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b2218,eco:b2218,rcsC,histidine kinase RcsC,949,2.7.13.3,SR,50,72,52,77,87,84,80,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,信号感知与转导,enzyme;sensor
+b1884,eco:b1884,cheR,chemotaxis protein methyltransferase,286,2.1.1.80,SR,50,72,52,77,83,43,80,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,enzyme;sensor
+b2786,eco:b2786,barA,sensor histidine kinase BarA,918,2.7.13.3,SR,49,72,52,77,82,84,80,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,信号感知与转导,enzyme;sensor
+b2556,eco:b2556,glrK,histidine kinase GlrK,475,2.7.13.3,SR,49,72,52,77,80,70,80,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应,信号感知与转导,enzyme;sensor
+b1014,eco:b1014,putA,fused DNA-binding transcriptional repressor/proline dehydrogenase/1-pyrroline-5-carboxylate dehydrogenase PutA,1320,1.2.1.88;1.5.5.2,SR,48,82,57,77,86,86,80,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco00330 精氨酸和脯氨酸代谢,RNA 结合与加工,rna;enzyme;regulator
+b1621,eco:b1621,malX,PTS enzyme IIBC component MalX,530,2.7.1.199;2.7.1.208,SR,48,85,36,81,60,74,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport;essential
+b0688,eco:b0688,pgm,phosphoglucomutase,546,5.4.2.2,SR,47,71,28,87,85,75,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径;eco00052 半乳糖代谢;eco00230 嘌呤代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,essential;hub
+b2219,eco:b2219,atoS,sensor histidine kinase AtoS,608,2.7.13.3,SR,46,70,50,65,70,78,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b0619,eco:b0619,dpiB,sensor histidine kinase DpiB,552,2.7.13.3,SR,46,70,50,65,69,75,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b3668,eco:b3668,uhpB,sensory histidine kinase UhpB,500,2.7.13.3,SR,46,70,50,65,70,72,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1129,eco:b1129,phoQ,sensor histidine kinase PhoQ,486,2.7.13.3,SR,46,70,50,65,75,71,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b1968,eco:b1968,hprS,sensor histidine kinase HprS,452,2.7.13.3,SR,46,70,50,65,74,66,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b3869,eco:b3869,glnL,protein histidine kinase NtrB,349,2.7.13.3,SR,46,70,50,65,73,55,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b2568,eco:b2568,lepB,signal peptidase I,324,3.4.21.89,SR,46,70,50,65,71,50,74,eco03060 蛋白质输出,eco03060 蛋白质输出,信号感知与转导,enzyme;sensor
+b0679,eco:b0679,nagE,N-acetylglucosamine-specific PTS enzyme IIABC component,648,2.7.1.193,SR,46,72,34,77,63,79,72,eco02060 磷酸转移酶系统（PTS）,eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2429,eco:b2429,murP,N-acetylmuramic acid-specific PTS enzyme IICB component/anhydro-N-acetylmuramic acid transporter,474,2.7.1.192,SR,46,72,34,77,61,70,72,eco02060 磷酸转移酶系统（PTS）,eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2094,eco:b2094,gatA,galactitol-specific PTS enzyme IIA component,150,2.7.1.200,SR,46,72,34,77,62,23,72,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2093,eco:b2093,gatB,galactitol-specific PTS enzyme IIB component,94,2.7.1.200,SR,46,72,34,77,58,18,72,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b4154,eco:b4154,frdA,fumarate reductase flavoprotein subunit,602,1.3.5.1,SR,45,77,26,85,80,78,74,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化;eco00620 丙酮酸代谢;eco02020 双组分信号系统,代谢催化,enzyme;essential
+b3647,eco:b3647,ligB,DNA ligase B,560,6.5.1.2,SR,45,77,26,85,86,76,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03410 碱基切除修复;eco03420 核苷酸切除修复;eco03430 错配修复,代谢催化,enzyme;essential
+b0928,eco:b0928,aspC,aspartate aminotransferase,396,2.6.1.1,SR,45,77,26,85,82,61,74,eco00400 芳香族氨基酸生物合成,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢;eco00330 精氨酸和脯氨酸代谢;eco00400 芳香族氨基酸生物合成,代谢催化,enzyme;essential
+b2224,eco:b2224,atoB,acetyl-CoA acetyltransferase,394,2.3.1.9,SR,45,77,26,85,82,60,74,eco02020 双组分信号系统,eco00071 脂肪酸降解;eco00620 丙酮酸代谢;eco00900 萜类骨架生物合成;eco02020 双组分信号系统,代谢催化,enzyme;essential
+b2844,eco:b2844,yqeF,putative acyltransferase,393,2.3.1.9,SR,45,77,26,85,78,60,74,eco02020 双组分信号系统,eco00071 脂肪酸降解;eco00620 丙酮酸代谢;eco00900 萜类骨架生物合成;eco02020 双组分信号系统,代谢催化,enzyme;essential
+b4153,eco:b4153,frdB,fumarate reductase iron-sulfur protein,244,1.3.5.1,SR,45,77,26,85,85,36,74,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化;eco00620 丙酮酸代谢;eco02020 双组分信号系统,代谢催化,enzyme;essential
+b2370,eco:b2370,evgS,sensor histidine kinase EvgS,1197,2.7.13.3,SR,45,70,50,65,71,86,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b2380,eco:b2380,pyrS,sensor histidine kinase PyrS,565,2.7.13.3,SR,45,70,50,65,75,76,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b0570,eco:b0570,cusS,sensor histidine kinase CusS,480,2.7.13.3,SR,45,70,50,65,71,70,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b4112,eco:b4112,basS,sensor histidine kinase BasS,363,2.7.13.3,SR,45,70,50,65,73,56,74,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,enzyme;sensor
+b0027,eco:b0027,lspA,lipoprotein signal peptidase,164,3.4.23.36,SR,45,70,50,65,68,35,74,eco03060 蛋白质输出,eco03060 蛋白质输出,信号感知与转导,enzyme;sensor;membrane
+b0652,eco:b0652,gltL,glutamate/aspartate ABC transporter ATP binding subunit,241,7.4.2.1,SR,45,64,34,77,63,36,72,eco02020 双组分信号系统,eco02010 ABC 转运系统;eco02020 双组分信号系统,膜运输,transport
+b4302,eco:b4302,sgcA,putative PTS enzyme IIA component SgcA,143,2.7.1.200,SR,45,72,34,77,56,22,72,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b4565,eco:b4565,sgcB,putative PTS enzyme IIB component SgcB,92,2.7.1.200,SR,45,72,34,77,64,18,72,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b0116,eco:b0116,lpd,lipoamide dehydrogenase,474,1.8.1.4,SR,44,77,26,85,83,70,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00020 三羧酸循环;eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b1114,eco:b1114,mfd,transcription-repair coupling factor,1148,5.6.2.4,SR,44,62,55,65,69,85,74,eco03420 核苷酸切除修复,eco03420 核苷酸切除修复,RNA 结合与加工,rna;regulator
+b0078,eco:b0078,ilvH,"acetolactate synthase/acetohydroxybutanoate synthase, regulatory subunit",163,2.2.1.6,SR,44,70,55,65,74,25,74,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,基因表达调控,enzyme;regulator
+b1378,eco:b1378,ydbK,putative pyruvate-flavodoxin oxidoreductase,1174,1.2.7.1;1.2.8.1,SR,43,85,24,81,60,85,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b3813,eco:b3813,uvrD,DNA helicase II,720,5.6.2.4,SR,43,67,24,81,62,81,74,eco03440 同源重组,eco03420 核苷酸切除修复;eco03430 错配修复;eco03440 同源重组,RNA 结合与加工,rna;essential
+b3403,eco:b3403,pck,phosphoenolpyruvate carboxykinase (ATP),540,4.1.1.49,SR,43,75,24,81,60,74,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b4024,eco:b4024,lysC,aspartate kinase III,449,2.7.2.4,SR,43,75,24,81,60,66,74,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢;eco00300 赖氨酸生物合成,代谢催化,enzyme;essential
+b3589,eco:b3589,yiaY,L-threonine dehydrogenase,383,1.1.1.1,SR,43,75,24,81,57,59,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00071 脂肪酸降解;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b3433,eco:b3433,asd,aspartate-semialdehyde dehydrogenase,367,1.2.1.11,SR,43,75,24,81,63,57,74,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢;eco00300 赖氨酸生物合成,代谢催化,enzyme;essential
+b1478,eco:b1478,adhP,ethanol dehydrogenase/alcohol dehydrogenase,336,1.1.1.1,SR,43,75,24,81,64,52,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00071 脂肪酸降解;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b1099,eco:b1099,holB,DNA polymerase III subunit delta',334,2.7.7.7,SR,43,67,24,81,60,52,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b3553,eco:b3553,ghrB,glyoxylate reductase,324,1.1.1.215;1.1.1.79;1.1.1.81,SR,43,89,24,81,57,50,74,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径;eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b2388,eco:b2388,glk,glucokinase,321,2.7.1.2,SR,43,75,24,81,59,49,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme;essential
+b1723,eco:b1723,pfkB,6-phosphofructokinase 2,309,2.7.1.11,SR,43,75,24,81,63,46,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径;eco00052 半乳糖代谢,代谢催化,enzyme;essential
+b4259,eco:b4259,holC,DNA polymerase III subunit chi,147,2.7.7.7,SR,43,67,24,81,64,23,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b2697,eco:b2697,alaS,alanine--tRNA ligase/DNA-binding transcriptional repressor,876,6.1.1.7,SR,43,70,55,65,74,83,74,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme;regulator
+b1622,eco:b1622,malY,negative regulator of MalT activity/cystathionine beta-lyase,390,4.4.1.13,SR,43,70,55,65,76,60,74,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,基因表达调控,enzyme;regulator
+b3464,eco:b3464,ftsY,signal recognition particle receptor,497,,SR,43,23,54,81,65,71,68,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,信号感知与转导,sensor
+b1241,eco:b1241,adhE,fused acetaldehyde-CoA dehydrogenase and iron-dependent alcohol dehydrogenasealdehyde/alcohol dehydrogenase AdhE,891,1.1.1.1;1.2.1.10,SR,42,85,24,81,61,84,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00071 脂肪酸降解;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b3940,eco:b3940,metL,fused aspartate kinase/homoserine dehydrogenase 2,810,1.1.1.3;2.7.2.4,SR,42,85,24,81,57,82,74,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢;eco00300 赖氨酸生物合成,代谢催化,enzyme;essential
+b0470,eco:b0470,dnaX,DNA polymerase III subunit tau,643,2.7.7.7,SR,42,67,24,81,64,79,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b1805,eco:b1805,fadD,long-chain-fatty-acid--CoA ligase,561,6.2.1.3,SR,42,75,24,81,58,76,74,eco02024 群体感应,eco00061 脂肪酸生物合成;eco00071 脂肪酸降解;eco02024 群体感应,代谢催化,enzyme;essential
+b0356,eco:b0356,frmA,S-(hydroxymethyl)glutathione dehydrogenase,369,1.1.1.1;1.1.1.284,SR,42,85,24,81,58,57,74,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00071 脂肪酸降解;eco00620 丙酮酸代谢,代谢催化,enzyme;essential
+b3701,eco:b3701,dnaN,beta sliding clamp,366,2.7.7.7,SR,42,67,24,81,64,57,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b0640,eco:b0640,holA,DNA polymerase III subunit delta,343,2.7.7.7,SR,42,67,24,81,60,54,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b0215,eco:b0215,dnaQ,DNA polymerase III subunit epsilon,243,2.7.7.7,SR,42,67,24,81,61,36,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b4372,eco:b4372,holD,DNA polymerase III subunit psi,137,2.7.7.7,SR,42,67,24,81,57,22,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b1842,eco:b1842,holE,DNA polymerase III subunit theta,76,2.7.7.7,SR,42,67,24,81,62,17,74,eco03030 DNA 复制,eco03030 DNA 复制;eco03430 错配修复;eco03440 同源重组,代谢催化,essential
+b2829,eco:b2829,ptsP,phosphoenolpyruvate-protein phosphotransferase PtsP,748,2.7.3.9,SR,42,70,32,65,47,82,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3599,eco:b3599,mtlA,mannitol-specific PTS enzyme IICBA component,637,2.7.1.197,SR,42,70,32,65,49,79,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2149,eco:b2149,mglA,D-galactose/methyl-galactoside ABC transporter ATP binding subunit,506,7.5.2.11,SR,42,62,32,65,45,72,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3749,eco:b3749,rbsA,ribose ABC transporter ATP binding subunit,501,7.5.2.7,SR,42,62,32,65,46,72,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2933,eco:b2933,cmtA,mannitol-specific PTS enzyme IICB component CmtA,462,2.7.1.197,SR,42,70,32,65,49,68,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3683,eco:b3683,glvC,putative PTS enzyme II component GlvC,368,2.7.1.208,SR,42,70,32,65,52,57,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2703,eco:b2703,srlE,sorbitol-specific PTS enzyme IIBC1 component,319,2.7.1.198,SR,42,70,32,65,47,49,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2129,eco:b2129,yehX,glycine betaine ABC transporter ATP binding subunit YehX,308,7.6.2.9,SR,42,62,32,65,46,46,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0588,eco:b0588,fepC,ferric enterobactin ABC transporter ATP binding subunit,271,7.2.2.17,SR,42,62,32,65,47,41,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0933,eco:b0933,ssuB,aliphatic sulfonate ABC transporter ATP binding subunit,255,7.6.2.14,SR,42,62,32,65,50,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3479,eco:b3479,nikD,Ni(2(+)) ABC transporter ATP binding subunit NikD,254,7.2.2.11,SR,42,62,32,65,46,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1858,eco:b1858,znuC,Zn(2(+)) ABC transporter ATP binding subunit,251,7.2.2.20,SR,42,62,32,65,51,37,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1709,eco:b1709,btuD,vitamin B12 ABC transporter ATP binding subunit,249,7.6.2.8,SR,42,62,32,65,49,37,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0864,eco:b0864,artP,L-arginine ABC transporter ATP binding subunit,242,7.4.2.1,SR,42,62,32,65,44,36,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0809,eco:b0809,glnQ,L-glutamine ABC transporter ATP binding subunit,240,7.4.2.1,SR,42,62,32,65,49,35,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2934,eco:b2934,cmtB,mannitol-specific PTS enzyme IIA component CmtB,147,2.7.1.197,SR,42,70,32,65,44,23,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2704,eco:b2704,srlB,sorbitol-specific PTS enzyme IIA component,123,2.7.1.198,SR,42,70,32,65,51,20,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b1738,eco:b1738,chbB,"N,N'-diacetylchitobiose-specific PTS enzyme IIB component",106,2.7.1.196;2.7.1.205,SR,42,80,32,65,48,19,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b4194,eco:b4194,ulaB,L-ascorbate specific PTS enzyme IIB component,101,2.7.1.194,SR,42,70,32,65,44,19,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b0731,eco:b0731,mngA,2-O-alpha-mannosyl-D-glycerate specific PTS enzyme II,658,2.7.1.195,SR,41,70,32,65,52,80,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2167,eco:b2167,fruA,fructose-specific PTS multiphosphoryl transfer protein FruA,563,2.7.1.202,SR,41,62,32,65,45,76,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,transport
+b3567,eco:b3567,xylG,xylose ABC transporter ATP binding subunit,513,7.5.2.10,SR,41,62,32,65,47,73,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4087,eco:b4087,alsA,D-allose ABC transporter ATP binding subunit,510,7.5.2.8,SR,41,62,32,65,48,72,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1900,eco:b1900,araG,arabinose ABC transporter ATP binding subunit,504,7.5.2.12,SR,41,62,32,65,48,72,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4485,eco:b4485,ytfR,galactofuranose ABC transporter putative ATP binding subunit,500,7.5.2.9,SR,41,62,32,65,47,72,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4240,eco:b4240,treB,trehalose-specific PTS enzyme IIBC component,473,2.7.1.201,SR,41,70,32,65,48,69,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2677,eco:b2677,proV,glycine betaine ABC transporter ATP binding subunit ProV,400,7.6.2.9,SR,41,62,32,65,51,61,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1126,eco:b1126,potA,spermidine preferential ABC transporter ATP binding subunit,378,7.6.2.11,SR,41,62,32,65,48,58,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0855,eco:b0855,potG,putrescine ABC transporter ATP binding subunit,377,7.6.2.16,SR,41,62,32,65,44,58,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2422,eco:b2422,cysA,sulfate/thiosulfate ABC transporter ATP binding subunit,365,7.3.2.3,SR,41,62,32,65,48,56,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3450,eco:b3450,ugpC,sn-glycerol 3-phosphate ABC transporter ATP binding subunit,356,7.6.2.10,SR,41,62,32,65,47,55,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0765,eco:b0765,modC,molybdate ABC transporter ATP binding subunit,352,7.3.2.5,SR,41,62,32,65,44,55,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0262,eco:b0262,afuC,ABC transporter ATP-binding protein AfuC,348,7.2.2.7,SR,41,62,32,65,48,54,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3480,eco:b3480,nikE,Ni(2(+)) ABC transporter ATP binding subunit NikE,268,7.2.2.11,SR,41,62,32,65,50,40,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0151,eco:b0151,fhuC,iron(III) hydroxamate ABC transporter ATP binding subunit,265,7.2.2.16,SR,41,62,32,65,45,40,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4106,eco:b4106,phnC,phosphonate/phosphate ABC transporter ATP binding subunit,262,7.3.2.2,SR,41,62,32,65,52,39,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2306,eco:b2306,hisP,"lysine/arginine/ornithine ABC transporter/histidine ABC transporter, ATP binding subunit",257,7.4.2.1,SR,41,62,32,65,52,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3725,eco:b3725,pstB,phosphate ABC transporter ATP binding subunit,257,7.3.2.1,SR,41,62,32,65,49,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4287,eco:b4287,fecE,ferric citrate ABC transporter ATP binding subunit,255,7.2.2.18,SR,41,62,32,65,47,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0366,eco:b0366,tauB,taurine ABC transporter ATP binding subunit,255,7.6.2.7,SR,41,62,32,65,50,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3271,eco:b3271,yhdZ,putative ABC transporter ATP-binding subunit YhdZ,252,7.4.2.1,SR,41,62,32,65,51,38,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1917,eco:b1917,tcyN,cystine ABC transporter ATP binding subunit,250,7.4.2.1,SR,41,62,32,65,44,37,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0066,eco:b0066,thiQ,thiamine ABC transporter ATP binding subunit,232,7.6.2.15,SR,41,62,32,65,47,34,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3682,eco:b3682,glvB,putative PTS enzyme II component GlvB,161,2.7.1.208,SR,41,70,32,65,48,25,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b4195,eco:b4195,ulaC,L-ascorbate specific PTS enzyme IIA component,154,2.7.1.194,SR,41,70,32,65,48,24,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b1736,eco:b1736,chbA,"N,N'-diacetylchitobiose-specific PTS enzyme IIA component",116,2.7.1.196;2.7.1.205,SR,41,80,32,65,49,20,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b0033,eco:b0033,carB,carbamoyl-phosphate synthetase large subunit,1073,6.3.5.5,SR,40,64,22,77,62,85,72,eco00240 嘧啶代谢,eco00240 嘧啶代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b2234,eco:b2234,nrdA,ribonucleoside-diphosphate reductase 1 subunit alpha,761,1.17.4.1,SR,40,72,22,77,64,82,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b4238,eco:b4238,nrdD,anaerobic ribonucleoside-triphosphate reductase,712,1.1.98.6,SR,40,72,22,77,61,81,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b4213,eco:b4213,cpdB,"2',3'-cyclic-nucleotide 2'-phosphodiesterase/3'-nucleotidase",647,3.1.3.6;3.1.4.16,SR,40,74,22,77,60,79,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,
+b3729,eco:b3729,glmS,L-glutamine--D-fructose-6-phosphate aminotransferase,609,2.6.1.16,SR,40,72,22,77,59,78,72,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0074,eco:b0074,leuA,2-isopropylmalate synthase,523,2.3.3.13,SR,40,72,22,77,64,73,72,eco00620 丙酮酸代谢,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成;eco00620 丙酮酸代谢,代谢催化,enzyme
+b0733,eco:b0733,cydA,cytochrome bd-I subunit 1,522,7.1.1.7,SR,40,64,22,77,63,73,72,eco02020 双组分信号系统,eco00190 氧化磷酸化;eco02020 双组分信号系统,代谢催化,
+b2688,eco:b2688,gshA,glutamate--cysteine ligase,518,6.3.2.2,SR,40,72,22,77,62,73,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢;eco00340 组氨酸代谢,代谢催化,enzyme
+b0978,eco:b0978,appC,cytochrome bd-II subunit 1,514,7.1.1.7,SR,40,64,22,77,62,73,72,eco02020 双组分信号系统,eco00190 氧化磷酸化;eco02020 双组分信号系统,代谢催化,
+b0383,eco:b0383,phoA,alkaline phosphatase,471,3.1.3.1,SR,40,72,22,77,58,69,72,eco02020 双组分信号系统,eco00790 叶酸生物合成;eco02020 双组分信号系统,代谢催化,enzyme
+b1493,eco:b1493,gadB,glutamate decarboxylase B,466,4.1.1.15,SR,40,72,22,77,61,68,72,eco02024 群体感应,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco02024 群体感应,代谢催化,enzyme
+b1814,eco:b1814,sdaA,L-serine deaminase I,454,4.3.1.17,SR,40,64,22,77,58,67,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b2913,eco:b2913,serA,phosphoglycerate dehydrogenase,410,1.1.1.399;1.1.1.95,SR,40,82,22,77,62,62,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b4383,eco:b4383,deoB,phosphopentomutase,407,5.4.2.7,SR,40,64,22,77,56,62,72,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径;eco00230 嘌呤代谢,代谢催化,
+b4054,eco:b4054,tyrB,tyrosine aminotransferase,397,2.6.1.57,SR,40,72,22,77,63,61,72,eco00400 芳香族氨基酸生物合成,eco00270 半胱氨酸和甲硫氨酸代谢;eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0734,eco:b0734,cydB,cytochrome bd-I subunit 2,379,7.1.1.7,SR,40,64,22,77,58,58,72,eco02020 双组分信号系统,eco00190 氧化磷酸化;eco02020 双组分信号系统,代谢催化,
+b0979,eco:b0979,appB,cytochrome bd-II subunit 2,378,7.1.1.7,SR,40,64,22,77,57,58,72,eco02020 双组分信号系统,eco00190 氧化磷酸化;eco02020 双组分信号系统,代谢催化,
+b0754,eco:b0754,aroG,"3-deoxy-7-phosphoheptulonate synthase, Phe-sensitive",350,2.5.1.54,SR,40,72,22,77,57,55,72,eco02024 群体感应,eco00400 芳香族氨基酸生物合成;eco02024 群体感应,代谢催化,enzyme
+b1883,eco:b1883,cheB,protein-glutamate methylesterase/protein glutamine deamidase,349,3.1.1.61;3.5.1.44,SR,40,74,22,77,64,55,72,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,代谢催化,
+b1704,eco:b1704,aroH,"3-deoxy-7-phosphoheptulonate synthase, Trp-sensitive",348,2.5.1.54,SR,40,72,22,77,59,54,72,eco02024 群体感应,eco00400 芳香族氨基酸生物合成;eco02024 群体感应,代谢催化,enzyme
+b0758,eco:b0758,galT,galactose-1-phosphate uridylyltransferase,348,2.7.7.12,SR,40,72,22,77,64,54,72,eco00052 半乳糖代谢,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b4269,eco:b4269,ahr,NADPH-dependent aldehyde reductase Ahr,339,1.1.1.183;1.1.1.2,SR,40,82,22,77,59,53,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,代谢催化,enzyme
+b0759,eco:b0759,galE,UDP-glucose 4-epimerase,338,5.1.3.2,SR,40,64,22,77,59,53,72,eco00052 半乳糖代谢,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b1033,eco:b1033,ghrA,glyoxylate/hydroxypyruvate reductase A,312,1.1.1.79;1.1.1.81,SR,40,82,22,77,57,47,72,eco00620 丙酮酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00620 丙酮酸代谢,代谢催化,enzyme
+b0003,eco:b0003,thrB,homoserine kinase,310,2.7.1.39,SR,40,72,22,77,59,47,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b1524,eco:b1524,glsB,glutaminase 2,308,3.5.1.2,SR,40,64,22,77,59,46,72,eco02020 双组分信号系统,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco02020 双组分信号系统,代谢催化,
+b0428,eco:b0428,cyoE,heme O synthase,296,2.5.1.141,SR,40,72,22,77,58,44,72,eco00190 氧化磷酸化,eco00190 氧化磷酸化;eco00860 卟啉代谢,代谢催化,enzyme
+b0174,eco:b0174,ispU,"ditrans,polycis-undecaprenyl-diphosphate synthase [(2E,6E)-farnesyl-diphosphate specific]",253,2.5.1.31,SR,40,72,22,77,59,38,72,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成;eco00900 萜类骨架生物合成,代谢催化,enzyme
+b2744,eco:b2744,umpG,broad specificity 5'(3')-nucleotidase and polyphosphatase,253,3.1.3.5;3.1.3.6,SR,40,82,22,77,61,38,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,enzyme
+b1539,eco:b1539,ydfG,3-hydroxy acid dehydrogenase YdfG,248,1.1.1.381,SR,40,72,22,77,56,37,72,eco00240 嘧啶代谢,eco00240 嘧啶代谢;eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b2593,eco:b2593,yfiH,purine nucleoside phosphorylase YfiH,243,2.4.2.1;2.4.2.28;3.5.4.4,SR,40,78,22,77,60,36,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b2929,eco:b2929,fumE,fumarase E,169,4.2.1.2,SR,40,64,22,77,63,25,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,
+b2518,eco:b2518,ndk,nucleoside diphosphate kinase,143,2.7.4.6,SR,40,72,22,77,57,22,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,enzyme
+b1916,eco:b1916,sdiA,DNA-binding transcriptional dual regulator SdiA,240,,SR,40,23,59,81,65,35,68,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应;eco02026 生物膜形成,RNA 结合与加工,rna;regulator;essential
+b1951,eco:b1951,rcsA,DNA-binding transcriptional activator RcsA,207,,SR,40,23,59,81,61,30,68,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应;eco02026 生物膜形成,RNA 结合与加工,rna;regulator;essential
+b1071,eco:b1071,flgM,anti-sigma factor for FliA (sigma(28)),97,,SR,40,23,59,81,60,18,68,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成;eco02040 鞭毛组装,基因表达调控,regulator;essential
+b2216,eco:b2216,rcsD,RcsD phosphotransferase,890,2.7.13.3,SR,39,72,22,77,64,84,72,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,代谢催化,enzyme
+b3806,eco:b3806,cyaA,adenylate cyclase,848,4.6.1.1,SR,39,64,22,77,61,83,72,eco02026 生物膜形成,eco00230 嘌呤代谢;eco02026 生物膜形成,代谢催化,
+b2675,eco:b2675,nrdE,ribonucleoside-diphosphate reductase 2 subunit alpha,714,1.17.4.1,SR,39,72,22,77,64,81,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b2501,eco:b2501,ppk,polyphosphate kinase,688,2.7.4.1,SR,39,72,22,77,61,80,72,eco00190 氧化磷酸化,eco00190 氧化磷酸化;eco03018 RNA 降解与蛋白质质量控制,代谢催化,enzyme
+b1285,eco:b1285,pdeR,cyclic di-GMP phosphodiesterase PdeR,661,3.1.4.52,SR,39,64,22,77,57,80,72,eco02024 群体感应,eco02024 群体感应;eco02026 生物膜形成,代谢催化,
+b3822,eco:b3822,recQ,ATP-dependent DNA helicase RecQ,609,5.6.2.4,SR,39,64,22,77,62,78,72,eco03018 RNA 降解与蛋白质质量控制,eco03018 RNA 降解与蛋白质质量控制;eco03440 同源重组,RNA 结合与加工,rna
+b0480,eco:b0480,ushA,5'-nucleotidase/UDP-sugar hydrolase,550,3.1.3.5;3.6.1.45,SR,39,82,22,77,59,75,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,enzyme
+b2210,eco:b2210,mqo,malate:quinone oxidoreductase,548,1.1.5.4,SR,39,72,22,77,58,75,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,enzyme
+b3612,eco:b3612,gpmM,"2,3-bisphosphoglycerate-independent phosphoglycerate mutase",514,5.4.2.12,SR,39,64,22,77,59,73,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,
+b3772,eco:b3772,ilvA,threonine deaminase,514,4.3.1.19,SR,39,64,22,77,60,73,72,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,
+b0085,eco:b0085,murE,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase",495,6.3.2.13,SR,39,72,22,77,63,71,72,eco00550 肽聚糖生物合成,eco00300 赖氨酸生物合成;eco00550 肽聚糖生物合成,代谢催化,enzyme
+b2400,eco:b2400,gltX,glutamate--tRNA ligase,471,6.1.1.17,SR,39,72,22,77,62,69,72,eco00970 氨酰-tRNA 生物合成,eco00860 卟啉代谢;eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b3517,eco:b3517,gadA,glutamate decarboxylase A,466,4.1.1.15,SR,39,72,22,77,57,68,72,eco02024 群体感应,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco02024 群体感应,代谢催化,enzyme
+b1131,eco:b1131,purB,adenylosuccinate lyase,456,4.3.2.2,SR,39,72,22,77,62,67,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b2797,eco:b2797,sdaB,L-serine deaminase II,455,4.3.1.17,SR,39,64,22,77,57,67,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b2795,eco:b2795,ppnN,nucleotide 5'-monophosphate nucleosidase,454,3.2.2.10,SR,39,64,22,77,58,67,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,
+b4471,eco:b4471,tdcG,L-serine deaminase III,454,4.3.1.17,SR,39,64,22,77,57,67,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b0086,eco:b0086,murF,D-alanyl-D-alanine-adding enzyme,452,6.3.2.10,SR,39,72,22,77,58,66,72,eco00550 肽聚糖生物合成,eco00300 赖氨酸生物合成;eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3256,eco:b3256,accC,biotin carboxylase,449,6.3.4.14;6.4.1.2,SR,39,82,22,77,57,66,72,eco00620 丙酮酸代谢,eco00061 脂肪酸生物合成;eco00620 丙酮酸代谢,代谢催化,enzyme
+b4177,eco:b4177,purA,adenylosuccinate synthetase,432,6.3.4.4,SR,39,64,22,77,60,64,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b3430,eco:b3430,glgC,glucose-1-phosphate adenylyltransferase,431,2.7.7.27,SR,39,72,22,77,60,64,72,eco02026 生物膜形成,eco00520 氨基糖与核苷酸糖代谢;eco02026 生物膜形成,代谢催化,enzyme
+b0337,eco:b0337,codA,cytosine/isoguanine deaminase,427,3.5.4.1;3.5.4.21,SR,39,74,22,77,63,64,72,eco00240 嘧啶代谢,eco00240 嘧啶代谢;eco00330 精氨酸和脯氨酸代谢,代谢催化,
+b3380,eco:b3380,yhfW,putative mutase YhfW,408,5.4.2.7,SR,39,64,22,77,58,62,72,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径;eco00230 嘌呤代谢,代谢催化,
+b2290,eco:b2290,alaA,glutamate--pyruvate aminotransferase AlaA,405,2.6.1.2;2.6.1.66,SR,39,82,22,77,63,61,72,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b1261,eco:b1261,trpB,tryptophan synthase subunit beta,397,4.2.1.20,SR,39,72,22,77,60,61,72,eco00400 芳香族氨基酸生物合成,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0032,eco:b0032,carA,carbamoyl-phosphate synthetase small subunit,382,6.3.5.5,SR,39,64,22,77,58,59,72,eco00240 嘧啶代谢,eco00240 嘧啶代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b0757,eco:b0757,galK,galactokinase,382,2.7.1.6,SR,39,72,22,77,60,59,72,eco00052 半乳糖代谢,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b2235,eco:b2235,nrdB,ribonucleoside-diphosphate reductase 1 subunit beta,376,1.17.4.1,SR,39,72,22,77,59,58,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b3786,eco:b3786,wecB,UDP-N-acetylglucosamine 2-epimerase,376,5.1.3.14,SR,39,64,22,77,62,58,72,eco02020 双组分信号系统,eco00520 氨基糖与核苷酸糖代谢;eco02020 双组分信号系统,代谢催化,
+b2036,eco:b2036,glf,UDP-galactopyranose mutase,367,5.4.99.9,SR,39,64,22,77,64,57,72,eco00052 半乳糖代谢,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b0907,eco:b0907,serC,phosphoserine/phosphohydroxythreonine aminotransferase,362,2.6.1.52,SR,39,72,22,77,57,56,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b2601,eco:b2601,aroF,"3-deoxy-7-phosphoheptulonate synthase, Tyr-sensitive",356,2.5.1.54,SR,39,72,22,77,56,55,72,eco02024 群体感应,eco00400 芳香族氨基酸生物合成;eco02024 群体感应,代谢催化,enzyme
+b2021,eco:b2021,hisC,histidinol-phosphate aminotransferase,356,2.6.1.9,SR,39,72,22,77,58,55,72,eco00400 芳香族氨基酸生物合成,eco00340 组氨酸代谢;eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b2097,eco:b2097,fbaB,fructose-bisphosphate aldolase class I,350,4.1.2.13,SR,39,64,22,77,56,55,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径,代谢催化,
+b0325,eco:b0325,yahK,"aldehyde reductase, NADPH-dependent",349,1.1.1.2,SR,39,72,22,77,60,55,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,代谢催化,enzyme
+b0756,eco:b0756,galM,galactose-1-epimerase,346,5.1.3.3,SR,39,64,22,77,56,54,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00052 半乳糖代谢,代谢催化,
+b3972,eco:b3972,murB,UDP-N-acetylenolpyruvoylglucosamine reductase,342,1.3.1.98,SR,39,72,22,77,59,53,72,eco00550 肽聚糖生物合成,eco00520 氨基糖与核苷酸糖代谢;eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3925,eco:b3925,glpX,"fructose-1,6-bisphosphatase 2",336,3.1.3.11,SR,39,72,22,77,60,52,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径,代谢催化,enzyme
+b4232,eco:b4232,fbp,"fructose-1,6-bisphosphatase 1",332,3.1.3.11,SR,39,72,22,77,64,52,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径,代谢催化,enzyme
+b3117,eco:b3117,tdcB,catabolic threonine dehydratase,329,4.3.1.19,SR,39,64,22,77,59,51,72,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,
+b2930,eco:b2930,yggF,"fructose 1,6-bisphosphatase YggF",321,3.1.3.11,SR,39,72,22,77,58,49,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00030 戊糖磷酸途径,代谢催化,enzyme
+b2676,eco:b2676,nrdF,ribonucleoside-diphosphate reductase 2 subunit beta,319,1.17.4.1,SR,39,72,22,77,59,49,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b1207,eco:b1207,prs,ribose-phosphate diphosphokinase,315,2.7.6.1,SR,39,72,22,77,60,47,72,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径;eco00230 嘌呤代谢,代谢催化,enzyme
+b0485,eco:b0485,glsA,glutaminase 1,310,3.5.1.2,SR,39,64,22,77,61,47,72,eco02020 双组分信号系统,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢;eco02020 双组分信号系统,代谢催化,
+b2316,eco:b2316,accD,acetyl-CoA carboxyltransferase subunit beta,304,2.1.3.15;6.4.1.2,SR,39,82,22,77,59,45,72,eco00620 丙酮酸代谢,eco00061 脂肪酸生物合成;eco00620 丙酮酸代谢,代谢催化,enzyme
+b1236,eco:b1236,galU,UTP--glucose-1-phosphate uridylyltransferase,302,2.7.7.9,SR,39,72,22,77,59,45,72,eco00052 半乳糖代谢,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b2042,eco:b2042,galF,"UTP:glucose-1-phosphate uridylyltransferase, low activity",297,2.7.7.9,SR,39,72,22,77,61,44,72,eco00052 半乳糖代谢,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0121,eco:b0121,speE,spermidine synthase,288,2.5.1.16,SR,39,72,22,77,63,43,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢;eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b1260,eco:b1260,trpA,tryptophan synthase subunit alpha,268,4.2.1.20,SR,39,72,22,77,56,40,72,eco00400 芳香族氨基酸生物合成,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0120,eco:b0120,speD,S-adenosylmethionine decarboxylase proenzyme,264,4.1.1.50,SR,39,72,22,77,59,40,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢;eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b2781,eco:b2781,mazG,nucleoside triphosphate pyrophosphohydrolase,263,3.6.1.9,SR,39,72,22,77,56,39,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,enzyme
+b0675,eco:b0675,umpH,UMP phosphatase,250,3.1.3.5,SR,39,72,22,77,56,37,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,enzyme
+b2840,eco:b2840,ygeA,amino acid racemase YgeA,230,5.1.1.10,SR,39,64,22,77,58,33,72,eco00270 半胱氨酸和甲硫氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢;eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b4395,eco:b4395,ytjC,putative phosphatase,215,5.4.2.11,SR,39,72,22,77,59,31,72,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b2291,eco:b2291,yfbR,dCMP phosphohydrolase,199,3.1.3.89,SR,39,72,22,77,58,29,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,enzyme
+b1277,eco:b1277,ribA,GTP cyclohydrolase 2,196,3.5.4.25,SR,39,72,22,77,61,29,72,eco02024 群体感应,eco00790 叶酸生物合成;eco02024 群体感应,代谢催化,enzyme
+b2361,eco:b2361,yfdR,5'-deoxynucleotidase,178,3.1.3.89,SR,39,64,22,77,59,27,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,
+b1970,eco:b1970,hiuH,hydroxyisourate hydrolase/transthyretin-related protein,137,3.5.2.17,SR,39,72,22,77,61,22,72,eco02020 双组分信号系统,eco00230 嘌呤代谢;eco02020 双组分信号系统,代谢催化,enzyme
+b0391,eco:b0391,ppnP,nucleoside phosphorylase PpnP,94,2.4.2.1;2.4.2.2,SR,39,74,22,77,63,18,72,eco00230 嘌呤代谢,eco00230 嘌呤代谢;eco00240 嘧啶代谢,代谢催化,
+b1675,eco:b1675,fumD,fumarase D,69,4.2.1.2,SR,39,64,22,77,60,17,72,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00620 丙酮酸代谢,代谢催化,
+b4515,eco:b4515,cydX,cytochrome bd-I accessory subunit CydX,37,7.1.1.7,SR,39,64,22,77,62,16,72,eco02020 双组分信号系统,eco00190 氧化磷酸化;eco02020 双组分信号系统,代谢催化,
+b4592,eco:b4592,appX,cytochrome bd-II accessory subunit AppX,30,7.1.1.7,SR,39,64,22,77,64,16,72,eco02020 双组分信号系统,eco00190 氧化磷酸化;eco02020 双组分信号系统,代谢催化,
+b4355,eco:b4355,tsr,methyl-accepting chemotaxis protein Tsr,551,,SR,39,20,52,77,65,75,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor
+b1885,eco:b1885,tap,methyl-accepting chemotaxis protein Tap,533,,SR,39,20,52,77,67,74,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,信号感知与转导,sensor
+b3139,eco:b3139,agaC,galactosamine-specific PTS enzyme IIC component,267,,SR,39,31,36,81,37,40,60,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3138,eco:b3138,agaB,galactosamine-specific PTS enzyme IIB component,158,,SR,39,31,36,81,42,24,60,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3133,eco:b3133,agaV,N-acetyl-D-galactosamine specific PTS enzyme IIB component,157,,SR,39,31,36,81,40,24,60,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2554,eco:b2554,glrR,DNA-binding transcriptional activator GlrR,444,,SR,38,20,57,77,61,65,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02024 群体感应,RNA 结合与加工,rna;regulator
+b1914,eco:b1914,uvrY,DNA-binding transcriptional activator UvrY,218,,SR,38,20,57,77,66,31,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b3140,eco:b3140,agaD,galactosamine-specific PTS enzyme IID component,263,,SR,38,31,36,81,41,39,60,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco00520 氨基糖与核苷酸糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b1512,eco:b1512,lsrR,DNA-binding transcriptional repressor LsrR,317,,SR,37,20,57,77,60,48,66,eco02024 群体感应,eco02024 群体感应;eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b2217,eco:b2217,rcsB,DNA-binding transcriptional activator RcsB,216,,SR,37,20,57,77,63,31,66,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b1921,eco:b1921,fliZ,DNA-binding transcriptional regulator FliZ,183,,SR,37,20,57,77,67,27,66,eco02026 生物膜形成,eco02026 生物膜形成;eco02040 鞭毛组装,RNA 结合与加工,rna;regulator
+b0097,eco:b0097,secM,SecA translation regulator,170,,SR,37,20,57,77,61,26,66,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,基因表达调控,regulator
+b1224,eco:b1224,narG,nitrate reductase A subunit alpha,1247,1.7.5.1,SR,36,70,20,65,44,86,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b1468,eco:b1468,narZ,nitrate reductase Z subunit alpha,1246,1.7.5.1,SR,36,70,20,65,48,86,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b4019,eco:b4019,metH,cobalamin-dependent methionine synthase,1227,2.1.1.13,SR,36,70,20,65,46,86,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b1474,eco:b1474,fdnG,formate dehydrogenase N subunit alpha,1015,1.17.5.3,SR,36,70,20,65,45,85,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2903,eco:b2903,gcvP,glycine decarboxylase,957,1.4.4.2,SR,36,70,20,65,46,85,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b4258,eco:b4258,valS,valine--tRNA ligase,951,6.1.1.9,SR,36,70,20,65,48,84,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2283,eco:b2283,nuoG,NADH:quinone oxidoreductase subunit G,908,7.1.1.2,SR,36,70,20,65,50,84,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b3338,eco:b3338,chiA,endochitinase,897,3.2.1.14;3.2.1.17,SR,36,72,20,65,49,84,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b3533,eco:b3533,bcsA,cellulose synthase catalytic subunit,872,2.4.1.12,SR,36,70,20,65,46,83,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,enzyme
+b0118,eco:b0118,acnB,AcnB,865,4.2.1.3;4.2.1.99,SR,36,72,20,65,48,83,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,
+b0149,eco:b0149,mrcB,peptidoglycan glycosyltransferase/peptidoglycan DD-transpeptidase MrcB,844,2.4.99.28;3.4.16.4,SR,36,80,20,65,46,83,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3428,eco:b3428,glgP,glycogen phosphorylase,815,2.4.1.1,SR,36,62,20,65,49,83,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b0124,eco:b0124,gcd,quinoprotein glucose dehydrogenase,796,1.1.5.2,SR,36,70,20,65,45,82,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b1713,eco:b1713,pheT,phenylalanine--tRNA ligase subunit beta,795,6.1.1.20,SR,36,70,20,65,47,82,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2519,eco:b2519,pbpC,peptidoglycan glycosyltransferase PbpC,770,2.4.99.28,SR,36,70,20,65,49,82,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3114,eco:b3114,tdcE,2-ketobutyrate formate-lyase/pyruvate formate-lyase 4,764,2.3.1.54,SR,36,70,20,65,44,82,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b0903,eco:b0903,pflB,pyruvate formate-lyase,760,2.3.1.54,SR,36,70,20,65,47,82,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b3829,eco:b3829,metE,cobalamin-independent homocysteine transmethylase,753,2.1.1.14,SR,36,62,20,65,51,82,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b0284,eco:b0284,paoC,aldehyde dehydrogenase: molybdenum cofactor-binding subunit,732,1.17.1.4,SR,36,70,20,65,46,81,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0693,eco:b0693,speF,inducible ornithine decarboxylase,732,4.1.1.17,SR,36,70,20,65,44,81,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3559,eco:b3559,glyS,glycine--tRNA ligase subunit beta,689,6.1.1.14,SR,36,70,20,65,51,80,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2114,eco:b2114,metG,methionine--tRNA ligase,677,6.1.1.10,SR,36,70,20,65,49,80,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2938,eco:b2938,speA,biosynthetic arginine decarboxylase,658,4.1.1.19,SR,36,70,20,65,51,80,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b1763,eco:b1763,topB,DNA topoisomerase III,653,5.6.2.1,R,36,70,20,65,49,80,66,eco03440 同源重组,eco03440 同源重组,代谢催化,enzyme
+b1719,eco:b1719,thrS,threonine--tRNA ligase,642,6.1.1.3,R,36,70,20,65,44,79,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2278,eco:b2278,nuoL,NADH:quinone oxidoreductase subunit L,613,7.1.1.2,R,36,70,20,65,48,78,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b2819,eco:b2819,recD,exodeoxyribonuclease V subunit RecD,608,3.1.11.5,R,36,62,20,65,52,78,66,eco03440 同源重组,eco03440 同源重组,RNA 结合与加工,rna
+b0403,eco:b0403,malZ,maltodextrin glucosidase,604,3.2.1.20,R,36,62,20,65,45,78,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b0973,eco:b0973,hyaB,hydrogenase 1 large subunit,597,1.12.99.6,R,36,62,20,65,48,78,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b0084,eco:b0084,ftsI,peptidoglycan DD-transpeptidase FtsI,588,3.4.16.4,R,36,70,20,65,47,77,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0914,eco:b0914,msbA,ATP-binding lipopolysaccharide transport protein,582,7.5.2.6,R,36,62,20,65,46,77,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,代谢催化,
+b0194,eco:b0194,proS,proline--tRNA ligase,572,6.1.1.15,R,36,70,20,65,46,77,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2133,eco:b2133,dld,quinone-dependent D-lactate dehydrogenase,571,1.1.5.12,R,36,70,20,65,44,77,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2994,eco:b2994,hybC,hydrogenase 2 large subunit,567,1.12.99.6,R,36,62,20,65,50,77,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b0518,eco:b0518,fdrA,putative oxamate carbamoyltransferase FdrA,555,2.1.3.5,R,36,70,20,65,46,76,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0674,eco:b0674,asnB,asparagine synthetase B,554,6.3.5.4,R,36,62,20,65,49,76,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b4114,eco:b4114,eptA,phosphoethanolamine transferase EptA,547,2.7.8.43,R,36,70,20,65,48,75,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2574,eco:b2574,nadB,L-aspartate oxidase,540,1.4.3.16,R,36,70,20,65,44,74,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b4014,eco:b4014,aceB,malate synthase A,533,2.3.3.9,R,36,70,20,65,44,74,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b1263,eco:b1263,trpD,anthranilate synthase subunit TrpD,531,2.4.2.18;4.1.3.27,R,36,80,20,65,47,74,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b4129,eco:b4129,lysU,lysine--tRNA ligase/Ap4A synthetase/Ap3A synthetase,505,6.1.1.6,R,36,70,20,65,45,72,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b3779,eco:b3779,gpp,"guanosine-5'-triphosphate,3'-diphosphate phosphatase",494,3.6.1.11;3.6.1.40,R,36,80,20,65,49,71,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3774,eco:b3774,ilvC,ketol-acid reductoisomerase (NADP(+)),491,1.1.1.86,R,36,70,20,65,47,71,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b2508,eco:b2508,guaB,inosine 5'-monophosphate dehydrogenase,488,1.1.1.205,R,36,70,20,65,50,71,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b4139,eco:b4139,aspA,aspartate ammonia-lyase,478,4.3.1.1,R,36,70,20,65,49,70,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b2049,eco:b2049,cpsB,mannose-1-phosphate guanylyltransferase,478,2.7.7.13,R,36,70,20,65,50,70,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b3429,eco:b3429,glgA,glycogen synthase,477,2.4.1.21,R,36,70,20,65,44,70,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,enzyme
+b1444,eco:b1444,patD,gamma-aminobutyraldehyde dehydrogenase,474,1.2.1.19,R,36,70,20,65,51,70,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3213,eco:b3213,gltD,glutamate synthase subunit GltD,472,1.4.1.13,R,36,70,20,65,44,69,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b2029,eco:b2029,gnd,"6-phosphogluconate dehydrogenase, decarboxylating",468,1.1.1.343;1.1.1.44,R,36,80,20,65,51,69,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b2873,eco:b2873,hyuA,phenylhydantoinase,461,3.5.2.2,R,36,62,20,65,52,68,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b3073,eco:b3073,patA,putrescine aminotransferase,459,2.6.1.82,R,36,70,20,65,51,67,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3368,eco:b3368,cysG,siroheme synthase,457,1.3.1.76;2.1.1.107;4.99.1.4,R,36,84,20,65,52,67,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2048,eco:b2048,cpsG,phosphomannomutase,456,5.4.2.8,R,36,62,20,65,46,67,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b2509,eco:b2509,xseA,exodeoxyribonuclease VII subunit XseA,456,3.1.11.6,R,36,62,20,65,45,67,66,eco03430 错配修复,eco03430 错配修复,RNA 结合与加工,rna
+b4119,eco:b4119,melA,alpha-galactosidase,451,3.2.1.22,R,36,62,20,65,50,66,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b1734,eco:b1734,chbF,monoacetylchitobiose-6-phosphate hydrolase,450,3.2.1.86,R,36,70,20,65,50,66,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,enzyme
+b2284,eco:b2284,nuoF,NADH:quinone oxidoreductase subunit F,445,7.1.1.2,R,36,70,20,65,45,66,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b2883,eco:b2883,guaD,guanine deaminase,439,3.5.4.3,R,36,62,20,65,47,65,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b0088,eco:b0088,murD,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,438,6.3.2.9,R,36,70,20,65,45,65,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b1109,eco:b1109,ndh,NADH:quinone oxidoreductase II,434,1.6.5.9,R,36,70,20,65,52,65,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b0893,eco:b0893,serS,serine--tRNA ligase,430,6.1.1.11,R,36,70,20,65,52,64,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b0004,eco:b0004,thrC,threonine synthase,428,4.2.3.1,R,36,70,20,65,51,64,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b0908,eco:b0908,aroA,3-phosphoshikimate 1-carboxyvinyltransferase,427,2.5.1.19,R,36,70,20,65,49,64,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0154,eco:b0154,hemL,"glutamate-1-semialdehyde 2,1-aminomutase",426,5.4.3.8,R,36,62,20,65,48,64,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,
+b3633,eco:b3633,waaA,KDO transferase,425,2.4.99.12;2.4.99.13;2.4.99.14;2.4.99.15,R,36,84,20,65,50,64,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2514,eco:b2514,hisS,histidine--tRNA ligase,424,6.1.1.21,R,36,70,20,65,47,63,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2838,eco:b2838,lysA,diaminopimelate decarboxylase,420,4.1.1.20,R,36,70,20,65,47,63,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,enzyme
+b0243,eco:b0243,proA,glutamate-5-semialdehyde dehydrogenase,417,1.2.1.41,R,36,70,20,65,44,63,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b0089,eco:b0089,ftsW,peptidoglycan glycosyltransferase FtsW,414,2.4.99.28,R,36,70,20,65,49,62,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3359,eco:b3359,argD,N-acetylornithine aminotransferase/N-succinyldiaminopimelate aminotransferase,406,2.6.1.11;2.6.1.17,R,36,80,20,65,52,62,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,enzyme
+b1748,eco:b1748,astC,succinylornithine transaminase,406,2.6.1.81,R,36,62,20,65,52,62,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,
+b2323,eco:b2323,fabB,3-oxoacyl-[acyl carrier protein] synthase 1,406,2.3.1.41,R,36,70,20,65,48,62,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b0839,eco:b0839,dacC,D-alanyl-D-alanine carboxypeptidase DacC,400,3.4.16.4,R,36,70,20,65,52,61,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0173,eco:b0173,dxr,1-deoxy-D-xylulose 5-phosphate reductoisomerase,398,1.1.1.267,R,36,70,20,65,52,61,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b3008,eco:b3008,metC,cystathionine beta-lyase/L-cysteine desulfhydrase/alanine racemase,395,4.4.1.13,R,36,70,20,65,52,60,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b3803,eco:b3803,hemX,PF04375 family protein HemX,393,2.1.1.107,R,36,62,20,65,46,60,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,
+b1849,eco:b1849,purT,phosphoribosylglycinamide formyltransferase 2,392,6.3.1.21,R,36,70,20,65,51,60,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b1613,eco:b1613,manA,mannose-6-phosphate isomerase,391,5.3.1.8,R,36,70,20,65,52,60,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0333,eco:b0333,prpC,2-methylcitrate synthase,389,2.3.3.5,R,36,70,20,65,44,60,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,enzyme
+b0728,eco:b0728,sucC,succinyl-CoA synthetase subunit beta,388,6.2.1.5,R,36,62,20,65,49,60,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,
+b2028,eco:b2028,ugd,UDP-glucose 6-dehydrogenase,388,1.1.1.22,R,36,70,20,65,47,60,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b3939,eco:b3939,metB,O-succinylhomoserine(thiol)-lyase/O-succinylhomoserine lyase,386,2.5.1.48,R,36,70,20,65,50,59,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b2599,eco:b2599,pheA,fused chorismate mutase/prephenate dehydratase,386,4.2.1.51;5.4.99.5,R,36,72,20,65,45,59,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,
+b2253,eco:b2253,arnB,UDP-4-amino-4-deoxy-L-arabinose aminotransferase,385,2.6.1.87,R,36,70,20,65,47,59,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b4478,eco:b4478,dgoD,D-galactonate dehydratase,382,4.2.1.6,R,36,62,20,65,46,59,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b3124,eco:b3124,garK,glycerate 2-kinase 1,381,2.7.1.165,R,36,70,20,65,48,59,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b0514,eco:b0514,glxK,glycerate 2-kinase 2,381,2.7.1.165,R,36,70,20,65,48,59,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b0634,eco:b0634,mrdB,peptidoglycan glycosyltransferase MrdB,370,2.4.99.28,R,36,70,20,65,51,57,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0414,eco:b0414,ribD,fused diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino)uracil reductase,367,1.1.1.193;3.5.4.26,R,36,80,20,65,44,57,66,eco02024 群体感应,eco02024 群体感应,代谢催化,enzyme
+b0073,eco:b0073,leuB,3-isopropylmalate dehydrogenase,363,1.1.1.85,R,36,70,20,65,48,56,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b3389,eco:b3389,aroB,3-dehydroquinate synthase,362,4.2.3.4,R,36,70,20,65,46,56,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b2329,eco:b2329,aroC,chorismate synthase,361,4.2.3.5,R,36,70,20,65,45,56,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0618,eco:b0618,citC,citrate lyase synthetase,352,6.2.1.22,R,36,70,20,65,50,55,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b0104,eco:b0104,guaC,GMP reductase,347,1.7.1.7,R,36,70,20,65,46,54,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2499,eco:b2499,purM,phosphoribosylformylglycinamide cyclo-ligase,345,6.3.3.1,R,36,70,20,65,50,54,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0179,eco:b0179,lpxD,UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase,341,2.3.1.191,R,36,70,20,65,49,53,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b3384,eco:b3384,trpS,tryptophan--tRNA ligase,334,6.1.1.2,R,36,70,20,65,44,52,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b1623,eco:b1623,add,adenosine deaminase,333,3.5.4.4,R,36,62,20,65,47,52,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b3744,eco:b3744,asnA,asparagine synthetase A,330,6.3.1.1,R,36,62,20,65,44,51,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b1919,eco:b1919,dcyD,D-cysteine desulfhydrase,328,4.4.1.15,R,36,62,20,65,52,50,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b1714,eco:b1714,pheS,phenylalanine--tRNA ligase subunit alpha,327,6.1.1.20,R,36,70,20,65,51,50,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b0369,eco:b0369,hemB,porphobilinogen synthase,324,4.2.1.24,R,36,70,20,65,44,50,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2414,eco:b2414,cysK,cysteine synthase A,323,2.5.1.47,R,36,70,20,65,52,49,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b1744,eco:b1744,astE,succinylglutamate desuccinylase,322,3.5.1.96,R,36,62,20,65,45,49,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,
+b4388,eco:b4388,serB,phosphoserine phosphatase,322,3.1.3.3,R,36,70,20,65,46,49,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b0828,eco:b0828,iaaA,isoaspartyl dipeptidase proenzyme,321,3.4.19.5;3.5.1.1,R,36,80,20,65,44,49,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b0008,eco:b0008,talB,transaldolase B,317,2.2.1.2,R,36,62,20,65,49,48,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b0029,eco:b0029,ispH,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,316,1.17.7.4,R,36,70,20,65,52,48,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b2464,eco:b2464,talA,transaldolase A,316,2.2.1.2,R,36,62,20,65,45,48,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b0323,eco:b0323,yahI,carbamate kinase-like protein YahI,316,2.7.2.2,R,36,70,20,65,49,48,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3288,eco:b3288,fmt,10-formyltetrahydrofolate:L-methionyl-tRNA(fMet) N-formyltransferase,315,2.1.2.9,R,36,70,20,65,47,47,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2168,eco:b2168,fruK,1-phosphofructokinase,312,2.7.1.56,R,36,70,20,65,49,47,66,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,代谢催化,enzyme
+b2874,eco:b2874,yqeA,putative amino acid kinase YqeA,310,2.7.2.2,R,36,70,20,65,47,47,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b4013,eco:b4013,metA,homoserine O-succinyltransferase,309,2.3.1.31;2.3.1.46,R,36,80,20,65,49,46,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b1054,eco:b1054,lpxL,lauroyl acyltransferase,306,2.3.1.241,R,36,70,20,65,48,46,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2378,eco:b2378,lpxP,palmitoleoyl acyltransferase,306,2.3.1.242,R,36,70,20,65,52,46,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b1119,eco:b1119,nagK,N-acetyl-D-glucosamine kinase,303,2.7.1.59,R,36,70,20,65,47,45,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0394,eco:b0394,mak,fructokinase,302,2.7.1.4,R,36,70,20,65,45,45,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b2019,eco:b2019,hisG,ATP phosphoribosyltransferase,299,2.4.2.17,R,36,70,20,65,47,44,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b2428,eco:b2428,murQ,N-acetylmuramic acid 6-phosphate etherase,298,4.2.1.126,R,36,62,20,65,45,44,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b2143,eco:b2143,cdd,cytidine/deoxycytidine deaminase,294,3.5.4.5,R,36,62,20,65,48,43,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b2039,eco:b2039,rfbA,glucose-1-phosphate thymidylyltransferase 1,293,2.7.7.24,R,36,70,20,65,46,43,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b3789,eco:b3789,rffH,glucose-1-phosphate thymidylyltransferase 2,293,2.7.7.24,R,36,70,20,65,44,43,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0613,eco:b0613,citG,triphosphoribosyl-dephospho-CoA synthase,292,2.4.2.52,R,36,70,20,65,48,43,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2478,eco:b2478,dapA,4-hydroxy-tetrahydrodipicolinate synthase,292,4.3.3.7,R,36,70,20,65,47,43,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,enzyme
+b3693,eco:b3693,dgoK,2-dehydro-3-deoxygalactonokinase,292,2.7.1.58,R,36,70,20,65,47,43,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,enzyme
+b0729,eco:b0729,sucD,succinyl-CoA synthetase subunit alpha,289,6.2.1.5,R,36,62,20,65,44,43,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,
+b2159,eco:b2159,nfo,endonuclease IV,285,3.1.21.2,R,36,62,20,65,49,42,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b1208,eco:b1208,ispE,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase,283,2.7.1.148,R,36,70,20,65,52,42,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b2068,eco:b2068,alkA,DNA-3-methyladenine glycosylase 2,282,3.2.2.21,R,36,62,20,65,45,42,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b2794,eco:b2794,queF,7-cyano-7-deazaguanine reductase,282,1.7.1.13,R,36,70,20,65,51,42,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b0049,eco:b0049,apaH,diadenosine tetraphosphatase,280,3.6.1.41,R,36,70,20,65,51,42,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3809,eco:b3809,dapF,diaminopimelate epimerase,274,5.1.1.7,R,36,62,20,65,52,41,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,
+b1749,eco:b1749,xthA,exodeoxyribonuclease III,268,3.1.11.2,R,36,62,20,65,47,40,66,eco03410 碱基切除修复,eco03410 碱基切除修复,RNA 结合与加工,rna
+b2459,eco:b2459,eutT,putative ethanolamine utilization cobalamin adenosyltransferase,267,2.5.1.154,R,36,70,20,65,52,40,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b0678,eco:b0678,nagB,glucosamine-6-phosphate deaminase,266,3.5.99.6,R,36,62,20,65,47,40,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b0714,eco:b0714,nei,endonuclease VIII,263,4.2.99.18,R,36,62,20,65,47,39,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b0219,eco:b0219,yafV,2-oxoglutaramate amidase,256,3.5.1.3,R,36,62,20,65,47,38,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b1393,eco:b1393,paaF,"putative 2,3-dehydroadipyl-CoA hydratase",255,4.2.1.17,R,36,62,20,65,45,38,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,
+b1298,eco:b1298,puuD,gamma-glutamyl-gamma-aminobutyrate hydrolase,254,3.5.1.94,R,36,70,20,65,52,38,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b1693,eco:b1693,aroD,3-dehydroquinate dehydratase,252,4.2.1.10,R,36,62,20,65,48,38,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,
+b3804,eco:b3804,hemD,uroporphyrinogen-III synthase,246,4.2.1.75,R,36,70,20,65,50,37,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2024,eco:b2024,hisA,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide isomerase,245,5.3.1.16,R,36,70,20,65,49,37,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b1093,eco:b1093,fabG,3-oxoacyl-[acyl-carrier-protein] reductase FabG,244,1.1.1.100,R,36,70,20,65,51,36,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b3208,eco:b3208,mtgA,peptidoglycan glycosyltransferase MtgA,242,2.4.99.28,R,36,70,20,65,51,36,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0524,eco:b0524,lpxH,"UDP-2,3-diacylglucosamine diphosphatase",240,3.6.1.54,R,36,70,20,65,52,35,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b4384,eco:b4384,deoD,purine nucleoside phosphorylase,239,2.4.2.1,R,36,62,20,65,48,35,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b2174,eco:b2174,lpxT,lipid A-core phosphotransferase,237,2.7.4.29,R,36,70,20,65,46,35,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b0159,eco:b0159,mtn,5'-methylthioadenosine/S-adenosylhomocysteine nucleosidase,232,3.2.2.9,R,36,62,20,65,50,34,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,
+b1218,eco:b1218,chaC,glutathione-specific gamma-glutamylcyclotransferase,231,4.3.2.7,R,36,70,20,65,47,34,66,eco04156 整合应激反应信号通路,eco04156 整合应激反应信号通路,代谢催化,enzyme
+b0444,eco:b0444,queC,7-cyano-7-deazaguanine synthase,231,6.3.4.20,R,36,70,20,65,47,34,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b3223,eco:b3223,nanE,putative N-acetylmannosamine-6-phosphate 2-epimerase,229,5.1.3.9,R,36,62,20,65,48,33,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b2153,eco:b2153,folE,GTP cyclohydrolase 1,222,3.5.4.16,R,36,70,20,65,52,32,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b0474,eco:b0474,adk,adenylate kinase,214,2.7.4.3,R,36,70,20,65,50,31,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b1098,eco:b1098,tmk,Tmk,213,2.7.4.9,R,36,62,20,65,44,31,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b1633,eco:b1633,nth,endonuclease III,211,4.2.99.18,R,36,62,20,65,51,30,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b3034,eco:b3034,nudF,ADP-sugar pyrophosphatase,209,3.6.1.13,R,36,70,20,65,48,30,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2498,eco:b2498,upp,uracil phosphoribosyltransferase,208,2.4.2.9,R,36,70,20,65,46,30,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b3648,eco:b3648,gmk,guanylate kinase,207,2.7.4.8,R,36,70,20,65,47,30,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b1238,eco:b1238,tdk,thymidine/deoxyuridine kinase,205,2.7.1.21,R,36,70,20,65,46,30,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b0638,eco:b0638,cobC,putative adenosylcobalamin phosphatase/alpha-ribazole phosphatase,203,3.1.3.73,R,36,70,20,65,49,29,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2954,eco:b2954,rdgB,dITP/XTP pyrophosphatase,197,3.6.1.66,R,36,70,20,65,52,29,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2023,eco:b2023,hisH,imidazole glycerol phosphate synthase subunit HisH,196,4.3.2.10,R,36,70,20,65,45,29,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b0009,eco:b0009,mog,molybdopterin adenylyltransferase,195,2.7.7.75,R,36,70,20,65,44,28,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b1488,eco:b1488,ddpX,D-alanyl-D-alanine dipeptidase,193,3.4.13.22,R,36,70,20,65,47,28,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b4268,eco:b4268,idnK,"D-gluconate kinase, thermosensitive",187,2.7.1.12,R,36,70,20,65,52,28,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b3549,eco:b3549,tag,"3-methyl-adenine DNA glycosylase I, constitutive",187,3.2.2.20,R,36,62,20,65,47,28,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b1584,eco:b1584,speG,spermidine N-acetyltransferase,186,2.3.1.57,R,36,70,20,65,44,28,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b4094,eco:b4094,phnN,"ribose 1,5-bisphosphate phosphokinase",185,2.7.4.23,R,36,70,20,65,49,27,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b0469,eco:b0469,apt,adenine phosphoribosyltransferase,183,2.4.2.7,R,36,70,20,65,48,27,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0614,eco:b0614,citX,apo-citrate lyase phosphoribosyl-dephospho-CoA transferase,183,2.7.7.61,R,36,70,20,65,52,27,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2889,eco:b2889,idi,isopentenyl-diphosphate Delta-isomerase,182,5.3.3.2,R,36,70,20,65,44,27,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b1993,eco:b1993,cobU,cobinamide-P guanylyltransferase/cobinamide kinase,181,2.7.1.156;2.7.7.62,R,36,80,20,65,51,27,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b0388,eco:b0388,aroL,shikimate kinase 2,174,2.7.1.71,R,36,70,20,65,48,26,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b1863,eco:b1863,ruvC,crossover junction endodeoxyribonuclease RuvC,173,3.1.21.10,R,36,62,20,65,44,26,66,eco03440 同源重组,eco03440 同源重组,RNA 结合与加工,rna
+b0954,eco:b0954,fabA,beta-hydroxyacyl-acyl carrier protein dehydratase/isomerase,172,4.2.1.59;5.3.3.14,R,36,80,20,65,44,26,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b4394,eco:b4394,yjjX,inosine/xanthosine triphosphatase,170,3.6.1.73,R,36,70,20,65,52,26,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0523,eco:b0523,purE,N(5)-carboxyaminoimidazole ribonucleotide mutase,169,5.4.99.18,R,36,62,20,65,48,25,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,RNA 结合与加工,rna
+b3068,eco:b3068,mug,stationary phase mismatch/uracil DNA glycosylase,168,3.2.2.28,R,36,62,20,65,49,25,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b0783,eco:b0783,moaC,cyclic pyranopterin monophosphate synthase,161,4.6.1.17,R,36,70,20,65,44,25,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b0048,eco:b0048,folA,dihydrofolate reductase,159,1.5.1.3,R,36,70,20,65,47,24,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b0238,eco:b0238,gpt,xanthine-guanine phsophoribosyltransferase,152,2.4.2.22,R,36,70,20,65,51,23,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3748,eco:b3748,rbsD,D-ribose pyranase,139,5.4.99.62,R,36,62,20,65,51,22,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,代谢催化,
+b1759,eco:b1759,nudG,5-hydroxy-CTP diphosphatase,135,3.6.1.65,R,36,70,20,65,51,21,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b3058,eco:b3058,folB,dihydroneopterin aldolase,122,1.13.11.81;4.1.2.25;5.1.99.8,R,36,76,20,65,45,20,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,
+b2303,eco:b2303,folX,dihydroneopterin triphosphate 2'-epimerase,120,5.1.99.7,R,36,62,20,65,49,20,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,
+b2279,eco:b2279,nuoK,NADH:quinone oxidoreductase subunit K,100,7.1.1.2,R,36,70,20,65,52,19,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b1518,eco:b1518,lsrG,"(4S)-4-hydroxy-5-phosphonooxypentane-2,3-dione isomerase",96,5.3.1.32,R,36,70,20,65,50,18,66,eco02024 群体感应,eco02024 群体感应,代谢催化,enzyme
+b0968,eco:b0968,yccX,acylphosphatase,92,3.6.1.7,R,36,70,20,65,46,18,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b3649,eco:b3649,rpoZ,RNA polymerase subunit omega,91,2.7.7.6,R,36,62,20,65,51,18,66,eco03020 RNA 聚合酶,eco03020 RNA 聚合酶,RNA 结合与加工,rna
+b3769,eco:b3769,ilvM,acetolactate synthase II subunit IlvM,87,2.2.1.6,R,36,70,20,65,45,18,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b1243,eco:b1243,oppA,oligopeptide ABC transporter periplasmic binding protein,543,,R,36,20,34,77,40,74,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b1329,eco:b1329,mppA,murein tripeptide ABC transporter periplasmic binding protein,537,,R,36,20,34,77,42,74,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b3544,eco:b3544,dppA,dipeptide ABC transporter periplasmic binding protein,535,,R,36,20,34,77,37,74,58,eco02030 细菌趋化性,eco02010 ABC 转运系统;eco02030 细菌趋化性,膜运输,transport
+b4304,eco:b4304,sgcC,putative PTS enzyme IIC component SgcC,437,,R,36,28,34,77,44,65,58,eco02060 磷酸转移酶系统（PTS）,eco00052 半乳糖代谢;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b4034,eco:b4034,malE,maltose ABC transporter periplasmic binding protein,396,,R,36,20,34,77,44,61,58,eco02030 细菌趋化性,eco02010 ABC 转运系统;eco02030 细菌趋化性,膜运输,transport
+b3458,eco:b3458,livK,L-leucine/L-phenylalanine ABC transporter periplasmic binding protein,369,,R,36,20,34,77,44,57,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b3728,eco:b3728,pstS,phosphate ABC transporter periplasmic binding protein,346,,R,36,20,34,77,44,54,58,eco02020 双组分信号系统,eco02010 ABC 转运系统;eco02020 双组分信号系统,膜运输,transport
+b1244,eco:b1244,oppB,murein tripeptide ABC transporter/oligopeptide ABC transporter inner membrane subunit OppB,306,,R,36,20,34,77,44,56,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport;membrane
+b0654,eco:b0654,gltJ,glutamate/aspartate ABC transporter membrane subunit GltJ,246,,R,36,20,34,77,42,47,58,eco02020 双组分信号系统,eco02010 ABC 转运系统;eco02020 双组分信号系统,膜运输,transport;membrane
+b3454,eco:b3454,livF,branched chain amino acid/phenylalanine ABC transporter ATP binding subunit LivF,237,,R,36,20,34,77,37,35,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b0653,eco:b0653,gltK,glutamate/aspartate ABC transporter membrane subunit GltK,224,,R,36,20,34,77,38,42,58,eco02020 双组分信号系统,eco02010 ABC 转运系统;eco02020 双组分信号系统,膜运输,transport;membrane
+b3212,eco:b3212,gltB,glutamate synthase subunit GltB,1486,1.4.1.13,R,35,70,20,65,49,86,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b2557,eco:b2557,purL,phosphoribosylformylglycinamide synthetase,1295,6.3.5.3,R,35,62,20,65,48,86,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b2820,eco:b2820,recB,exodeoxyribonuclease V subunit RecB,1180,3.1.11.5,R,35,62,20,65,47,85,66,eco03440 同源重组,eco03440 同源重组,RNA 结合与加工,rna
+b2822,eco:b2822,recC,exodeoxyribonuclease V subunit RecC,1122,3.1.11.5,R,35,62,20,65,46,85,66,eco03440 同源重组,eco03440 同源重组,RNA 结合与加工,rna
+b2067,eco:b2067,dgcE,putative diguanylate cyclase DgcE,1105,2.7.7.65,R,35,62,20,65,50,85,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b3076,eco:b3076,ebgA,evolved beta-D-galactosidase subunit alpha,1030,3.2.1.23,R,35,62,20,65,45,85,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b0026,eco:b0026,ileS,isoleucine--tRNA ligase,938,6.1.1.5,R,35,70,20,65,49,84,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b1276,eco:b1276,acnA,aconitate hydratase 1,891,4.2.1.3;4.2.1.99,R,35,72,20,65,45,84,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,
+b0167,eco:b0167,glnD,protein-PII uridylyltransferase/uridylyl-removing enzyme,890,2.7.7.59,R,35,70,20,65,46,84,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b3956,eco:b3956,ppc,phosphoenolpyruvate carboxylase,883,4.1.1.31,R,35,70,20,65,46,84,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b0642,eco:b0642,leuS,leucine--tRNA ligase,860,6.1.1.4,R,35,70,20,65,47,83,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b3396,eco:b3396,mrcA,peptidoglycan glycosyltransferase/peptidoglycan DD-transpeptidase MrcA,850,2.4.99.28;3.4.16.4,R,35,80,20,65,47,83,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0997,eco:b0997,torA,trimethylamine N-oxide reductase 1,848,1.7.2.3,R,35,70,20,65,45,83,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b3417,eco:b3417,malP,maltodextrin phosphorylase,797,2.4.1.1,R,35,62,20,65,50,82,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b1386,eco:b1386,tynA,copper-containing amine oxidase,757,1.4.3.21,R,35,70,20,65,44,82,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b4117,eco:b4117,adiA,"arginine decarboxylase, degradative",755,4.1.1.19,R,35,70,20,65,51,82,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b2866,eco:b2866,xdhA,putative xanthine dehydrogenase molybdenum-binding subunit XdhA,752,1.17.1.4,R,35,70,20,65,51,82,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3935,eco:b3935,priA,primosomal protein N',732,5.6.2.4,R,35,62,20,65,52,81,66,eco03440 同源重组,eco03440 同源重组,代谢催化,
+b3846,eco:b3846,fadB,"multifunctional enoyl-CoA hydratase, 3-hydroxyacyl-CoA epimerase, Delta(3)-cis-Delta(2)-trans-enoyl-CoA isomerase, L-3-hydroxyacyl-CoA dehydrogenase",729,1.1.1.35;4.2.1.17;5.1.2.3;5.3.3.8,R,35,84,20,65,47,81,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,enzyme
+b0981,eco:b0981,etk,protein-tyrosine kinase Etk,726,2.7.10.3,R,35,70,20,65,44,81,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2976,eco:b2976,glcB,malate synthase G,723,2.3.3.9,R,35,70,20,65,50,81,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2060,eco:b2060,wzc,protein-tyrosine kinase Wzc,720,2.7.10.3,R,35,70,20,65,49,81,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2836,eco:b2836,aas,fused 2-acylglycerophospho-ethanolamine acyltransferase/acyl-acyl carrier protein synthetase,719,2.3.1.40;6.2.1.20,R,35,80,20,65,48,81,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,enzyme
+b2341,eco:b2341,fadJ,3-hydroxyacyl-CoA dehydrogenase FadJ,714,1.1.1.35;4.2.1.17;5.1.2.3,R,35,84,20,65,48,81,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,enzyme
+b2297,eco:b2297,pta,phosphate acetyltransferase,714,2.3.1.8,R,35,70,20,65,52,81,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2965,eco:b2965,speC,constitutive ornithine decarboxylase,711,4.1.1.17,R,35,70,20,65,51,81,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3652,eco:b3652,recG,ATP-dependent DNA helicase RecG,693,5.6.2.4,R,35,62,20,65,45,80,66,eco03440 同源重组,eco03440 同源重组,RNA 结合与加工,rna
+b0697,eco:b0697,kdpB,K(+) transporting P-type ATPase subunit KdpB,682,7.2.2.6,R,35,62,20,65,51,80,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b2465,eco:b2465,tktB,transketolase 2,667,2.2.1.1,R,35,62,20,65,49,80,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b0431,eco:b0431,cyoB,cytochrome bo3 subunit 1,663,7.1.1.3,R,35,62,20,65,49,80,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,
+b2935,eco:b2935,tktA,transketolase 1,663,2.2.1.1,R,35,62,20,65,48,80,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b0635,eco:b0635,mrdA,peptidoglycan DD-transpeptidase MrdA,633,3.4.16.4,R,35,70,20,65,46,79,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0420,eco:b0420,dxs,1-deoxy-D-xylulose-5-phosphate synthase,620,2.2.1.7,R,35,70,20,65,50,79,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b3771,eco:b3771,ilvD,dihydroxy-acid dehydratase,616,4.2.1.9,R,35,62,20,65,44,79,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,
+b1851,eco:b1851,edd,phosphogluconate dehydratase,603,4.2.1.12,R,35,62,20,65,50,78,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b1617,eco:b1617,uidA,beta-glucuronidase,603,3.2.1.31,R,35,62,20,65,50,78,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,
+b2286,eco:b2286,nuoC,NADH:quinone oxidoreductase subunit CD,596,7.1.1.2,R,35,70,20,65,44,78,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b1866,eco:b1866,aspS,aspartate--tRNA ligase,590,6.1.1.12,R,35,70,20,65,47,78,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b3665,eco:b3665,adeD,adenine deaminase,588,3.5.4.2,R,35,62,20,65,52,77,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b1876,eco:b1876,argS,arginine--tRNA ligase,577,6.1.1.19,R,35,70,20,65,51,77,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b0077,eco:b0077,ilvI,"acetolactate synthase/acetohydroxybutanoate synthase, catalytic subunit",574,2.2.1.6,R,35,70,20,65,46,77,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b0871,eco:b0871,poxB,pyruvate oxidase,572,1.2.5.1,R,35,70,20,65,45,77,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b1956,eco:b1956,dgcQ,diguanylate cyclase DgcQ,564,2.7.7.65,R,35,62,20,65,47,76,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b3546,eco:b3546,eptB,phosphoethanolamine transferase EptB,563,2.7.8.42,R,35,70,20,65,44,76,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b3671,eco:b3671,ilvB,acetohydroxy acid synthase I subunit IlvB,562,2.2.1.6,R,35,70,20,65,49,76,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b2126,eco:b2126,btsS,high-affinity pyruvate receptor,561,2.7.13.3,R,35,62,20,65,52,76,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b0311,eco:b0311,betA,choline dehydrogenase,556,1.1.99.1,R,35,70,20,65,46,76,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b0680,eco:b0680,glnS,glutamine--tRNA ligase,554,6.1.1.18,R,35,70,20,65,46,76,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2257,eco:b2257,arnT,lipid IVA 4-amino-4-deoxy-L-arabinosyltransferase,550,2.4.2.43,R,35,70,20,65,45,75,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2780,eco:b2780,pyrG,CTP synthetase,545,6.3.4.2,R,35,62,20,65,49,74,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b0271,eco:b0271,yagH,putative xylosidase/arabinosidase,536,3.2.1.37,R,35,62,20,65,48,74,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b1815,eco:b1815,pdeD,putative c-di-GMP phosphodiesterase PdeD,532,3.1.4.52,R,35,62,20,65,50,74,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b1511,eco:b1511,lsrK,autoinducer-2 kinase,530,2.7.1.189,R,35,70,20,65,49,74,66,eco02024 群体感应,eco02024 群体感应,代谢催化,enzyme
+b4006,eco:b4006,purH,bifunctional AICAR transformylase/IMP cyclohydrolase,529,2.1.2.3;3.5.4.10,R,35,80,20,65,48,74,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2507,eco:b2507,guaA,GMP synthetase,525,6.3.5.2,R,35,62,20,65,46,73,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b1467,eco:b1467,narY,nitrate reductase Z subunit beta,514,1.7.5.1,R,35,70,20,65,44,73,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2502,eco:b2502,ppx,exopolyphosphatase,513,3.6.1.11;3.6.1.40,R,35,80,20,65,44,73,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b1225,eco:b1225,narH,nitrate reductase A subunit beta,512,1.7.5.1,R,35,70,20,65,48,73,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b0615,eco:b0615,citF,citrate lyase alpha subunit,510,2.8.3.10,R,35,70,20,65,47,72,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2277,eco:b2277,nuoM,NADH:quinone oxidoreductase subunit M,509,7.1.1.2,R,35,70,20,65,44,72,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b0160,eco:b0160,dgt,dGTP triphosphohydrolase,505,3.1.5.1,R,35,70,20,65,45,72,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2890,eco:b2890,lysS,lysine--tRNA ligase,505,6.1.1.6,R,35,70,20,65,48,72,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b1300,eco:b1300,puuC,gamma-glutamyl-gamma-aminobutyraldehyde dehydrogenase,495,1.2.1.99,R,35,70,20,65,51,71,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3326,eco:b3326,gspE,Type II secretion system protein GspE,493,7.4.2.8,R,35,62,20,65,46,71,66,eco03070 细菌分泌系统,eco03070 细菌分泌系统,代谢催化,
+b1746,eco:b1746,astD,aldehyde dehydrogenase,492,1.2.1.71,R,35,70,20,65,44,71,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b0091,eco:b0091,murC,UDP-N-acetylmuramate--L-alanine ligase,491,6.3.2.8,R,35,70,20,65,48,71,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0312,eco:b0312,betB,betaine aldehyde dehydrogenase,490,1.2.1.8,R,35,70,20,65,50,71,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b2276,eco:b2276,nuoN,NADH:quinone oxidoreductase subunit N,485,7.1.1.2,R,35,70,20,65,49,71,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b1982,eco:b1982,amn,AMP nucleosidase,484,3.2.2.4,R,35,62,20,65,52,70,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b2661,eco:b2661,gabD,succinate-semialdehyde dehydrogenase (NADP(+)) GabD,482,1.2.1.16;1.2.1.20;1.2.1.79,R,35,84,20,65,50,70,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b1415,eco:b1415,aldA,aldehyde dehydrogenase A,479,1.2.1.21;1.2.1.22,R,35,80,20,65,52,70,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2901,eco:b2901,bglA,6-phospho-beta-glucosidase A,479,3.2.1.86,R,35,62,20,65,47,70,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,
+b3182,eco:b3182,dacB,peptidoglycan DD-endopeptidase DacB,477,3.4.16.4,R,35,70,20,65,46,70,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b2751,eco:b2751,cysN,sulfate adenylyltransferase subunit 1,475,2.7.7.4,R,35,70,20,65,50,70,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2011,eco:b2011,sbcB,exodeoxyribonuclease I,475,3.1.11.1,R,35,62,20,65,51,70,66,eco03430 错配修复,eco03430 错配修复,RNA 结合与加工,rna
+b2716,eco:b2716,ascB,6-phospho-beta-glucosidase AscB,474,3.2.1.86,R,35,62,20,65,45,70,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,
+b0161,eco:b0161,degP,periplasmic serine endoprotease DegP,474,3.4.21.107,R,35,70,20,65,49,70,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b1961,eco:b1961,dcm,DNA-cytosine methyltransferase,472,2.1.1.37,R,35,70,20,65,49,69,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b1297,eco:b1297,puuA,glutamate-putrescine ligase,472,6.3.1.11,R,35,70,20,65,48,69,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3721,eco:b3721,bglB,6-phospho-beta-glucosidase B,470,3.2.1.86,R,35,62,20,65,51,69,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,
+b0930,eco:b0930,asnS,asparagine--tRNA ligase,466,6.1.1.22,R,35,70,20,65,47,68,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b0072,eco:b0072,leuC,3-isopropylmalate dehydratase subunit LeuC,466,4.2.1.33;4.2.1.35,R,35,72,20,65,44,68,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,
+b3591,eco:b3591,selA,selenocysteine synthase,463,2.9.1.1,R,35,70,20,65,44,68,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,代谢催化,enzyme
+b1525,eco:b1525,sad,succinate semialdehyde dehydrogenase (NAD(P)(+)) Sad,462,1.2.1.16;1.2.1.24,R,35,80,20,65,51,68,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b0526,eco:b0526,cysS,cysteine--tRNA ligase,461,6.1.1.16,R,35,70,20,65,51,68,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b3732,eco:b3732,atpD,ATP synthase F1 complex subunit beta,460,7.1.2.2;7.2.2.1,R,35,80,20,65,50,67,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b3960,eco:b3960,argH,argininosuccinate lyase,457,4.3.2.1,R,35,70,20,65,44,67,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b3867,eco:b3867,hemN,coproporphyrinogen III dehydrogenase,457,1.3.98.3,R,35,70,20,65,50,67,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b3730,eco:b3730,glmU,fused N-acetylglucosamine-1-phosphate uridyltransferase and glucosamine-1-phosphate acetyltransferase,456,2.3.1.157;2.7.7.23,R,35,80,20,65,51,67,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0512,eco:b0512,allB,allantoinase,453,3.5.2.5,R,35,62,20,65,49,67,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b1812,eco:b1812,pabB,aminodeoxychorismate synthase subunit 1,453,2.6.1.85,R,35,70,20,65,47,67,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b1262,eco:b1262,trpC,fused indole-3-glycerol phosphate synthase/phosphoribosylanthranilate isomerase,453,4.1.1.48;5.3.1.24,R,35,80,20,65,52,67,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b2585,eco:b2585,pssA,phosphatidylserine synthase,451,2.7.8.8,R,35,70,20,65,52,66,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b3172,eco:b3172,argG,argininosuccinate synthetase,447,6.3.4.5,R,35,62,20,65,51,66,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b1745,eco:b1745,astB,N-succinylarginine dihydrolase,447,3.5.3.23,R,35,70,20,65,49,66,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b1761,eco:b1761,gdhA,glutamate dehydrogenase,447,1.4.1.4,R,35,70,20,65,50,66,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b3176,eco:b3176,glmM,phosphoglucosamine mutase,445,5.4.2.10,R,35,62,20,65,49,66,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b2366,eco:b2366,dsdA,D-serine ammonia-lyase,442,4.3.1.18,R,35,70,20,65,49,65,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b4382,eco:b4382,deoA,thymidine phosphorylase,440,2.4.2.4,R,35,62,20,65,49,65,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b2342,eco:b2342,fadI,3-ketoacyl-CoA thiolase FadI,436,2.3.1.16,R,35,62,20,65,52,65,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,
+b0477,eco:b0477,gsk,inosine/guanosine kinase,434,2.7.1.73,R,35,70,20,65,44,65,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2020,eco:b2020,hisD,histidinal/histidinol dehydrogenase,434,1.1.1.23,R,35,70,20,65,51,65,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b2430,eco:b2430,yfeW,penicillin binding protein 4B,434,3.4.16.4,R,35,62,20,65,44,65,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,
+b4005,eco:b4005,purD,phosphoribosylamine--glycine ligase,429,6.3.4.13,R,35,70,20,65,44,64,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0772,eco:b0772,ybhC,outer membrane lipoprotein YbhC,427,3.1.1.11,R,35,62,20,65,45,74,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,membrane
+b2662,eco:b2662,gabT,4-aminobutyrate aminotransferase GabT,426,2.6.1.19;2.6.1.22;2.6.1.48,R,35,84,20,65,45,64,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b1637,eco:b1637,tyrS,tyrosine--tRNA ligase,424,6.1.1.1,R,35,70,20,65,49,63,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b2315,eco:b2315,folC,bifunctional folylpolyglutamate synthetase/dihydrofolate synthetase,422,6.3.2.12;6.3.2.17,R,35,72,20,65,52,63,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,
+b1302,eco:b1302,puuE,4-aminobutyrate aminotransferase PuuE,421,2.6.1.19,R,35,70,20,65,50,63,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,enzyme
+b3787,eco:b3787,wecC,UDP-N-acetyl-D-mannosamine dehydrogenase,420,1.1.1.336,R,35,70,20,65,45,63,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b3622,eco:b3622,waaL,O-antigen ligase,419,2.4.99.26,R,35,70,20,65,51,63,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b4572,eco:b4572,ylbE,DUF1116 domain-containing protein YlbE,419,2.1.3.5,R,35,62,20,65,44,63,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b1210,eco:b1210,hemA,glutamyl-tRNA reductase,418,1.2.1.70,R,35,70,20,65,51,63,66,eco00860 卟啉代谢,eco00860 卟啉代谢,RNA 结合与加工,rna;enzyme
+b3572,eco:b3572,avtA,valine--pyruvate aminotransferase,417,2.6.1.66,R,35,70,20,65,49,63,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b2551,eco:b2551,glyA,serine hydroxymethyltransferase,417,2.1.2.1,R,35,70,20,65,51,63,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b1136,eco:b1136,icd,isocitrate dehydrogenase,416,1.1.1.42,R,35,70,20,65,52,62,66,eco00020 三羧酸循环,eco00020 三羧酸循环,代谢催化,enzyme
+b1002,eco:b1002,agp,glucose-1-phosphatase,413,3.1.3.10,R,35,70,20,65,47,62,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,enzyme
+b1095,eco:b1095,fabF,3-oxoacyl-[acyl carrier protein] synthase 2,413,2.3.1.179,R,35,70,20,65,50,62,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b2146,eco:b2146,preT,dihydropyrimidine dehydrogenase (NAD(+)) subunit PreT,412,1.3.1.1,R,35,70,20,65,51,62,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b0516,eco:b0516,allC,allantoate amidohydrolase,411,3.5.3.9,R,35,70,20,65,47,62,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0827,eco:b0827,moeA,molybdopterin molybdotransferase,411,2.10.1.1,R,35,70,20,65,49,62,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2147,eco:b2147,preA,dihydropyrimidine dehydrogenase (NAD(+)) subunit PreA,411,1.3.1.1,R,35,70,20,65,46,62,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b1341,eco:b1341,dgcM,diguanylate cyclase DgcM,410,2.7.7.65,R,35,62,20,65,44,62,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b0632,eco:b0632,dacA,D-alanyl-D-alanine carboxypeptidase DacA,403,3.4.16.4,R,35,70,20,65,52,61,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b2296,eco:b2296,ackA,acetate kinase,400,2.7.2.1,R,35,70,20,65,48,61,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2542,eco:b2542,hcaD,putative 3-phenylpropionate/cinnamate dioxygenase ferredoxin reductase subunit,400,1.18.1.3,R,35,70,20,65,51,61,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,enzyme
+b3617,eco:b3617,kbl,2-amino-3-ketobutyrate CoA ligase,398,2.3.1.29,R,35,70,20,65,49,61,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b3605,eco:b3605,lldD,L-lactate dehydrogenase,396,1.1.5.15,R,35,70,20,65,46,61,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2010,eco:b2010,dacD,D-alanyl-D-alanine carboxypeptidase DacD,388,3.4.16.4,R,35,70,20,65,47,60,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3845,eco:b3845,fadA,3-ketoacyl-CoA thiolase,387,2.3.1.16,R,35,62,20,65,52,60,66,eco00071 脂肪酸降解,eco00071 脂肪酸降解,代谢催化,
+b2942,eco:b2942,metK,methionine adenosyltransferase,384,2.5.1.6,R,35,70,20,65,49,59,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b0182,eco:b0182,lpxB,lipid A disaccharide synthase,382,2.4.1.182,R,35,70,20,65,52,59,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b0677,eco:b0677,nagA,N-acetylglucosamine-6-phosphate deacetylase,382,3.5.1.25,R,35,62,20,65,52,59,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b1012,eco:b1012,rutA,pyrimidine monooxygenase RutA,382,1.14.99.46,R,35,62,20,65,51,59,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b4150,eco:b4150,ampC,beta-lactamase,377,3.5.2.6,R,35,62,20,65,48,58,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b2472,eco:b2472,dapE,succinyl-diaminopimelate desuccinylase,375,3.5.1.18,R,35,62,20,65,50,58,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,
+b2600,eco:b2600,tyrA,fused chorismate mutase/prephenate dehydrogenase,373,1.3.1.12;5.4.99.5,R,35,80,20,65,49,58,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0972,eco:b0972,hyaA,hydrogenase 1 small subunit,372,1.12.99.6,R,35,62,20,65,44,58,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b2997,eco:b2997,hybO,hydrogenase 2 small subunit,372,1.12.99.6,R,35,62,20,65,44,58,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,
+b2515,eco:b2515,ispG,(E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase (flavodoxin),372,1.17.7.1;1.17.7.3,R,35,80,20,65,51,58,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b0385,eco:b0385,dgcC,diguanylate cyclase DgcC,371,2.7.7.65,R,35,62,20,65,45,57,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b1640,eco:b1640,anmK,anhydro-N-acetylmuramic acid kinase,369,2.7.1.170,R,35,70,20,65,52,57,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b0242,eco:b0242,proB,glutamate 5-kinase,367,2.7.2.11,R,35,70,20,65,49,57,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b0381,eco:b0381,ddlA,D-alanine--D-alanine ligase A,364,6.3.2.4,R,35,70,20,65,47,56,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b2905,eco:b2905,gcvT,aminomethyltransferase,364,2.1.2.10,R,35,70,20,65,45,56,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b0087,eco:b0087,mraY,phospho-N-acetylmuramoyl-pentapeptide-transferase,360,2.7.8.13,R,35,70,20,65,50,56,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b1991,eco:b1991,cobT,nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase,359,2.4.2.21,R,35,70,20,65,52,56,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2022,eco:b2022,hisB,imidazoleglycerol-phosphate dehydratase/histidinol-phosphatase,355,3.1.3.15;4.2.1.19,R,35,80,20,65,50,55,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b0090,eco:b0090,murG,N-acetylglucosaminyl transferase,355,2.4.1.227,R,35,70,20,65,44,55,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b0522,eco:b0522,purK,5-(carboxyamino)imidazole ribonucleotide synthase,355,6.3.4.18,R,35,70,20,65,44,55,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,RNA 结合与加工,rna;enzyme
+b3997,eco:b3997,hemE,uroporphyrinogen decarboxylase,354,4.1.1.37,N,35,70,20,65,48,55,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2961,eco:b2961,mutY,adenine DNA glycosylase,350,3.2.2.31,N,35,62,20,65,44,55,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b0517,eco:b0517,allD,ureidoglycolate dehydrogenase,349,1.1.1.350,N,35,70,20,65,51,55,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2957,eco:b2957,ansB,L-asparaginase 2,348,3.5.1.1,N,35,62,20,65,46,54,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b1062,eco:b1062,pyrC,dihydroorotase,348,3.5.2.3,N,35,62,20,65,44,54,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b3620,eco:b3620,waaF,ADP-heptose--LPS heptosyltransferase 2,348,2.4.99.24,N,35,70,20,65,52,54,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2091,eco:b2091,gatD,galactitol-1-phosphate 5-dehydrogenase,346,1.1.1.251,N,35,70,20,65,47,54,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,enzyme
+b1747,eco:b1747,astA,arginine N-succinyltransferase,344,2.3.1.109,N,35,70,20,65,48,54,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3632,eco:b3632,waaQ,lipopolysaccharide core heptosyltransferase 3,344,2.4.99.25,N,35,70,20,65,46,54,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b1107,eco:b1107,nagZ,beta-N-acetylglucosaminidase,341,3.2.1.52,N,35,62,20,65,44,53,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,
+b3616,eco:b3616,tdh,threonine dehydrogenase,341,1.1.1.103,N,35,70,20,65,45,53,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,enzyme
+b1767,eco:b1767,ansA,L-asparaginase 1,338,3.5.1.1,N,35,62,20,65,47,53,66,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,代谢催化,
+b0945,eco:b0945,pyrD,"dihydroorotate dehydrogenase, type 2",336,1.3.5.2,N,35,70,20,65,44,52,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b0870,eco:b0870,ltaE,low-specificity L-threonine aldolase,333,4.1.2.48,N,35,62,20,65,50,52,66,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,代谢催化,
+b0767,eco:b0767,pgl,6-phosphogluconolactonase,331,3.1.1.31,N,35,62,20,65,52,51,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b1380,eco:b1380,ldhA,D-lactate dehydrogenase,329,1.1.1.28,N,35,70,20,65,47,51,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b0781,eco:b0781,moaA,"GTP 3',8'-cyclase",329,4.1.99.22,N,35,62,20,65,45,51,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,
+b0915,eco:b0915,lpxK,tetraacyldisaccharide 4'-kinase,328,2.7.1.130,N,35,70,20,65,50,50,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2282,eco:b2282,nuoH,NADH:quinone oxidoreductase subunit H,325,7.1.1.2,N,35,70,20,65,46,50,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b3187,eco:b3187,ispB,all-trans-octaprenyl-diphosphate synthase,323,2.5.1.90,N,35,70,20,65,48,49,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b1855,eco:b1855,lpxM,Lipid A biosynthesis myristoyltransferase,323,2.3.1.243,N,35,70,20,65,48,49,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b0475,eco:b0475,hemH,ferrochelatase,320,4.98.1.1;4.99.1.9,N,35,72,20,65,45,49,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,
+b3621,eco:b3621,waaC,ADP-heptose:LPS heptosyltransferase 1,319,2.4.99.23,N,35,70,20,65,47,49,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b0285,eco:b0285,paoB,"aldehyde dehydrogenase, FAD-binding subunit",318,1.17.1.4,N,35,70,20,65,50,48,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b1091,eco:b1091,fabH,3-oxoacyl-[acyl carrier protein] synthase 3,317,2.3.1.180,N,35,70,20,65,52,48,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b0351,eco:b0351,mhpF,acetaldehyde dehydrogenase (acetylating) MhpF,316,1.2.1.10,N,35,70,20,65,44,48,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b0432,eco:b0432,cyoA,cytochrome bo3 subunit 2,315,7.1.1.3,N,35,62,20,65,44,47,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,
+b3805,eco:b3805,hemC,hydroxymethylbilane synthase,313,2.5.1.61,N,35,70,20,65,45,47,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2166,eco:b2166,psuK,putative pseudouridine kinase,313,2.7.1.83,N,35,70,20,65,50,47,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b2162,eco:b2162,rihB,pyrimidine-specific ribonucleoside hydrolase RihB,313,3.2.2.8,N,35,70,20,65,52,47,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b2165,eco:b2165,psuG,pseudouridine-5'-phosphate glycosidase,312,4.2.1.70,N,35,62,20,65,46,47,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b0261,eco:b0261,mmuM,homocysteine S-methyltransferase,310,2.1.1.10,N,35,70,20,65,44,47,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b1092,eco:b1092,fabD,[acyl-carrier-protein] S-malonyltransferase,309,2.3.1.39,N,35,70,20,65,47,46,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,enzyme
+b3526,eco:b3526,kdgK,2-dehydro-3-deoxygluconokinase,309,2.7.1.45,N,35,70,20,65,45,46,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b3752,eco:b3752,rbsK,ribokinase,309,2.7.1.15,N,35,70,20,65,49,46,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b0092,eco:b0092,ddlB,D-alanine--D-alanine ligase B,306,6.3.2.4,N,35,70,20,65,52,46,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b2937,eco:b2937,speB,agmatinase,306,3.5.3.11,N,35,62,20,65,47,46,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,
+b2421,eco:b2421,cysM,cysteine synthase B,303,2.5.1.144,N,35,70,20,65,44,45,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b3560,eco:b3560,glyQ,glycine--tRNA ligase subunit alpha,303,6.1.1.14,N,35,70,20,65,46,45,66,eco00970 氨酰-tRNA 生物合成,eco00970 氨酰-tRNA 生物合成,RNA 结合与加工,rna;enzyme
+b0616,eco:b0616,citE,citrate lyase beta subunit,302,4.1.3.34,N,35,70,20,65,51,45,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2752,eco:b2752,cysD,sulfate adenylyltransferase subunit 2,302,2.7.7.4,N,35,70,20,65,45,45,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2436,eco:b2436,hemF,coproporphyrinogen III oxidase,299,1.3.3.3,N,35,70,20,65,50,44,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b0421,eco:b0421,ispA,geranyl diphosphate/farnesyl diphosphate synthase,299,2.5.1.1;2.5.1.10,N,35,80,20,65,45,44,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b0521,eco:b0521,ybcF,putative carbamate kinase,297,2.7.2.2,N,35,70,20,65,49,44,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b1780,eco:b1780,yeaD,putative aldose 1-epimerase YeaD,294,5.1.3.15,N,35,62,20,65,45,43,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,
+b2867,eco:b2867,xdhB,putative xanthine dehydrogenase FAD-binding subunit XdhB,292,1.17.1.4,N,35,70,20,65,46,43,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b3222,eco:b3222,nanK,N-acetylmannosamine kinase,291,2.7.1.60,N,35,70,20,65,44,43,66,eco00520 氨基糖与核苷酸糖代谢,eco00520 氨基糖与核苷酸糖代谢,代谢催化,enzyme
+b1692,eco:b1692,ydiB,quinate/shikimate dehydrogenase,288,1.1.1.282,N,35,70,20,65,44,43,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b3137,eco:b3137,kbaY,"tagatose-1,6-bisphosphate aldolase 1",286,4.1.2.40,N,35,62,20,65,46,43,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b2096,eco:b2096,gatY,"tagatose-1,6-bisphosphate aldolase 2",284,4.1.2.40,N,35,62,20,65,49,42,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b1967,eco:b1967,hchA,protein/nucleic acid deglycase 1,283,3.5.1.124;4.2.1.130,N,35,72,20,65,46,42,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,
+b3177,eco:b3177,folP,dihydropteroate synthase,282,2.5.1.15,N,35,70,20,65,44,42,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2521,eco:b2521,sseA,3-mercaptopyruvate sulfurtransferase,281,2.8.1.1;2.8.1.2,N,35,80,20,65,48,42,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b3387,eco:b3387,dam,DNA adenine methyltransferase,278,2.1.1.72,N,35,70,20,65,47,42,66,eco03430 错配修复,eco03430 错配修复,代谢催化,enzyme
+b2407,eco:b2407,xapA,xanthosine phosphorylase,277,2.4.2.1,N,35,62,20,65,51,42,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b3032,eco:b3032,cpdA,cAMP phosphodiesterase,275,3.1.4.53,N,35,62,20,65,49,41,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b0166,eco:b0166,dapD,tetrahydrodipicolinate succinylase,274,2.3.1.117,N,35,62,20,65,51,41,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,
+b3057,eco:b3057,bacA,undecaprenyl pyrophosphate phosphatase,273,3.6.1.27,N,35,70,20,65,50,41,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b3607,eco:b3607,cysE,serine acetyltransferase,273,2.3.1.30,N,35,70,20,65,45,41,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b0031,eco:b0031,dapB,4-hydroxy-tetrahydrodipicolinate reductase,273,1.17.1.8,N,35,70,20,65,51,41,66,eco00300 赖氨酸生物合成,eco00300 赖氨酸生物合成,代谢催化,enzyme
+b3281,eco:b3281,aroE,shikimate dehydrogenase,272,1.1.1.25,N,35,70,20,65,46,41,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0520,eco:b0520,ylbF,DUF2877 domain-containing protein YlbF,271,2.1.3.5,N,35,62,20,65,45,41,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,
+b3635,eco:b3635,mutM,DNA-formamidopyrimidine glycosylase,269,3.2.2.23;4.2.99.18,N,35,72,20,65,49,41,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b1096,eco:b1096,pabC,aminodeoxychorismate lyase,269,4.1.3.38,N,35,70,20,65,45,41,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b0386,eco:b0386,proC,pyrroline-5-carboxylate reductase,269,1.5.1.2,N,35,70,20,65,49,41,66,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,代谢催化,enzyme
+b3630,eco:b3630,waaP,lipopolysaccharide core heptose (I) kinase,265,2.7.1.235,N,35,70,20,65,47,40,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2827,eco:b2827,thyA,thymidylate synthase,264,2.1.1.45,N,35,70,20,65,48,40,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b0181,eco:b0181,lpxA,acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase,262,2.3.1.129,N,35,70,20,65,48,39,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b0515,eco:b0515,allE,(S)-ureidoglycine aminohydrolase,261,3.5.3.26,N,35,70,20,65,52,39,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b4381,eco:b4381,deoC,deoxyribose-phosphate aldolase,259,4.1.2.4,N,35,62,20,65,45,39,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b2025,eco:b2025,hisF,imidazole glycerol phosphate synthase subunit HisF,258,4.3.2.10,N,35,70,20,65,44,39,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b3525,eco:b3525,pdeH,c-di-GMP phosphodiesterase PdeH,255,3.1.4.52,N,35,62,20,65,50,38,66,eco02026 生物膜形成,eco02026 生物膜形成,代谢催化,
+b3831,eco:b3831,udp,uridine phosphorylase,253,2.4.2.3,N,35,62,20,65,50,38,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b0212,eco:b0212,gloB,hydroxyacylglutathione hydrolase GloB,251,3.1.2.6,N,35,70,20,65,46,37,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b1992,eco:b1992,cobS,cobalamin 5'-phosphate synthase,247,2.7.8.26,N,35,70,20,65,47,37,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b1281,eco:b1281,pyrF,orotidine-5'-phosphate decarboxylase,245,4.1.1.23,N,35,70,20,65,47,37,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b3201,eco:b3201,lptB,lipopolysaccharide transport system ATP binding protein LptB,241,7.5.2.5,N,35,62,20,65,50,36,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,代谢催化,
+b0171,eco:b0171,pyrH,UMP kinase,241,2.7.4.22,N,35,70,20,65,44,36,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b1606,eco:b1606,folM,dihydromonapterin reductase,240,1.5.1.3;1.5.1.50,N,35,80,20,65,51,35,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2476,eco:b2476,purC,phosphoribosylaminoimidazole-succinocarboxamide synthase,237,6.3.2.6,N,35,70,20,65,48,35,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2747,eco:b2747,ispD,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase,236,2.7.7.60,N,35,70,20,65,52,34,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b1011,eco:b1011,rutB,ureidoacrylate amidohydrolase,230,3.5.1.110,N,35,70,20,65,47,33,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b2580,eco:b2580,ung,uracil-DNA glycosylase,229,3.2.2.27,N,35,62,20,65,50,33,66,eco03410 碱基切除修复,eco03410 碱基切除修复,代谢催化,
+b0910,eco:b0910,cmk,cytidylate kinase,227,2.7.4.25,N,35,70,20,65,48,33,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b1465,eco:b1465,narV,nitrate reductase Z subunit gamma,226,1.7.5.1,N,35,70,20,65,45,33,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b3335,eco:b3335,gspO,Type II secretion system prepilin peptidase,225,3.4.23.43,N,35,70,20,65,46,33,66,eco03070 细菌分泌系统,eco03070 细菌分泌系统,代谢催化,enzyme
+b1227,eco:b1227,narI,nitrate reductase A subunit gamma,225,1.7.5.1,N,35,70,20,65,47,33,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b3386,eco:b3386,rpe,ribulose-phosphate 3-epimerase,225,5.1.3.1,N,35,62,20,65,52,33,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b2777,eco:b2777,queE,putative 7-carboxy-7-deazaguanine synthase QueE,223,4.3.99.3,N,35,70,20,65,46,32,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2221,eco:b2221,atoD,acetyl-CoA:acetoacetyl-CoA transferase subunit alpha,220,2.8.3.8;2.8.3.9,N,35,80,20,65,45,32,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2287,eco:b2287,nuoB,NADH:quinone oxidoreductase subunit B,220,7.1.1.2,N,35,70,20,65,48,32,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b1180,eco:b1180,ycgM,putative isomerase/hydrolase,219,5.3.2.2,N,35,70,20,65,48,31,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2222,eco:b2222,atoA,acetyl-CoA:acetoacetyl-CoA transferase subunit beta,216,2.8.3.8;2.8.3.9,N,35,80,20,65,49,31,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b0927,eco:b0927,gloC,hydroxyacylglutathione hydrolase GloC,215,3.1.2.6,N,35,70,20,65,44,31,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b1850,eco:b1850,eda,KHG/KDPG aldolase,213,4.1.2.14;4.1.3.42,N,35,72,20,65,46,31,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,
+b3642,eco:b3642,pyrE,orotate phosphoribosyltransferase,213,2.4.2.10,N,35,70,20,65,50,31,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b2066,eco:b2066,udk,uridine/cytidine kinase,213,2.7.1.48,N,35,70,20,65,46,31,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b2500,eco:b2500,purN,phosphoribosylglycinamide formyltransferase 1,212,2.1.2.2,N,35,70,20,65,45,30,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b2201,eco:b2201,ccmA,cytochrome c maturation protein A,207,7.6.2.5,N,35,62,20,65,46,30,66,eco02010 ABC 转运系统,eco02010 ABC 转运系统,代谢催化,
+b4477,eco:b4477,dgoA,2-dehydro-3-deoxy-6-phosphogalactonate aldolase,205,4.1.2.21,N,35,62,20,65,51,30,66,eco00052 半乳糖代谢,eco00052 半乳糖代谢,代谢催化,
+b2026,eco:b2026,hisI,putative bifunctional phosphoribosyl-AMP cyclohydrolase/phosphoribosyl-ATP pyrophosphatase,203,3.5.4.19;3.6.1.31,N,35,80,20,65,48,29,66,eco00340 组氨酸代谢,eco00340 组氨酸代谢,代谢催化,enzyme
+b2750,eco:b2750,cysC,adenylyl-sulfate kinase,201,2.7.1.25,N,35,70,20,65,46,29,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0071,eco:b0071,leuD,3-isopropylmalate dehydratase subunit LeuD,201,4.2.1.33;4.2.1.35,N,35,72,20,65,49,29,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,
+b3885,eco:b3885,yihX,alpha-D-glucose-1-phosphate phosphatase YihX,199,3.1.3.10,N,35,70,20,65,50,29,66,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生,代谢催化,enzyme
+b0841,eco:b0841,ybjG,undecaprenyl pyrophosphate phosphatase,198,3.6.1.27,N,35,70,20,65,51,29,66,eco00550 肽聚糖生物合成,eco00550 肽聚糖生物合成,代谢催化,enzyme
+b1270,eco:b1270,btuR,cobinamide/cobalamin adenosyltransferase,196,2.5.1.17,N,35,70,20,65,48,29,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b3857,eco:b3857,mobA,molybdenum cofactor guanylyltransferase,194,2.7.7.77,N,35,70,20,65,46,28,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2065,eco:b2065,dcd,dCTP deaminase,193,3.5.4.13,N,35,62,20,65,51,28,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,
+b2877,eco:b2877,mocA,molybdenum cofactor cytidylyltransferase,192,2.7.7.76,N,35,70,20,65,50,28,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2311,eco:b2311,ubiX,flavin prenyltransferase,189,2.5.1.129,N,35,70,20,65,45,28,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b3360,eco:b3360,pabA,aminodeoxychorismate synthase subunit 2,187,2.6.1.85,N,35,70,20,65,47,28,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b0622,eco:b0622,pagP,Lipid A palmitoyltransferase,186,2.3.1.251,N,35,70,20,65,48,28,66,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,代谢催化,enzyme
+b2280,eco:b2280,nuoJ,NADH:quinone oxidoreductase subunit J,184,7.1.1.2,N,35,70,20,65,47,27,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b3850,eco:b3850,hemG,protoporphyrinogen oxidase,181,1.3.5.3,N,35,70,20,65,45,27,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,enzyme
+b2281,eco:b2281,nuoI,NADH:quinone oxidoreductase subunit I,180,7.1.1.2,N,35,70,20,65,51,27,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b0125,eco:b0125,hpt,hypoxanthine phosphoribosyltransferase,178,2.4.2.8,N,35,70,20,65,49,27,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b4226,eco:b4226,ppa,inorganic pyrophosphatase,176,3.6.1.1,N,35,70,20,65,46,26,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b3437,eco:b3437,gntK,"D-gluconate kinase, thermostable",175,2.7.1.12,N,35,70,20,65,49,26,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b3390,eco:b3390,aroK,shikimate kinase 1,173,2.7.1.71,N,35,70,20,65,50,26,66,eco00400 芳香族氨基酸生物合成,eco00400 芳香族氨基酸生物合成,代谢催化,enzyme
+b0782,eco:b0782,moaB,protein MoaB,170,2.7.7.75,N,35,62,20,65,49,26,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,
+b2285,eco:b2285,nuoE,NADH:quinone oxidoreductase subunit E,166,7.1.1.2,N,35,70,20,65,49,25,66,eco00190 氧化磷酸化,eco00190 氧化磷酸化,代谢催化,enzyme
+b1832,eco:b1832,msrC,free methionine-(R)-sulfoxide reductase,165,1.8.4.14,N,35,70,20,65,46,25,66,eco00270 半胱氨酸和甲硫氨酸代谢,eco00270 半胱氨酸和甲硫氨酸代谢,代谢催化,enzyme
+b0505,eco:b0505,allA,ureidoglycolate lyase,160,4.3.2.3,N,35,70,20,65,48,24,66,eco00230 嘌呤代谢,eco00230 嘌呤代谢,代谢催化,enzyme
+b0142,eco:b0142,folK,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase,159,2.7.6.3,N,35,70,20,65,45,24,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b2746,eco:b2746,ispF,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",159,4.6.1.12,N,35,70,20,65,48,24,66,eco00900 萜类骨架生物合成,eco00900 萜类骨架生物合成,代谢催化,enzyme
+b3336,eco:b3336,bfr,bacterioferritin,158,1.16.3.1,N,35,62,20,65,50,24,66,eco00860 卟啉代谢,eco00860 卟啉代谢,代谢催化,
+b3640,eco:b3640,dut,dUTP diphosphatase,152,3.6.1.23,N,35,70,20,65,51,23,66,eco00240 嘧啶代谢,eco00240 嘧啶代谢,代谢催化,enzyme
+b0180,eco:b0180,fabZ,3-hydroxy-acyl-[acyl-carrier-protein] dehydratase,151,4.2.1.59,N,35,62,20,65,44,23,66,eco00061 脂肪酸生物合成,eco00061 脂肪酸生物合成,代谢催化,
+b0785,eco:b0785,moaE,molybdopterin synthase catalytic subunit,150,2.8.1.12,N,35,70,20,65,52,23,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b1865,eco:b1865,nudB,dihydroneopterin triphosphate diphosphatase,150,3.6.1.67,N,35,70,20,65,52,23,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b4090,eco:b4090,rpiB,allose-6-phosphate isomerase/ribose-5-phosphate isomerase B,149,5.3.1.6,N,35,70,20,65,51,23,66,eco00030 戊糖磷酸途径,eco00030 戊糖磷酸途径,代谢催化,enzyme
+b0982,eco:b0982,etp,phosphotyrosine-protein phosphatase Etp,148,3.1.3.48,N,35,70,20,65,48,23,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b2061,eco:b2061,wzb,protein-tyrosine phosphatase,147,3.1.3.48,N,35,70,20,65,44,23,66,eco02020 双组分信号系统,eco02020 双组分信号系统,代谢催化,enzyme
+b1651,eco:b1651,gloA,lactoylglutathione lyase,135,4.4.1.5,N,35,70,20,65,51,21,66,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,代谢催化,enzyme
+b2765,eco:b2765,queD,"6-carboxy-5,6,7,8-tetrahydropterin synthase",121,4.1.2.50;4.2.3.12,N,35,80,20,65,52,20,66,eco00790 叶酸生物合成,eco00790 叶酸生物合成,代谢催化,enzyme
+b3670,eco:b3670,ilvN,acetohydroxy acid synthase I subunit IlvN,96,2.2.1.6,N,35,70,20,65,45,18,66,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,eco00290 缬氨酸、亮氨酸和异亮氨酸生物合成,代谢催化,enzyme
+b0422,eco:b0422,xseB,exodeoxyribonuclease VII subunit XseB,80,3.1.11.6,N,35,62,20,65,49,17,66,eco03430 错配修复,eco03430 错配修复,RNA 结合与加工,rna
+b4152,eco:b4152,frdC,fumarate reductase membrane protein FrdC,131,,N,35,33,26,85,61,31,60,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化;eco00620 丙酮酸代谢;eco02020 双组分信号系统,膜与细胞结构,enzyme;membrane
+b1881,eco:b1881,cheZ,chemotaxis protein CheZ,214,,N,35,18,50,65,48,31,60,eco02030 细菌趋化性,eco02030 细菌趋化性,信号感知与转导,sensor
+b4002,eco:b4002,zraP,signaling pathway modulator ZraP,141,,N,35,18,50,65,54,22,60,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,sensor
+b0196,eco:b0196,rcsF,sensor lipoprotein RcsF,134,,N,35,18,50,65,49,31,60,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,sensor;membrane
+b1500,eco:b1500,safA,two-component system connector SafA,65,,N,35,18,50,65,54,17,60,eco02020 双组分信号系统,eco02020 双组分信号系统,信号感知与转导,sensor
+b2715,eco:b2715,ascF,beta-glucoside specific PTS enzyme IIBC component,485,,N,35,28,34,77,42,71,58,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3456,eco:b3456,livM,branched chain amino acid/phenylalanine ABC transporter membrane subunit LivM,425,,N,35,20,34,77,36,74,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport;membrane
+b3460,eco:b3460,livJ,branched chain amino acid/phenylalanine ABC transporter periplasmic binding protein,367,,N,35,20,34,77,43,57,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b1246,eco:b1246,oppD,murein tripeptide ABC transporter/oligopeptide ABC transporter ATP binding subunit OppD,337,,N,35,20,34,77,43,52,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b1247,eco:b1247,oppF,murein tripeptide ABC transporter/oligopeptide ABC transporter ATP binding subunit OppF,334,,N,35,20,34,77,38,52,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b2150,eco:b2150,mglB,D-galactose/methyl-galactoside ABC transporter periplasmic binding protein,332,,N,35,20,34,77,41,52,58,eco02030 细菌趋化性,eco02010 ABC 转运系统;eco02030 细菌趋化性,膜运输,transport
+b3457,eco:b3457,livH,branched chain amino acid/phenylalanine ABC transporter membrane subunit LivH,308,,N,35,20,34,77,40,56,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport;membrane
+b0655,eco:b0655,gltI,glutamate/aspartate ABC transporter periplasmic binding protein,302,,N,35,20,34,77,37,45,58,eco02020 双组分信号系统,eco02010 ABC 转运系统;eco02020 双组分信号系统,膜运输,transport
+b1245,eco:b1245,oppC,murein tripeptide ABC transporter/oligopeptide ABC transporter inner membrane subunit OppC,302,,N,35,20,34,77,39,55,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport;membrane
+b3751,eco:b3751,rbsB,ribose ABC transporter periplasmic binding protein,296,,N,35,20,34,77,37,44,58,eco02030 细菌趋化性,eco02010 ABC 转运系统;eco02030 细菌趋化性,膜运输,transport
+b1920,eco:b1920,tcyJ,cystine ABC transporter periplasmic binding protein,266,,N,35,20,34,77,39,40,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02040 鞭毛组装,膜运输,transport
+b3455,eco:b3455,livG,branched chain amino acid/phenylalanine ABC transporter ATP binding subunit LivG,255,,N,35,20,34,77,41,38,58,eco02010 ABC 转运系统,eco02010 ABC 转运系统;eco02024 群体感应,膜运输,transport
+b4151,eco:b4151,frdD,fumarate reductase membrane protein FrdD,119,,N,34,33,26,85,66,30,60,eco00020 三羧酸循环,eco00020 三羧酸循环;eco00190 氧化磷酸化;eco00620 丙酮酸代谢;eco02020 双组分信号系统,膜与细胞结构,enzyme;membrane
+b3868,eco:b3868,glnG,DNA-binding transcriptional dual regulator NtrC,469,,N,34,18,55,65,49,69,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2808,eco:b2808,gcvA,DNA-binding transcriptional dual regulator GcvA,305,,N,34,18,55,65,48,45,60,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b0564,eco:b0564,appY,DNA-binding transcriptional activator AppY,249,,N,34,18,55,65,54,37,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b1969,eco:b1969,hprR,DNA-binding transcriptional dual regulator HprR,223,,N,34,18,55,65,49,32,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b4113,eco:b4113,basR,DNA-binding transcriptional dual regulator BasR,222,,N,34,18,55,65,48,32,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2369,eco:b2369,evgA,DNA-binding transcriptional activator EvgA,204,,N,34,18,55,65,56,29,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b3669,eco:b3669,uhpA,DNA-binding transcriptional activator UhpA,196,,N,34,18,55,65,54,29,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2479,eco:b2479,gcvR,putative transcriptional regulator GcvR,190,,N,34,18,55,65,55,28,60,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b4293,eco:b4293,fecI,RNA polymerase sigma factor FecI,173,,N,34,18,55,65,48,26,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2553,eco:b2553,glnB,nitrogen regulatory protein PII-1,112,,N,34,18,55,65,54,20,60,eco02020 双组分信号系统,eco02020 双组分信号系统,基因表达调控,regulator
+b2220,eco:b2220,atoC,DNA-binding transcriptional activator/ornithine decarboxylase inhibitor AtoC,461,,N,33,26,55,65,54,68,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;enzyme;regulator
+b4292,eco:b4292,fecR,ferric citrate regulator FecR,317,,N,33,18,55,65,53,48,60,eco02020 双组分信号系统,eco02020 双组分信号系统,基因表达调控,regulator
+b3961,eco:b3961,oxyR,DNA-binding transcriptional dual regulator OxyR,305,,N,33,18,55,65,52,45,60,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b2381,eco:b2381,pyrR,DNA-binding transcriptional activator PyrR,244,,N,33,18,55,65,50,36,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b2127,eco:b2127,mlrA,DNA-binding transcriptional activator MlrA,243,,N,33,18,55,65,51,36,60,eco02026 生物膜形成,eco02026 生物膜形成,RNA 结合与加工,rna;regulator
+b2125,eco:b2125,btsR,DNA-binding transcriptional dual regulator BtsR,239,,N,33,18,55,65,52,35,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b0571,eco:b0571,cusR,DNA-binding transcriptional activator CusR,227,,N,33,18,55,65,55,33,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b0620,eco:b0620,dpiA,DNA-binding transcriptional dual regulator DpiA,226,,N,33,18,55,65,53,33,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b1130,eco:b1130,phoP,DNA-binding transcriptional dual regulator PhoP,223,,N,33,18,55,65,50,32,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b0535,eco:b0535,fimZ,putative LuxR family transcriptional regulator FimZ,210,,N,33,18,55,65,55,30,60,eco02020 双组分信号系统,eco02020 双组分信号系统,RNA 结合与加工,rna;regulator
+b4046,eco:b4046,zur,DNA-binding transcriptional repressor Zur,171,,N,33,18,55,65,50,26,60,eco02024 群体感应,eco02024 群体感应,RNA 结合与加工,rna;regulator
+b2892,eco:b2892,recJ,ssDNA-specific exonuclease RecJ,577,,N,32,23,24,81,39,77,60,eco03440 同源重组,eco03410 碱基切除修复;eco03430 错配修复;eco03440 同源重组,辅助与连接,
+b3705,eco:b3705,yidC,membrane protein insertase YidC,548,,N,32,23,24,81,42,85,60,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,膜与细胞结构,membrane
+b3175,eco:b3175,secG,Sec translocon subunit SecG,110,,N,32,23,24,81,37,19,60,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b0407,eco:b0407,yajC,Sec translocon accessory complex subunit YajC,110,,N,32,23,24,81,44,19,60,eco02024 群体感应,eco02024 群体感应;eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b0584,eco:b0584,fepA,ferric enterobactin outer membrane transporter,746,,N,32,18,32,65,29,92,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b4354,eco:b4354,btsT,pyruvate:H(+) symporter,716,,N,32,18,32,65,25,81,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b0153,eco:b0153,fhuB,iron(III) hydroxamate ABC transporter membrane subunit,660,,N,32,18,32,65,24,90,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0879,eco:b0879,macB,ABC-type tripartite efflux pump ATP binding/membrane subunit,648,,N,32,18,32,65,30,89,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0829,eco:b0829,gsiA,glutathione ABC transporter ATP binding subunit GsiA,623,,N,32,18,32,65,28,79,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0449,eco:b0449,mdlB,ABC transporter family protein MdlB,593,,N,32,18,32,65,29,78,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0448,eco:b0448,mdlA,ABC transporter family protein MdlA,590,,N,32,18,32,65,25,78,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4033,eco:b4033,malF,maltose ABC transporter membrane subunit MalF,514,,N,32,18,32,65,28,83,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4193,eco:b4193,ulaA,L-ascorbate specific PTS enzyme IIC component,465,,N,32,26,32,65,29,68,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b4123,eco:b4123,dcuB,anaerobic C4-dicarboxylate transporter DcuB,446,,N,32,18,32,65,28,66,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b2223,eco:b2223,atoE,short chain fatty acid transporter,440,,N,32,18,32,65,24,65,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b3453,eco:b3453,ugpB,sn-glycerol 3-phosphate ABC transporter periplasmic binding protein,438,,N,32,18,32,65,30,65,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3528,eco:b3528,dctA,C4 dicarboxylate/orotate:H(+) symporter,428,,N,32,18,32,65,24,64,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b3578,eco:b3578,yiaN,"2,3-diketo-L-gulonate:Na(+) symporter - membrane subunit",425,,N,32,18,32,65,26,74,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b2074,eco:b2074,mdtA,multidrug efflux pump membrane fusion protein MdtA,415,,N,32,18,32,65,31,72,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b3568,eco:b3568,xylH,xylose ABC transporter membrane subunit,393,,N,32,18,32,65,31,70,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3269,eco:b3269,yhdX,putative ABC transporter membrane subunit YhdX,393,,N,32,18,32,65,32,70,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2368,eco:b2368,emrK,tripartite efflux pump membrane fusion protein EmrK,387,,N,32,18,32,65,28,70,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b0854,eco:b0854,potF,putrescine ABC transporter periplasmic binding protein,370,,N,32,18,32,65,29,57,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2178,eco:b2178,yejB,putative oligopeptide ABC transporter membrane subunit YejB,364,,N,32,18,32,65,24,66,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2678,eco:b2678,proW,glycine betaine ABC transporter membrane subunit ProW,354,,N,32,18,32,65,26,65,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1123,eco:b1123,potD,spermidine preferential ABC transporter periplasmic binding protein,348,,N,32,18,32,65,25,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0199,eco:b0199,metN,L-methionine/D-methionine ABC transporter ATP binding subunit,343,,N,32,18,32,65,28,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2179,eco:b2179,yejE,putative oligopeptide ABC transporter membrane subunit YejE,341,,N,32,18,32,65,28,63,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3543,eco:b3543,dppB,dipeptide ABC transporter membrane subunit DppB,339,,N,32,18,32,65,30,63,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2148,eco:b2148,mglC,D-galactose/methyl-galactoside ABC transporter membrane subunit,336,,N,32,18,32,65,30,62,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4289,eco:b4289,fecC,ferric citrate ABC transporter membrane subunit FecC,332,,N,32,18,32,65,26,62,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0589,eco:b0589,fepG,ferric enterobactin ABC transporter membrane subunit FepG,330,,N,32,18,32,65,31,61,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2679,eco:b2679,proX,glycine betaine ABC transporter periplasmic binding protein ProX,330,,N,32,18,32,65,30,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1484,eco:b1484,ddpD,"putative D,D-dipeptide ABC transporter ATP-binding subunit DdpD",328,,N,32,18,32,65,29,50,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport
+b3579,eco:b3579,yiaO,"2,3-diketo-L-gulonate:Na(+) symporter - periplasmic binding protein",328,,N,32,18,32,65,30,50,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b0068,eco:b0068,thiB,thiamine ABC transporter periplasmic binding protein,327,,N,32,18,32,65,26,50,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2548,eco:b2548,yphF,putative ABC transporter periplasmic binding protein YphF,327,,N,32,18,32,65,28,50,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1293,eco:b1293,sapB,putrescine ABC exporter membrane subunit SapB,321,,N,32,18,32,65,30,59,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4288,eco:b4288,fecD,ferric citrate ABC transporter membrane subunit FecD,318,,N,32,18,32,65,31,58,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4088,eco:b4088,alsB,D-allose ABC transporter periplasmic binding protein,311,,N,32,18,32,65,32,47,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1483,eco:b1483,ddpF,"putative D,D-dipeptide ABC transporter ATP-binding subunit DdpF",308,,N,32,18,32,65,25,46,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport
+b2423,eco:b2423,cysW,sulfate/thiosulfate ABC transporter inner membrane subunit CysW,291,,N,32,18,32,65,32,53,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2424,eco:b2424,cysU,sulfate/thiosulfate ABC transporter inner membrane subunit CysU,277,,N,32,18,32,65,27,52,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3478,eco:b3478,nikC,Ni(2(+)) ABC transporter membrane subunit NikC,277,,N,32,18,32,65,31,52,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0158,eco:b0158,btuF,vitamin B12 ABC transporter periplasmic binding protein,266,,N,32,18,32,65,26,40,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1124,eco:b1124,potC,spermidine preferential ABC transporter membrane subunit PotC,264,,N,32,18,32,65,29,50,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1443,eco:b1443,ydcV,putative ABC transporter membrane subunit YdcV,264,,N,32,18,32,65,27,50,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport;membrane
+b0934,eco:b0934,ssuC,aliphatic sulfonate ABC transporter membrane subunit,263,,N,32,18,32,65,25,49,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1859,eco:b1859,znuB,Zn(2(+)) ABC transporter membrane subunit,261,,N,32,18,32,65,26,49,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2309,eco:b2309,hisJ,histidine ABC transporter periplasmic binding protein,260,,N,32,18,32,65,26,39,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0763,eco:b0763,modA,molybdate ABC transporter periplasmic binding protein,257,,N,32,18,32,65,25,38,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0863,eco:b0863,artI,putative ABC transporter periplasmic binding protein ArtI,243,,N,32,18,32,65,29,36,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2128,eco:b2128,yehW,glycine betaine ABC transporter membrane subunit YehW,243,,N,32,18,32,65,31,46,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0764,eco:b0764,modB,molybdate ABC transporter membrane subunit,229,,N,32,18,32,65,29,43,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2308,eco:b2308,hisQ,"lysine/arginine/ornithine ABC transporter/histidine ABC transporter, membrane subunit HisQ",228,,N,32,18,32,65,31,43,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1918,eco:b1918,tcyL,cystine ABC transporter membrane subunit,222,,N,32,18,32,65,28,42,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0198,eco:b0198,metI,L-methionine/D-methionine ABC transporter membrane subunit,217,,N,32,18,32,65,24,41,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0575,eco:b0575,cusA,copper/silver export system RND permease,1047,,N,31,18,32,65,29,85,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b2075,eco:b2075,mdtB,multidrug efflux pump RND permease subunit MdtB,1040,,N,31,18,32,65,26,85,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b2000,eco:b2000,flu,self recognizing antigen 43 (Ag43) autotransporter,1039,,N,31,18,32,65,32,85,52,eco02026 生物膜形成,eco02026 生物膜形成,膜运输,transport
+b2076,eco:b2076,mdtC,multidrug efflux pump RND permease subunit MdtC,1025,,N,31,18,32,65,30,85,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b3722,eco:b3722,bglF,beta-glucoside specific PTS enzyme II/BglG kinase/BglG phosphatase,625,,N,31,26,32,65,26,79,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b2177,eco:b2177,yejA,putative oligopeptide ABC transporter periplasmic binding protein YejA,604,,N,31,18,32,65,29,78,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0887,eco:b0887,cydD,glutathione/L-cysteine ABC exporter subunit CydD,588,,N,31,18,32,65,26,77,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0886,eco:b0886,cydC,glutathione/L-cysteine ABC exporter subunit CydC,573,,N,31,18,32,65,31,77,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1496,eco:b1496,yddA,ABC transporter family protein YddA,561,,N,31,18,32,65,32,76,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2211,eco:b2211,yojI,ABC transporter family protein/microcin J25 efflux protein,547,,N,31,18,32,65,30,75,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0067,eco:b0067,thiP,thiamine ABC transporter membrane subunit,536,,N,31,18,32,65,31,84,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2180,eco:b2180,yejF,putative oligopeptide ABC transporter ATP binding subunit YejF,529,,N,31,18,32,65,32,74,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3476,eco:b3476,nikA,Ni(2(+)) ABC transporter periplasmic binding protein,524,,N,31,18,32,65,32,73,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1487,eco:b1487,ddpA,"putative D,D-dipeptide ABC transporter periplasmic binding protein",516,,N,31,18,32,65,32,73,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport
+b2367,eco:b2367,emrY,tripartite efflux pump membrane subunit EmrY,512,,N,31,18,32,65,24,83,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b0830,eco:b0830,gsiB,glutathione ABC transporter periplasmic binding protein,512,,N,31,18,32,65,32,73,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1492,eco:b1492,gadC,L-glutamate:4-aminobutyrate antiporter,511,,N,31,18,32,65,25,72,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport
+b2547,eco:b2547,yphE,putative ABC transporter ATP-binding protein YphE,503,,N,31,18,32,65,24,72,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0760,eco:b0760,modF,ABC family protein ModF,490,,N,31,18,32,65,31,71,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0612,eco:b0612,citT,citrate:succinate antiporter,487,,N,31,18,32,65,24,71,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b2077,eco:b2077,mdtD,putative multidrug efflux pump MdtD,471,,N,31,18,32,65,25,69,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b3666,eco:b3666,uhpT,hexose-6-phosphate:phosphate antiporter,463,,N,31,18,32,65,27,68,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b0572,eco:b0572,cusC,copper/silver export system outer membrane channel,457,,N,31,18,32,65,26,77,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b1737,eco:b1737,chbC,"N,N'-diacetylchitobiose-specific PTS enzyme IIC component",452,,N,31,26,32,65,24,66,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3547,eco:b3547,yhjX,putative transporter YhjX,402,,N,31,18,32,65,28,61,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport
+b2130,eco:b2130,yehY,glycine betaine ABC transporter membrane subunit YehY,385,,N,31,18,32,65,30,69,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1440,eco:b1440,ydcS,putative ABC transporter periplasmic binding protein/polyhydroxybutyrate synthase,381,,N,31,26,32,65,24,59,52,eco02024 群体感应,eco02024 群体感应,膜运输,enzyme;transport
+b4035,eco:b4035,malK,maltose ABC transporter ATP binding subunit,371,,N,31,18,32,65,27,57,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3270,eco:b3270,yhdY,putative ABC transporter membrane subunit YhdY,367,,N,31,18,32,65,27,67,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4230,eco:b4230,ytfT,galactofuranose ABC transporter putative membrane subunit YtfT,341,,N,31,18,32,65,24,63,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1486,eco:b1486,ddpB,"putative D,D-dipeptide ABC transporter membrane subunit DdpB",340,,N,31,18,32,65,28,63,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport;membrane
+b2425,eco:b2425,cysP,thiosulfate/sulfate ABC transporter periplasmic binding protein CysP,338,,N,31,18,32,65,31,53,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4105,eco:b4105,phnD,phosphonate/phosphate ABC transporter periplasmic binding protein,338,,N,31,18,32,65,28,53,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1441,eco:b1441,ydcT,putative ABC transporter ATP-binding protein YdcT,337,,N,31,18,32,65,28,52,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport
+b3540,eco:b3540,dppF,dipeptide ABC transporter ATP binding subunit DppF,334,,N,31,18,32,65,27,52,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0590,eco:b0590,fepD,ferric enterobactin ABC transporter membrane subunit FebD,334,,N,31,18,32,65,26,62,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2546,eco:b2546,yphD,putative ABC transporter membrane subunit YphD,332,,N,31,18,32,65,29,62,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4231,eco:b4231,yjfF,galactofuranose ABC transporter putative membrane subunit YjtF,331,,N,31,18,32,65,28,61,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1291,eco:b1291,sapD,putrescine ABC exporter ATP binding protein SapD,330,,N,31,18,32,65,31,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3566,eco:b3566,xylF,xylose ABC transporter periplasmic binding protein,330,,N,31,18,32,65,32,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1901,eco:b1901,araF,arabinose ABC transporter periplasmic binding protein,329,,N,31,18,32,65,32,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3917,eco:b3917,sbp,sulfate/thiosulfate ABC transporter periplasmic binding protein Sbp,329,,N,31,18,32,65,32,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4460,eco:b4460,araH,arabinose ABC transporter membrane subunit,328,,N,31,18,32,65,26,60,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3541,eco:b3541,dppD,dipeptide ABC transporter ATP binding subunit DppD,327,,N,31,18,32,65,31,50,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4086,eco:b4086,alsC,D-allose ABC transporter membrane subunit,326,,N,31,18,32,65,24,60,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1711,eco:b1711,btuC,vitamin B12 ABC transporter membrane subunit,326,,N,31,18,32,65,28,60,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3750,eco:b3750,rbsC,ribose ABC transporter membrane subunit,321,,N,31,18,32,65,30,59,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0365,eco:b0365,tauA,taurine ABC transporter periplasmic binding protein,320,,N,31,18,32,65,26,49,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b3727,eco:b3727,pstC,phosphate ABC transporter membrane subunit PstC,319,,N,31,18,32,65,28,59,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0936,eco:b0936,ssuA,aliphatic sulfonate ABC transporter periplasmic binding protein,319,,N,31,18,32,65,24,49,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0592,eco:b0592,fepB,ferric enterobactin ABC transporter periplasmic binding protein,318,,N,31,18,32,65,25,48,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4227,eco:b4227,ytfQ,galactofuranose ABC transporter periplasmic binding protein,318,,N,31,18,32,65,30,48,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0856,eco:b0856,potH,putrescine ABC transporter membrane subunit PotH,317,,N,31,18,32,65,28,58,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3477,eco:b3477,nikB,Ni(2(+)) ABC transporter membrane subunit NikB,314,,N,31,18,32,65,27,57,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1442,eco:b1442,ydcU,putative ABC transporter membrane subunit YdcU,313,,N,31,18,32,65,32,57,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport;membrane
+b1857,eco:b1857,znuA,Zn(2(+)) ABC transporter periplasmic binding protein,310,,N,31,18,32,65,27,47,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0831,eco:b0831,gsiC,glutathione ABC transporter membrane subunit GsiC,306,,N,31,18,32,65,27,56,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2131,eco:b2131,osmF,glycine betaine ABC transporter periplasmic binding protein OsmF,305,,N,31,18,32,65,25,45,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0832,eco:b0832,gsiD,glutathione ABC transporter membrane subunit GsiD,303,,N,31,18,32,65,31,55,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3542,eco:b3542,dppC,dipeptide ABC transporter membrane subunit DppC,300,,N,31,18,32,65,26,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b4290,eco:b4290,fecB,ferric citrate ABC transporter periplasmic binding protein,300,,N,31,18,32,65,30,44,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b1485,eco:b1485,ddpC,"putative D,D-dipeptide ABC transporter membrane subunit DdpC",298,,N,31,18,32,65,24,54,52,eco02024 群体感应,eco02024 群体感应,膜运输,transport;membrane
+b0152,eco:b0152,fhuD,iron(III) hydroxamate ABC transporter periplasmic binding protein,296,,N,31,18,32,65,29,44,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b4032,eco:b4032,malG,maltose ABC transporter membrane subunit MalG,296,,N,31,18,32,65,24,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3726,eco:b3726,pstA,phosphate ABC transporter membrane subunit PstA,296,,N,31,18,32,65,24,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1292,eco:b1292,sapC,putrescine ABC exporter membrane protein SapC,296,,N,31,18,32,65,26,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3452,eco:b3452,ugpA,sn-glycerol 3-phosphate ABC transporter membrane subunit UgpA,295,,N,31,18,32,65,26,54,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0857,eco:b0857,potI,putrescine ABC transporter membrane subunit PotI,281,,N,31,18,32,65,32,52,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b3451,eco:b3451,ugpE,sn-glycerol 3-phosphate ABC transporter membrane subunit UgpE,281,,N,31,18,32,65,31,52,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1125,eco:b1125,potB,spermidine preferential ABC transporter membrane subunit PotB,275,,N,31,18,32,65,24,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0367,eco:b0367,tauC,taurine ABC transporter membrane subunit,275,,N,31,18,32,65,25,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0197,eco:b0197,metQ,L-methionine/D-methionine ABC transporter membrane anchored binding protein,271,,N,31,18,32,65,29,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b1290,eco:b1290,sapF,putrescine ABC exporter ATP binding protein SapF,268,,N,31,18,32,65,27,40,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b2310,eco:b2310,argT,lysine/arginine/ornithine ABC transporter periplasmic binding protein,260,,N,31,18,32,65,30,39,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0811,eco:b0811,glnH,L-glutamine ABC transporter periplasmic binding protein,248,,N,31,18,32,65,28,37,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0860,eco:b0860,artJ,L-arginine ABC transporter periplasmic binding protein,243,,N,31,18,32,65,26,36,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport
+b0862,eco:b0862,artQ,L-arginine ABC transporter membrane subunit ArtQ,238,,N,31,18,32,65,25,45,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2307,eco:b2307,hisM,"lysine/arginine/ornithine ABC transporter/histidine ABC transporter, membrane subunit HisM",238,,N,31,18,32,65,27,45,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0861,eco:b0861,artM,L-arginine ABC transporter membrane subunit ArtM,222,,N,31,18,32,65,30,42,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b0810,eco:b0810,glnP,L-glutamine ABC transporter membrane subunit,219,,N,31,18,32,65,24,41,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜运输,transport;membrane
+b2702,eco:b2702,srlA,sorbitol-specific PTS enzyme IIC2 component,187,,N,31,26,32,65,32,28,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,膜运输,enzyme;transport
+b3577,eco:b3577,yiaM,"2,3-diketo-L-gulonate:Na(+) symporter - membrane subunit",157,,N,31,18,32,65,31,34,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜运输,transport;membrane
+b3588,eco:b3588,aldB,aldehyde dehydrogenase B,512,,N,30,28,22,77,42,73,58,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,辅助与连接,enzyme
+b2453,eco:b2453,eutG,putative alcohol dehydrogenase EutG,395,,N,30,28,22,77,38,60,58,eco00010 糖酵解与糖异生,eco00010 糖酵解与糖异生;eco00620 丙酮酸代谢,辅助与连接,enzyme
+b0983,eco:b0983,gfcE,putative exopolysaccharide export lipoprotein GfcE,379,,N,30,20,22,77,44,68,58,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,膜与细胞结构,membrane
+b4244,eco:b4244,pyrI,"aspartate carbamoyltransferase, PyrI subunit",153,,N,30,28,22,77,38,24,58,eco00240 嘧啶代谢,eco00240 嘧啶代谢;eco00250 丙氨酸、天冬氨酸和谷氨酸代谢,辅助与连接,enzyme
+b3072,eco:b3072,aer,aerotaxis receptor,506,,N,29,20,22,77,39,72,58,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02030 细菌趋化性,辅助与连接,
+b2062,eco:b2062,wza,outer membrane polysaccharide export protein Wza,379,,N,29,20,22,77,40,68,58,eco02020 双组分信号系统,eco02020 双组分信号系统;eco02026 生物膜形成,膜与细胞结构,membrane
+b3255,eco:b3255,accB,biotin carboxyl carrier protein,156,,N,29,20,22,77,42,24,58,eco00620 丙酮酸代谢,eco00061 脂肪酸生物合成;eco00620 丙酮酸代谢,辅助与连接,
+b0627,eco:b0627,tatE,twin arginine protein translocation system - TatE protein,67,,N,29,20,22,77,42,17,58,eco03070 细菌分泌系统,eco03060 蛋白质输出;eco03070 细菌分泌系统,辅助与连接,
+b0139,eco:b0139,htrE,putative fimbrial usher protein HtrE,865,,N,26,18,20,65,31,83,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b3144,eco:b3144,yraJ,putative fimbrial usher protein YraJ,838,,N,26,18,20,65,27,83,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b2109,eco:b2109,yehB,putative fimbrial usher protein YehB,826,,N,26,18,20,65,27,83,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b1879,eco:b1879,flhA,flagellar biosynthesis protein FlhA,692,,N,26,18,20,65,25,90,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b0473,eco:b0473,htpG,chaperone protein HtpG,624,,N,26,18,20,65,26,79,52,eco04156 整合应激反应信号通路,eco04156 整合应激反应信号通路,辅助与连接,
+b0698,eco:b0698,kdpA,K(+) transporting P-type ATPase subunit KdpA,557,,N,26,18,20,65,26,76,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b1294,eco:b1294,sapA,putative periplasmic binding protein SapA,547,,N,26,18,20,65,25,75,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b1118,eco:b1118,lolE,lipoprotein release complex - inner membrane subunit,414,,N,26,18,20,65,32,72,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b0574,eco:b0574,cusB,copper/silver export system membrane fusion protein,407,,N,26,18,20,65,25,72,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜与细胞结构,membrane
+b0398,eco:b0398,sbcD,ATP-dependent structure-specific DNA nuclease - SbcD subunit,400,,N,26,18,20,65,32,61,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3333,eco:b3333,gspL,Type II secretion system protein GspL,387,,N,26,18,20,65,27,60,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3628,eco:b3628,waaB,"UDP-D-galactose:(glucosyl)lipopolysaccharide-1,6-D-galactosyltransferase",359,,N,26,26,20,65,28,56,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b3623,eco:b3623,waaU,putative ADP-heptose:LPS heptosyltransferase 4,357,,N,26,26,20,65,26,56,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b2458,eco:b2458,eutD,phosphate acetyltransferase EutD,338,,N,26,26,20,65,28,53,52,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,辅助与连接,enzyme
+b1083,eco:b1083,flgL,flagellar hook-filament junction protein 2,317,,N,26,18,20,65,27,58,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b3629,eco:b3629,waaS,lipopolysaccharide core biosynthesis protein WaaS,311,,N,26,18,20,65,32,47,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,
+b3733,eco:b3733,atpG,ATP synthase F1 complex subunit gamma,287,,N,26,26,20,65,25,43,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,enzyme
+b2969,eco:b2969,yghE,putative type II secretion system L-type protein YghE,286,,N,26,18,20,65,29,43,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3624,eco:b3624,waaZ,lipopolysaccharide core biosynthesis protein WaaZ,283,,N,26,18,20,65,30,42,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,
+b3738,eco:b3738,atpB,ATP synthase Fo complex subunit a,271,,N,26,26,20,65,27,41,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,enzyme
+b3324,eco:b3324,gspC,Type II secretion system protein GspC,271,,N,26,18,20,65,27,41,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b1009,eco:b1009,rutD,putative aminoacrylate hydrolase RutD,266,,N,26,26,20,65,28,40,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,enzyme
+b3194,eco:b3194,mlaE,"intermembrane phospholipid transport system, integral membrane subunit MlaE",260,,N,26,18,20,65,29,49,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b2199,eco:b2199,ccmC,cytochrome c maturation protein C,245,,N,26,18,20,65,27,37,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b1194,eco:b1194,ycgR,flagellar brake protein YcgR,244,,N,26,18,20,65,30,46,52,eco02026 生物膜形成,eco02026 生物膜形成,膜与细胞结构,membrane
+b0169,eco:b0169,rpsB,30S ribosomal subunit protein S2,241,,N,26,18,20,65,25,36,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0974,eco:b0974,hyaC,hydrogenase 1 cytochrome b subunit,235,,N,26,18,20,65,32,34,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b0939,eco:b0939,elfD,putative fimbrial chaperone ElfD,233,,N,26,18,20,65,27,34,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b3314,eco:b3314,rpsC,30S ribosomal subunit protein S3,233,,N,26,18,20,65,32,34,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b1079,eco:b1079,flgH,flagellar L-ring protein,232,,N,26,18,20,65,29,44,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b3143,eco:b3143,yraI,putative fimbrial chaperone YraI,231,,N,26,18,20,65,32,34,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b4374,eco:b4374,yjjG,pyrimidine 5'-nucleotidase YjjG,225,,N,26,18,20,65,24,33,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,
+b3463,eco:b3463,ftsE,cell division protein FtsE,222,,N,26,18,20,65,25,32,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b3399,eco:b3399,yrfG,purine nucleotidase,222,,N,26,18,20,65,30,32,52,eco00230 嘌呤代谢,eco00230 嘌呤代谢,辅助与连接,
+b1844,eco:b1844,exoX,exonuclease X,220,,N,26,18,20,65,29,32,52,eco03430 错配修复,eco03430 错配修复,辅助与连接,
+b3319,eco:b3319,rplD,50S ribosomal subunit protein L4,201,,N,26,18,20,65,25,29,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0998,eco:b0998,torD,trimethylamine-N-oxide reductase-specific chaperone,199,,N,26,26,20,65,29,29,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b3248,eco:b3248,yhdE,nucleoside triphosphate pyrophosphatase YhdE,197,,N,26,26,20,65,29,29,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,enzyme
+b1008,eco:b1008,rutE,putative malonic semialdehyde reductase,196,,N,26,26,20,65,24,29,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,enzyme
+b3193,eco:b3193,mlaD,"intermembrane phospholipid transport system, substrate binding protein MlaD",183,,N,26,18,20,65,25,37,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b3308,eco:b3308,rplE,50S ribosomal subunit protein L5,179,,N,26,18,20,65,26,27,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b2968,eco:b2968,yghD,putative type II secretion system M-type protein YghD,178,,N,26,18,20,65,25,27,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3329,eco:b3329,gspH,Type II secretion system protein GspH,169,,N,26,18,20,65,29,25,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3303,eco:b3303,rpsE,30S ribosomal subunit protein S5,167,,N,26,18,20,65,24,25,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b2698,eco:b2698,recX,RecA inhibitor RecX,166,,N,26,18,20,65,25,25,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3204,eco:b3204,ptsN,phosphotransferase system enzyme IIA(Ntr),163,,N,26,26,20,65,24,25,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,辅助与连接,enzyme
+b2868,eco:b2868,xdhC,putative xanthine dehydrogenase iron-sulfur-binding subunit XdhC,159,,N,26,26,20,65,30,24,52,eco00230 嘌呤代谢,eco00230 嘌呤代谢,辅助与连接,enzyme
+b3334,eco:b3334,gspM,Type II secretion system protein GspM,153,,N,26,18,20,65,31,24,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b4203,eco:b4203,rplI,50S ribosomal subunit protein L9,149,,N,26,18,20,65,24,23,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3328,eco:b3328,gspG,Type II secretion system protein GspG,145,,N,26,18,20,65,25,22,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3983,eco:b3983,rplK,50S ribosomal subunit protein L11,142,,N,26,18,20,65,26,22,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3313,eco:b3313,rplP,50S ribosomal subunit protein L16,136,,N,26,18,20,65,28,22,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b2904,eco:b2904,gcvH,glycine cleavage system H protein,129,,N,26,18,20,65,30,21,52,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,eco00260 甘氨酸、丝氨酸和苏氨酸代谢,辅助与连接,
+b3294,eco:b3294,rplQ,50S ribosomal subunit protein L17,127,,N,26,18,20,65,24,21,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3298,eco:b3298,rpsM,30S ribosomal subunit protein S13,118,,N,26,18,20,65,31,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3304,eco:b3304,rplR,50S ribosomal subunit protein L18,117,,N,26,18,20,65,28,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b1043,eco:b1043,csgC,curlin chaperone,110,,N,26,18,20,65,29,19,52,eco02026 生物膜形成,eco02026 生物膜形成,辅助与连接,
+b0573,eco:b0573,cusF,copper/silver export system periplasmic binding protein,110,,N,26,18,20,65,30,19,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b0429,eco:b0429,cyoD,cytochrome bo3 subunit 4,109,,N,26,18,20,65,30,19,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,
+b3309,eco:b3309,rplX,50S ribosomal subunit protein L24,104,,N,26,18,20,65,30,19,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3318,eco:b3318,rplW,50S ribosomal subunit protein L23,100,,N,26,18,20,65,30,19,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0023,eco:b0023,rpsT,30S ribosomal subunit protein S20,87,,N,26,18,20,65,26,18,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b2609,eco:b2609,rpsP,30S ribosomal subunit protein S16,82,,N,26,18,20,65,29,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b2198,eco:b2198,ccmD,cytochrome c maturation protein D,69,,N,26,18,20,65,32,17,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b1089,eco:b1089,rpmF,50S ribosomal subunit protein L32,57,,N,26,18,20,65,24,16,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3703,eco:b3703,rpmH,50S ribosomal subunit protein L34,46,,N,26,18,20,65,31,16,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3299,eco:b3299,rpmJ,50S ribosomal subunit protein L36,38,,N,26,18,20,65,26,16,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b4513,eco:b4513,kdpF,K(+) transporting P-type ATPase subunit KdpF,29,,N,26,18,20,65,31,16,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b0397,eco:b0397,sbcC,ATP-dependent structure-specific DNA nuclease - SbcC subunit,1048,,N,25,18,20,65,28,85,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b4317,eco:b4317,fimD,type I fimbriae usher protein,878,,N,25,18,20,65,30,83,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b0940,eco:b0940,elfC,putative fimbrial usher protein ElfC,866,,N,25,18,20,65,31,83,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b0221,eco:b0221,fadE,acyl-CoA dehydrogenase,814,,N,25,26,20,65,26,83,52,eco00071 脂肪酸降解,eco00071 脂肪酸降解,辅助与连接,enzyme
+b3325,eco:b3325,gspD,Type II secretion system protein GspD,650,,N,25,18,20,65,31,79,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3955,eco:b3955,eptC,phosphoethanolamine transferase EptC,577,,N,25,26,20,65,31,77,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b2616,eco:b2616,recN,DNA repair protein RecN,553,,N,25,18,20,65,30,76,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b1082,eco:b1082,flgK,flagellar hook-filament junction protein 1,547,,N,25,18,20,65,32,85,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b3020,eco:b3020,ygiS,putative deoxycholate binding periplasmic protein,535,,N,25,18,20,65,26,74,52,eco02024 群体感应,eco02024 群体感应,辅助与连接,
+b2455,eco:b2455,eutE,acetaldehyde dehydrogenase (acetylating) EutE,467,,N,25,26,20,65,25,69,52,eco00620 丙酮酸代谢,eco00620 丙酮酸代谢,辅助与连接,enzyme
+b3667,eco:b3667,uhpC,inner membrane protein sensing glucose-6-phosphate,439,,N,25,18,20,65,31,75,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜与细胞结构,membrane
+b3132,eco:b3132,kbaZ,"putative tagatose-1,6-bisphosphate aldolase 1 chaperone",426,,N,25,18,20,65,24,64,52,eco00052 半乳糖代谢,eco00052 半乳糖代谢,辅助与连接,
+b1301,eco:b1301,puuB,gamma-glutamylputrescine oxidase,426,,N,25,26,20,65,26,64,52,eco00330 精氨酸和脯氨酸代谢,eco00330 精氨酸和脯氨酸代谢,辅助与连接,enzyme
+b2095,eco:b2095,gatZ,"putative tagatose-1,6-bisphosphate aldolase 2 chaperone",420,,N,25,18,20,65,25,63,52,eco00052 半乳糖代谢,eco00052 半乳糖代谢,辅助与连接,
+b1116,eco:b1116,lolC,lipoprotein release complex - inner membrane subunit,399,,N,25,18,20,65,24,71,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b3327,eco:b3327,gspF,Type II secretion system protein GspF,398,,N,25,18,20,65,30,61,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b0996,eco:b0996,torC,cytochrome c menaquinol dehydrogenase TorC,390,,N,25,26,20,65,30,60,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b3136,eco:b3136,agaS,putative galactosamine-6-phosphate deaminase/isomerase,384,,N,25,26,20,65,31,59,52,eco00052 半乳糖代谢,eco00052 半乳糖代谢,辅助与连接,enzyme
+b1880,eco:b1880,flhB,flagellar biosynthesis protein FlhB,382,,N,25,18,20,65,29,69,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b3631,eco:b3631,waaG,lipopolysaccharide glucosyltransferase I,374,,N,25,26,20,65,31,58,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b4261,eco:b4261,lptF,lipopolysaccharide transport system protein LptF,366,,N,25,18,20,65,31,57,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b1080,eco:b1080,flgI,flagellar P-ring protein,365,,N,25,18,20,65,24,66,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b4262,eco:b4262,lptG,lipopolysaccharide transport system protein LptG,360,,N,25,18,20,65,26,56,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b3700,eco:b3700,recF,recombination mediator protein RecF,357,,N,25,18,20,65,28,56,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3462,eco:b3462,ftsX,cell division protein FtsX,352,,N,25,18,20,65,30,55,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b3615,eco:b3615,waaH,UDP-glucuronate:LPS(HepIII) glycosyltransferase,344,,N,25,26,20,65,30,54,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b3627,eco:b3627,waaO,"UDP-D-glucose:(glucosyl)LPS alpha-1,3-glucosyltransferase",339,,N,25,26,20,65,24,53,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b3626,eco:b3626,waaJ,"UDP-glucose:(glucosyl)LPS alpha-1,2-glucosyltransferase",338,,N,25,26,20,65,29,53,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b1971,eco:b1971,msrP,protein-L-methionine sulfoxide reductase catalytic subunit MsrP,334,,N,25,26,20,65,24,52,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b2970,eco:b2970,yghF,putative type II secretion system C-type protein YghF,331,,N,25,18,20,65,24,51,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3332,eco:b3332,gspK,Type II secretion system protein GspK,327,,N,25,18,20,65,32,50,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b1081,eco:b1081,flgJ,putative peptidoglycan hydrolase FlgJ,313,,N,25,26,20,65,28,47,52,eco02040 鞭毛组装,eco02040 鞭毛组装,辅助与连接,enzyme
+b0651,eco:b0651,rihA,pyrimidine-specific ribonucleoside hydrolase RihA,311,,N,25,26,20,65,27,47,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b0030,eco:b0030,rihC,ribonucleoside hydrolase RihC,304,,N,25,26,20,65,27,45,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,RNA 结合与加工,rna;enzyme
+b1475,eco:b1475,fdnH,formate dehydrogenase N subunit beta,294,,N,25,26,20,65,29,43,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b3317,eco:b3317,rplB,50S ribosomal subunit protein L2,273,,N,25,18,20,65,26,41,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3661,eco:b3661,nlpA,lipoprotein-28,272,,N,25,18,20,65,25,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b3195,eco:b3195,mlaF,"intermembrane phospholipid transport system, ATP binding subunit MlaF",269,,N,25,18,20,65,24,51,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b4361,eco:b4361,dnaC,DNA replication protein DnaC,245,,N,25,18,20,65,26,37,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b2565,eco:b2565,recO,recombination mediator protein RecO,242,,N,25,18,20,65,24,36,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b4316,eco:b4316,fimC,type 1 fimbriae periplasmic chaperone,241,,N,25,18,20,65,26,36,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b1226,eco:b1226,narJ,nitrate reductase 1 molybdenum cofactor assembly chaperone,236,,N,25,26,20,65,32,34,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b1117,eco:b1117,lolD,lipoprotein release complex - ATP binding subunit,233,,N,25,18,20,65,28,44,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b3625,eco:b3625,waaY,lipopolysaccharide core heptose (II) kinase,232,,N,25,26,20,65,25,34,52,eco00540 脂多糖生物合成,eco00540 脂多糖生物合成,辅助与连接,enzyme
+b1466,eco:b1466,narW,"NarW, putative private chaperone for NarZ nitrate reductase subunit",231,,N,25,26,20,65,29,34,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b2831,eco:b2831,mutH,DNA mismatch repair protein MutH,229,,N,25,18,20,65,26,33,52,eco03430 错配修复,eco03430 错配修复,辅助与连接,
+b0286,eco:b0286,paoA,"aldehyde dehydrogenase, Fe-S subunit",229,,N,25,26,20,65,25,33,52,eco00230 嘌呤代谢,eco00230 嘌呤代谢,辅助与连接,enzyme
+b2200,eco:b2200,ccmB,cytochrome c maturation protein B,220,,N,25,18,20,65,31,32,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,辅助与连接,
+b1476,eco:b1476,fdnI,formate dehydrogenase N subunit gamma,217,,N,25,26,20,65,24,31,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b3192,eco:b3192,mlaC,intermembrane phospholipid transport system - periplasmic binding protein,211,,N,25,18,20,65,30,40,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b1972,eco:b1972,msrQ,membrane-bound flavocytochrome MsrQ,211,,N,25,18,20,65,28,40,52,eco02020 双组分信号系统,eco02020 双组分信号系统,膜与细胞结构,membrane
+b3320,eco:b3320,rplC,50S ribosomal subunit protein L3,209,,N,25,18,20,65,29,30,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3296,eco:b3296,rpsD,30S ribosomal subunit protein S4,206,,N,25,18,20,65,32,30,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0430,eco:b0430,cyoC,cytochrome bo3 subunit 3,204,,N,25,18,20,65,25,29,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,
+b0472,eco:b0472,recR,recombination mediator protein RecR,201,,N,25,18,20,65,31,29,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3331,eco:b3331,gspJ,Type II secretion system protein GspJ,195,,N,25,18,20,65,28,28,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b0696,eco:b0696,kdpC,K(+) transporting P-type ATPase subunit KdpC,190,,N,25,18,20,65,27,28,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b3397,eco:b3397,nudE,ADP-sugar diphosphatase NudE,186,,N,25,26,20,65,31,28,52,eco00230 嘌呤代谢,eco00230 嘌呤代谢,辅助与连接,enzyme
+b4362,eco:b4362,dnaT,primosomal protein DnaT,179,,N,25,18,20,65,30,27,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3341,eco:b3341,rpsG,30S ribosomal subunit protein S7,179,,N,25,18,20,65,32,27,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3735,eco:b3735,atpH,ATP synthase F1 complex subunit delta,177,,N,25,26,20,65,24,26,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,enzyme
+b3305,eco:b3305,rplF,50S ribosomal subunit protein L6,177,,N,25,18,20,65,32,26,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0467,eco:b0467,priC,primosomal replication protein N'',175,,N,25,18,20,65,29,26,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3085,eco:b3085,ygjP,putative metal-dependent hydrolase,167,,N,25,26,20,65,25,25,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,enzyme
+b3985,eco:b3985,rplJ,50S ribosomal subunit protein L10,165,,N,25,18,20,65,25,25,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b1007,eco:b1007,rutF,FMN reductase RutF,164,,N,25,26,20,65,29,25,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,enzyme
+b3736,eco:b3736,atpF,ATP synthase Fo complex subunit b,156,,N,25,26,20,65,28,24,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,enzyme
+b3077,eco:b3077,ebgC,DUF386 domain-containing evolved beta-D-galactosidase subunit beta,149,,N,25,18,20,65,29,23,52,eco00052 半乳糖代谢,eco00052 半乳糖代谢,辅助与连接,
+b1447,eco:b1447,ydcZ,putative inner membrane protein YdcZ,149,,N,25,18,20,65,25,33,52,eco02024 群体感应,eco02024 群体感应,膜与细胞结构,membrane
+b3301,eco:b3301,rplO,50S ribosomal subunit protein L15,144,,N,25,18,20,65,25,22,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3231,eco:b3231,rplM,50S ribosomal subunit protein L13,142,,N,25,18,20,65,24,22,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3731,eco:b3731,atpC,ATP synthase F1 complex subunit epsilon,139,,N,25,26,20,65,26,22,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,enzyme
+b1070,eco:b1070,flgN,flagellar biosynthesis protein FlgN,138,,N,25,18,20,65,29,32,52,eco02040 鞭毛组装,eco02040 鞭毛组装,膜与细胞结构,membrane
+b4200,eco:b4200,rpsF,30S ribosomal subunit protein S6,131,,N,25,18,20,65,30,21,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3306,eco:b3306,rpsH,30S ribosomal subunit protein S8,130,,N,25,18,20,65,27,21,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3230,eco:b3230,rpsI,30S ribosomal subunit protein S9,130,,N,25,18,20,65,29,21,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3297,eco:b3297,rpsK,30S ribosomal subunit protein S11,129,,N,25,18,20,65,27,21,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b1010,eco:b1010,rutC,3-aminoacrylate deaminase,128,,N,25,18,20,65,32,21,52,eco00240 嘧啶代谢,eco00240 嘧啶代谢,辅助与连接,
+b3096,eco:b3096,mzrA,modulator protein MzrA,127,,N,25,18,20,65,24,21,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,
+b3330,eco:b3330,gspI,Type II secretion system protein GspI,125,,N,25,18,20,65,24,21,52,eco03070 细菌分泌系统,eco03070 细菌分泌系统,辅助与连接,
+b3342,eco:b3342,rpsL,30S ribosomal subunit protein S12,124,,N,25,18,20,65,27,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3310,eco:b3310,rplN,50S ribosomal subunit protein L14,123,,N,25,18,20,65,25,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3986,eco:b3986,rplL,50S ribosomal subunit protein L12,121,,N,25,18,20,65,29,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b1716,eco:b1716,rplT,50S ribosomal subunit protein L20,118,,N,25,18,20,65,30,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b2606,eco:b2606,rplS,50S ribosomal subunit protein L19,115,,N,25,18,20,65,26,20,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3315,eco:b3315,rplV,50S ribosomal subunit protein L22,110,,N,25,18,20,65,27,19,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b4201,eco:b4201,priB,primosomal replication protein N,104,,N,25,18,20,65,25,19,52,eco03440 同源重组,eco03440 同源重组,辅助与连接,
+b3186,eco:b3186,rplU,50S ribosomal subunit protein L21,103,,N,25,18,20,65,24,19,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3321,eco:b3321,rpsJ,30S ribosomal subunit protein S10,103,,N,25,18,20,65,24,19,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3307,eco:b3307,rpsN,30S ribosomal subunit protein S14,101,,N,25,18,20,65,31,19,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0617,eco:b0617,citD,citrate lyase acyl carrier protein,98,,N,25,26,20,65,26,19,52,eco02020 双组分信号系统,eco02020 双组分信号系统,辅助与连接,enzyme
+b3191,eco:b3191,mlaB,intermembrane phospholipid transport system protein MlaB,97,,N,25,18,20,65,26,28,52,eco02010 ABC 转运系统,eco02010 ABC 转运系统,膜与细胞结构,membrane
+b2185,eco:b2185,rplY,50S ribosomal subunit protein L25,94,,N,25,18,20,65,25,18,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3316,eco:b3316,rpsS,30S ribosomal subunit protein S19,92,,N,25,18,20,65,31,18,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3206,eco:b3206,npr,phosphorelay protein NPr,90,,N,25,18,20,65,32,18,52,eco02060 磷酸转移酶系统（PTS）,eco02060 磷酸转移酶系统（PTS）,辅助与连接,
+b3165,eco:b3165,rpsO,30S ribosomal subunit protein S15,89,,N,25,18,20,65,30,18,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b0296,eco:b0296,ykgM,50S ribosomal subunit protein L31B,87,,N,25,18,20,65,29,18,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3185,eco:b3185,rpmA,50S ribosomal subunit protein L27,85,,N,25,18,20,65,29,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3311,eco:b3311,rpsQ,30S ribosomal subunit protein S17,84,,N,25,18,20,65,29,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3737,eco:b3737,atpE,ATP synthase Fo complex subunit c,79,,N,25,26,20,65,32,17,52,eco00190 氧化磷酸化,eco00190 氧化磷酸化,辅助与连接,enzyme
+b3637,eco:b3637,rpmB,50S ribosomal subunit protein L28,78,,N,25,18,20,65,28,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b4202,eco:b4202,rpsR,30S ribosomal subunit protein S18,75,,N,25,18,20,65,29,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3065,eco:b3065,rpsU,30S ribosomal subunit protein S21,71,,N,25,18,20,65,26,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3936,eco:b3936,rpmE,50S ribosomal subunit protein L31,70,,N,25,18,20,65,27,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b1717,eco:b1717,rpmI,50S ribosomal subunit protein L35,65,,N,25,18,20,65,25,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3312,eco:b3312,rpmC,50S ribosomal subunit protein L29,63,,N,25,18,20,65,24,17,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3302,eco:b3302,rpmD,50S ribosomal subunit protein L30,59,,N,25,18,20,65,29,16,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b3636,eco:b3636,rpmG,50S ribosomal subunit protein L33,55,,N,25,18,20,65,24,16,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna
+b4506,eco:b4506,ykgO,50S ribosomal subunit protein L36B,46,,N,25,18,20,65,30,16,52,eco03010 核糖体,eco03010 核糖体,RNA 结合与加工,rna

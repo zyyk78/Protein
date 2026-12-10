@@ -1,0 +1,650 @@
+{
+  "audit_author": [
+    {
+      "name": "Notti, R.Q.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Stebbins, C.E.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "cell": {
+    "Z_PDB": 8,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 90.0,
+    "length_a": 75.15,
+    "length_b": 81.5,
+    "length_c": 89.96
+  },
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nat Commun",
+      "journal_id_ISSN": "2041-1723",
+      "journal_volume": "6",
+      "page_first": "7125",
+      "page_last": "7125",
+      "pdbx_database_id_DOI": "10.1038/ncomms8125",
+      "pdbx_database_id_PubMed": 25994170,
+      "rcsb_authors": [
+        "Notti, R.Q.",
+        "Bhattacharya, S.",
+        "Lilic, M.",
+        "Stebbins, C.E."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Commun",
+      "title": "A common assembly module in injectisome and flagellar type III secretion sorting platforms.",
+      "year": 2015
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "4YXB",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb4yxb/pdb",
+      "pdbx_database_accession": "pdb_00004yxb"
+    },
+    {
+      "database_code": "D_1000208242",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2014-09-23T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 315r"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "X29A",
+      "pdbx_synchrotron_site": "NSLS",
+      "pdbx_wavelength_list": "0.979",
+      "source": "SYNCHROTRON",
+      "type": "NSLS BEAMLINE X29A"
+    }
+  ],
+  "entry": {
+    "id": "4YXB"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.28,
+      "density_percent_sol": 46.15,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pdbx_details": "FliM(245-334)::FliN(5-137) was concentrated to 7.5mg/mL and crystallized with 2.2M NaCl, 100mM imidazole.Cl pH=8.0. Crystals were cryoprotected with 2M NaCl, 100mM imidazole.Cl pH=8.0, 30% glycerol.",
+      "temp": 293.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "entity_src_gen",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_struct_assembly_gen",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_struct_assembly_prop",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "software",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_modification_feature",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Source and taxonomy",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 6,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2015-06-03T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2017-11-22T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2024-11-13T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_entity_src_gen.pdbx_alt_source_flag",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_assembly.oligomeric_details",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_assembly_gen.asym_id_list",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_assembly_prop.type",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_assembly_prop.value",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_oper_list.symmetry_operation",
+      "ordinal": 6,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 7,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 8,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2015-03-22T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-08T10:57:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2308,
+      "DCC_Rfree": 0.2666,
+      "EDS_R": 0.2309,
+      "EDS_res_high": 2.56,
+      "EDS_res_low": 47.08,
+      "Fo_Fc_correlation": 0.939,
+      "I_over_sigma": "2.31(2.54A)",
+      "Padilla_Yeates_L2_mean": 0.319,
+      "Padilla_Yeates_L_mean": 0.486,
+      "Wilson_B_aniso": "[57.605,70.485,73.910,0.000,0.000,0.000]",
+      "Wilson_B_estimate": 66.345,
+      "acentric_outliers": 0,
+      "bulk_solvent_b": 65.465,
+      "bulk_solvent_k": 0.34,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.242,
+      "data_completeness": 99.94,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 18373,
+      "number_reflns_R_free": 1838,
+      "percent_RSRZ_outliers": 12.61,
+      "percent_free_reflections": 10.0,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 6.23% of the height of the origin peak. No significant pseudotranslation is detected."
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.9,
+      "bonds_RMSZ": 0.61,
+      "clashscore": 5.34,
+      "num_H_reduce": 2637,
+      "num_angles_RMSZ": 3538,
+      "num_bonds_RMSZ": 2599,
+      "percent_ramachandran_outliers": 0.89,
+      "percent_rotamer_outliers": 2.63
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2015-03-22T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2015-06-03T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 2,
+    "revision_date": "2024-11-13T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "entry_id": "4YXB",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "5"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pubmed_id": 25994170,
+    "rcsb_id": "4YXB"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 3,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 3,
+    "deposited_atom_count": 2628,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 354,
+    "deposited_nonpolymer_entity_instance_count": 1,
+    "deposited_polymer_entity_instance_count": 5,
+    "deposited_polymer_monomer_count": 546,
+    "deposited_solvent_atom_count": 23,
+    "deposited_unmodeled_polymer_monomer_count": 192,
+    "diffrn_radiation_wavelength_maximum": 0.979,
+    "diffrn_radiation_wavelength_minimum": 0.979,
+    "disulfide_bond_count": 0,
+    "entity_count": 6,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 19,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 60.37,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.07,
+    "nonpolymer_molecular_weight_minimum": 0.07,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 4,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 4,
+    "polymer_entity_taxonomy_count": 5,
+    "polymer_molecular_weight_maximum": 25.09,
+    "polymer_molecular_weight_minimum": 0.53,
+    "polymer_monomer_count_maximum": 227,
+    "polymer_monomer_count_minimum": 6,
+    "resolution_combined": [
+      2.56
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "AIMLESS",
+      "PDB_EXTRACT",
+      "PHENIX"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.56
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nat Commun",
+    "journal_id_ISSN": "2041-1723",
+    "journal_volume": "6",
+    "page_first": "7125",
+    "page_last": "7125",
+    "pdbx_database_id_DOI": "10.1038/ncomms8125",
+    "pdbx_database_id_PubMed": 25994170,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Notti, R.Q.",
+      "Bhattacharya, S.",
+      "Lilic, M.",
+      "Stebbins, C.E."
+    ],
+    "rcsb_journal_abbrev": "Nat Commun",
+    "title": "A common assembly module in injectisome and flagellar type III secretion sorting platforms.",
+    "year": 2015
+  },
+  "refine": [
+    {
+      "B_iso_max": 131.14,
+      "B_iso_mean": 68.1747,
+      "B_iso_min": 11.58,
+      "ls_R_factor_R_free": 0.2593,
+      "ls_R_factor_R_work": 0.2175,
+      "ls_R_factor_obs": 0.2218,
+      "ls_d_res_high": 2.56,
+      "ls_d_res_low": 47.078,
+      "ls_number_reflns_R_free": 1838,
+      "ls_number_reflns_R_work": 16534,
+      "ls_number_reflns_obs": 18372,
+      "ls_percent_reflns_R_free": 10.0,
+      "ls_percent_reflns_obs": 99.95,
+      "overall_SU_ML": 0.41,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "FREE R-VALUE",
+      "pdbx_ls_sigma_F": 1.35,
+      "pdbx_method_to_determine_struct": "SAD",
+      "pdbx_overall_phase_error": 30.47,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_shrinkage_radii": 0.9,
+      "pdbx_solvent_vdw_probe_radii": 1.11,
+      "pdbx_stereochemistry_target_values": "MLHL",
+      "solvent_model_details": "FLAT BULK SOLVENT MODEL"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "final",
+      "d_res_high": 2.56,
+      "d_res_low": 47.078,
+      "number_atoms_solvent": 23,
+      "number_atoms_total": 2623,
+      "pdbx_B_iso_mean_ligand": 73.44,
+      "pdbx_B_iso_mean_solvent": 64.45,
+      "pdbx_number_atoms_ligand": 5,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 2595,
+      "pdbx_number_residues_total": 354,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.01,
+      "number": 2642,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 1.307,
+      "number": 3608,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 0.045,
+      "number": 467,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.005,
+      "number": 456,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_plane_restr"
+    },
+    {
+      "dev_ideal": 14.71,
+      "number": 948,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_dihedral_angle_d"
+    }
+  ],
+  "reflns": [
+    {
+      "B_iso_Wilson_estimate": 66.34,
+      "d_resolution_high": 2.56,
+      "d_resolution_low": 57.67,
+      "number_obs": 18420,
+      "pdbx_CC_half": 0.999,
+      "pdbx_Rmerge_I_obs": 0.097,
+      "pdbx_Rpim_I_all": 0.027,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 18.5,
+      "pdbx_number_measured_all": 254307,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 13.8,
+      "pdbx_scaling_rejects": 12,
+      "percent_possible_obs": 100.0
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 1.215,
+      "d_res_high": 2.56,
+      "d_res_low": 2.67,
+      "meanI_over_sigI_obs": 2.7,
+      "number_measured_all": 31740,
+      "number_unique_all": 2212,
+      "pdbx_CC_half": 0.814,
+      "pdbx_Rpim_I_all": 0.332,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 14.3,
+      "pdbx_rejects": 0,
+      "percent_possible_all": 100.0
+    },
+    {
+      "Rmerge_I_obs": 0.058,
+      "d_res_high": 8.87,
+      "d_res_low": 57.67,
+      "meanI_over_sigI_obs": 47.2,
+      "number_measured_all": 6186,
+      "number_unique_all": 511,
+      "pdbx_CC_half": 0.998,
+      "pdbx_Rpim_I_all": 0.017,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 2,
+      "pdbx_redundancy": 12.1,
+      "pdbx_rejects": 0,
+      "percent_possible_all": 98.7
+    }
+  ],
+  "software": [
+    {
+      "classification": "data scaling",
+      "name": "Aimless",
+      "pdbx_ordinal": 1,
+      "version": "0.2.7"
+    },
+    {
+      "classification": "refinement",
+      "name": "PHENIX",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "data extraction",
+      "name": "PDB_EXTRACT",
+      "pdbx_ordinal": 3,
+      "version": "3.15"
+    },
+    {
+      "classification": "phasing",
+      "name": "PHENIX",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "struct": {
+    "title": "FliM(SPOA)::FliN fusion protein"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "PROTEIN TRANSPORT",
+    "text": "Type III Secretion System, PROTEIN TRANSPORT"
+  },
+  "symmetry": {
+    "Int_Tables_number": 19,
+    "space_group_name_H_M": "P 21 21 21"
+  },
+  "rcsb_id": "4YXB"
+}

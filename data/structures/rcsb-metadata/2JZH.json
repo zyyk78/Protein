@@ -1,0 +1,530 @@
+{
+  "audit_author": [
+    {
+      "name": "Komlosh, M.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Williams Jr., D.C.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "J.Biol.Chem.",
+      "journal_id_ASTM": "JBCHA3",
+      "journal_id_CSD": "0071",
+      "journal_id_ISSN": "0021-9258",
+      "journal_volume": "283",
+      "page_first": "11024",
+      "page_last": "11037",
+      "pdbx_database_id_DOI": "10.1074/jbc.M800312200",
+      "pdbx_database_id_PubMed": 18270202,
+      "rcsb_authors": [
+        "Hu, J.",
+        "Hu, K.",
+        "Williams, D.C.",
+        "Komlosh, M.E.",
+        "Cai, M.",
+        "Clore, G.M."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "J Biol Chem",
+      "title": "Solution NMR Structures of Productive and Non-productive Complexes between the A and B Domains of the Cytoplasmic Subunit of the Mannose Transporter of the Escherichia coli Phosphotransferase System.",
+      "year": 2008
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "2JZH",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb2jzh/pdb",
+      "pdbx_database_accession": "pdb_00002jzh"
+    },
+    {
+      "database_code": "RCSB100484",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000100484",
+      "database_id": "WWPDB"
+    }
+  ],
+  "entry": {
+    "id": "2JZH"
+  },
+  "exptl": [
+    {
+      "method": "SOLUTION NMR"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_nmr_software",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_struct_assembly",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "pdbx_struct_oper_list",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2008-02-19T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2022-03-16T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2024-05-29T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 1,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_nmr_software.name",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 4,
+      "revision_ordinal": 3
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "1PDO",
+      "db_name": "PDB",
+      "details": "X-ray structure of IIAMannose"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2JZN",
+      "db_name": "PDB",
+      "details": "Structure of prodcutive IIAMannose(H10E)-IIBMannose complex"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "2JZO",
+      "db_name": "PDB",
+      "details": "Structure of non-prodcutive IIAMannose(H10E)-IIBMannose complex"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "1VSQ",
+      "db_name": "PDB",
+      "details": "Structure of prodcutive IIAMannose(H10E)-IIBMannose complex"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "BMRB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2008-01-08T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_mr": "REL"
+  },
+  "pdbx_nmr_details": {
+    "text": "Double and triple resonance 3D NMR experiments for assignments (HNCACB, CBCA(CO)NH, HBHA(CBCACO)NH, C(CCO)NH, H(CCO)NH, HCCH-COSY, HCCH-TOCSY). NOE-derived interproton distance restrants from 3D 15N-, 13C-, 13C/15M-, 13C/13C, and 15N/15N-separated NOE spectra. Side chain rotamers from 3H heteronuclear couplings and short mixing time 3D 13C-separated NOE and 3D 15N-seaparated ROE spectra. RDCs obtained by taking difference in J couplings in aligned (phage pf1 and PEG/hexanol) and isotopic media."
+  },
+  "pdbx_nmr_ensemble": {
+    "conformer_selection_criteria": "all calculated structures",
+    "conformers_calculated_total_number": 130,
+    "conformers_submitted_total_number": 1
+  },
+  "pdbx_nmr_exptl": [
+    {
+      "conditions_id": "1",
+      "experiment_id": "1",
+      "solution_id": "1",
+      "type": "3D HCCH-TOCSY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "2",
+      "solution_id": "1",
+      "type": "3D HCCH-COSY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "3",
+      "solution_id": "1",
+      "type": "3D 1H-13C NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "4",
+      "solution_id": "2",
+      "type": "2D 1H-15N HSQC"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "5",
+      "solution_id": "2",
+      "type": "3D 1H-15N NOESY"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "6",
+      "solution_id": "2",
+      "type": "3D CBCA(CO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "7",
+      "solution_id": "2",
+      "type": "3D C(CO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "8",
+      "solution_id": "2",
+      "type": "3D HNCACB"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "9",
+      "solution_id": "2",
+      "type": "3D HBHA(CO)NH"
+    },
+    {
+      "conditions_id": "1",
+      "experiment_id": "10",
+      "solution_id": "2",
+      "type": "3D H(CCO)NH"
+    }
+  ],
+  "pdbx_nmr_exptl_sample_conditions": [
+    {
+      "conditions_id": "1",
+      "ionic_strength": "20",
+      "pH": "6.5",
+      "pressure": "ambient",
+      "temperature": "303",
+      "temperature_units": "K"
+    }
+  ],
+  "pdbx_nmr_refine": [
+    {
+      "details": "RMS DEVIATION FROM EXPERIMENTAL RESTRAINTS (NUNMER OF RESTRAINTS IN PARENTHESES): \nINTERPROTON DISTANCES (A) (1577) 0.008, \nTORSION ANGLES (DEG) (478)              0.26, \n13CALPHA SHIFTS (PPM) (161)  1.25, \n13CBETA SHIFTS (PPM) (158)  1.23.  \nRDC R-factors (%): \nPHAGE 1DNH (151)         4.2,   \nPHAGE 1DNC' (113)  18.2, \nPHAGE 2DHNC' (113)  16.5, \nPEG/HEXANOL 1DNH (141)   6.0,  \nPEG/HEXANOL 1DNC' (96)  25.8, \nPEG/HEXANOL 2DHNC' (103) 23.5.",
+      "method": "simulated annealing in torsion angle space",
+      "software_ordinal": 1
+    }
+  ],
+  "pdbx_nmr_representative": {
+    "conformer_id": "1",
+    "selection_criteria": "minimized average structure"
+  },
+  "pdbx_nmr_sample_details": [
+    {
+      "contents": "0.5-1 mM [U-100% 13C; U-100% 15N] protein, sodium phosphate, sodium azide, 100% D2O",
+      "solution_id": "1",
+      "solvent_system": "100% D2O"
+    },
+    {
+      "contents": "0.5-1 mM [U-100% 15N] protein, sodium phosphate, sodium azide, 90% H2O/10% D2O",
+      "solution_id": "2",
+      "solvent_system": "90% H2O/10% D2O"
+    }
+  ],
+  "pdbx_nmr_software": [
+    {
+      "authors": "Garrett and Clore",
+      "classification": "chemical shift assignment",
+      "name": "PIPP",
+      "ordinal": 1
+    },
+    {
+      "authors": "Garrett and Clore",
+      "classification": "data analysis",
+      "name": "PIPP",
+      "ordinal": 2
+    },
+    {
+      "authors": "Schwieters, Kuszewski and Clore",
+      "classification": "refinement",
+      "name": "X-PLOR NIH",
+      "ordinal": 3,
+      "version": "2.18.1"
+    },
+    {
+      "authors": "Garrett and Clore",
+      "classification": "chemical shift assignment",
+      "name": "CAPP",
+      "ordinal": 4
+    },
+    {
+      "authors": "Delaglio, Grzesiek, Vuister, Zhu, Pfeifer and Bax",
+      "classification": "processing",
+      "name": "NMRPipe",
+      "ordinal": 5
+    }
+  ],
+  "pdbx_nmr_spectrometer": [
+    {
+      "field_strength": 600.0,
+      "manufacturer": "Bruker",
+      "model": "DRX",
+      "spectrometer_id": "1",
+      "type": "Bruker DRX"
+    },
+    {
+      "field_strength": 800.0,
+      "manufacturer": "Bruker",
+      "model": "DRX",
+      "spectrometer_id": "2",
+      "type": "Bruker DRX"
+    },
+    {
+      "field_strength": 500.0,
+      "manufacturer": "Bruker",
+      "model": "DRX",
+      "spectrometer_id": "3",
+      "type": "Bruker DRX"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,coreclust,chemicalshiftanalysis,validation_schema,percentiles,writepdf,writexml,writecif",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-08T16:45:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 1.26,
+      "bonds_RMSZ": 1.47,
+      "clashscore": 14.49,
+      "clashscore_full_length": 14.49,
+      "num_H_reduce": 1341,
+      "num_angles_RMSZ": 1750,
+      "num_bonds_RMSZ": 1295,
+      "percent_ramachandran_outliers_full_length": 0.0,
+      "percent_rotamer_outliers": 4.9,
+      "percent_rotamer_outliers_full_length": 4.9
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2008-01-08T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2008-02-19T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 3,
+    "revision_date": "2024-05-29T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1"
+    ],
+    "entry_id": "2JZH",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 18270202,
+    "rcsb_id": "2JZH"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 1281,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 1342,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 165,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 1,
+    "deposited_polymer_monomer_count": 173,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 8,
+    "disulfide_bond_count": 0,
+    "entity_count": 1,
+    "experimental_method": "NMR",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 19.12,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 19.12,
+    "polymer_molecular_weight_minimum": 19.12,
+    "polymer_monomer_count_maximum": 173,
+    "polymer_monomer_count_minimum": 173,
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CAPP",
+      "NMRPIPE",
+      "PIPP",
+      "X-PLOR NIH"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "J.Biol.Chem.",
+    "journal_id_ASTM": "JBCHA3",
+    "journal_id_CSD": "0071",
+    "journal_id_ISSN": "0021-9258",
+    "journal_volume": "283",
+    "page_first": "11024",
+    "page_last": "11037",
+    "pdbx_database_id_DOI": "10.1074/jbc.M800312200",
+    "pdbx_database_id_PubMed": 18270202,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Hu, J.",
+      "Hu, K.",
+      "Williams, D.C.",
+      "Komlosh, M.E.",
+      "Cai, M.",
+      "Clore, G.M."
+    ],
+    "rcsb_journal_abbrev": "J Biol Chem",
+    "title": "Solution NMR Structures of Productive and Non-productive Complexes between the A and B Domains of the Cytoplasmic Subunit of the Mannose Transporter of the Escherichia coli Phosphotransferase System.",
+    "year": 2008
+  },
+  "struct": {
+    "pdbx_model_type_details": "minimized average",
+    "title": "structure of IIB domain of the mannose transporter of E. coli"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "TRANSFERASE",
+    "text": "Mannose specific PTS system IIAB, IIB domain, IIBMan phosphotransferase enzyme II, B component, Cytoplasm, Membrane, Phosphoprotein, Phosphotransferase system, Sugar transport, Transport, TRANSFERASE"
+  },
+  "rcsb_id": "2JZH"
+}

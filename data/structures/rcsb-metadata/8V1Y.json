@@ -1,0 +1,869 @@
+{
+  "audit_author": [
+    {
+      "name": "Han, Y.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Sreelatha, A.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Gonzalez, A.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Chen, Z.",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nat Commun",
+      "journal_id_ISSN": "2041-1723",
+      "journal_volume": "16",
+      "page_first": "7863",
+      "page_last": "7863",
+      "pdbx_database_id_DOI": "10.1038/s41467-025-63014-z",
+      "pdbx_database_id_PubMed": 40849408,
+      "rcsb_authors": [
+        "Gonzalez, A.",
+        "Pon, A.",
+        "Servage, K.",
+        "Pawlowski, K.",
+        "Han, Y.",
+        "Sreelatha, A."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nat Commun",
+      "title": "A repurposed AMP binding domain reveals mitochondrial protein AMPylation as a regulator of cellular metabolism.",
+      "year": 2025
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "8V1Y",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb8v1y/pdb",
+      "pdbx_database_accession": "pdb_00008v1y"
+    },
+    {
+      "database_code": "D_1000278981",
+      "database_id": "WWPDB"
+    },
+    {
+      "database_code": "EMD-42892",
+      "database_id": "EMDB"
+    }
+  ],
+  "em_3d_fitting": [
+    {
+      "id": "1",
+      "ref_space": "REAL"
+    }
+  ],
+  "em_3d_reconstruction": [
+    {
+      "id": "1",
+      "image_processing_id": "1",
+      "num_particles": 225422,
+      "resolution": 2.7,
+      "resolution_method": "FSC 0.143 CUT-OFF",
+      "symmetry_type": "POINT"
+    }
+  ],
+  "em_ctf_correction": [
+    {
+      "em_image_processing_id": "1",
+      "id": "1",
+      "type": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+    }
+  ],
+  "em_entity_assembly": [
+    {
+      "entity_id_list": [
+        "1",
+        "2"
+      ],
+      "id": "1",
+      "name": "GlnA dimer binding to hinT dimer",
+      "parent_id": 0,
+      "source": "RECOMBINANT",
+      "type": "COMPLEX"
+    }
+  ],
+  "em_experiment": {
+    "aggregation_state": "PARTICLE",
+    "entity_assembly_id": "1",
+    "id": "1",
+    "reconstruction_method": "SINGLE PARTICLE"
+  },
+  "em_image_recording": [
+    {
+      "avg_electron_dose_per_image": 60.0,
+      "film_or_detector_model": "GATAN K3 BIOQUANTUM (6k x 4k)",
+      "id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_imaging": [
+    {
+      "accelerating_voltage": 300,
+      "electron_source": "FIELD EMISSION GUN",
+      "id": "1",
+      "illumination_mode": "FLOOD BEAM",
+      "microscope_model": "FEI TITAN KRIOS",
+      "mode": "BRIGHT FIELD",
+      "nominal_defocus_max": 2200.0,
+      "nominal_defocus_min": 900.0,
+      "nominal_magnification": 105000,
+      "specimen_holder_model": "FEI TITAN KRIOS AUTOGRID HOLDER",
+      "specimen_id": "1"
+    }
+  ],
+  "em_single_particle_entity": [
+    {
+      "id": 1,
+      "image_processing_id": "1",
+      "point_symmetry": "C1"
+    }
+  ],
+  "em_software": [
+    {
+      "category": "PARTICLE SELECTION",
+      "id": "1",
+      "image_processing_id": "1",
+      "name": "Gautomatch",
+      "version": "0.56"
+    },
+    {
+      "category": "IMAGE ACQUISITION",
+      "id": "2",
+      "imaging_id": "1",
+      "name": "SerialEM",
+      "version": "4.0"
+    },
+    {
+      "category": "MASKING",
+      "id": "3"
+    },
+    {
+      "category": "CTF CORRECTION",
+      "id": "4",
+      "image_processing_id": "1",
+      "name": "Gctf"
+    },
+    {
+      "category": "LAYERLINE INDEXING",
+      "id": "5"
+    },
+    {
+      "category": "DIFFRACTION INDEXING",
+      "id": "6"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "7",
+      "name": "UCSF Chimera"
+    },
+    {
+      "category": "MODEL FITTING",
+      "fitting_id": "1",
+      "id": "8",
+      "name": "Coot"
+    },
+    {
+      "category": "OTHER",
+      "id": "9"
+    },
+    {
+      "category": "INITIAL EULER ASSIGNMENT",
+      "id": "10",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "4.0.1"
+    },
+    {
+      "category": "FINAL EULER ASSIGNMENT",
+      "id": "11",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "4.0.1"
+    },
+    {
+      "category": "CLASSIFICATION",
+      "id": "12",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "4.0.1"
+    },
+    {
+      "category": "RECONSTRUCTION",
+      "id": "13",
+      "image_processing_id": "1",
+      "name": "RELION",
+      "version": "4.0.1"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "14",
+      "name": "PHENIX",
+      "version": "1.20.1-4487"
+    },
+    {
+      "category": "MODEL REFINEMENT",
+      "fitting_id": "1",
+      "id": "15",
+      "name": "REFMAC"
+    },
+    {
+      "category": "VOLUME SELECTION",
+      "fitting_id": "1",
+      "id": "16",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SERIES ALIGNMENT",
+      "fitting_id": "1",
+      "id": "17",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "MOLECULAR REPLACEMENT",
+      "fitting_id": "1",
+      "id": "18",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "LATTICE DISTORTION CORRECTION",
+      "fitting_id": "1",
+      "id": "19",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "SYMMETRY DETERMINATION",
+      "fitting_id": "1",
+      "id": "20",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    },
+    {
+      "category": "CRYSTALLOGRAPHY MERGING",
+      "fitting_id": "1",
+      "id": "21",
+      "image_processing_id": "1",
+      "imaging_id": "1"
+    }
+  ],
+  "em_specimen": [
+    {
+      "embedding_applied": "NO",
+      "experiment_id": "1",
+      "id": "1",
+      "shadowing_applied": "NO",
+      "staining_applied": "NO",
+      "vitrification_applied": "YES"
+    }
+  ],
+  "em_vitrification": [
+    {
+      "cryogen_name": "ETHANE",
+      "id": "1",
+      "instrument": "FEI VITROBOT MARK IV",
+      "specimen_id": "1"
+    }
+  ],
+  "entry": {
+    "id": "8V1Y"
+  },
+  "exptl": [
+    {
+      "method": "ELECTRON MICROSCOPY"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "em_admin",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2024-11-27T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2025-12-10T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_CSD",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_volume",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_first",
+      "ordinal": 6,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_last",
+      "ordinal": 7,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_DOI",
+      "ordinal": 8,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 9,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 10,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.year",
+      "ordinal": 11,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_em_admin.last_update",
+      "ordinal": 12,
+      "revision_ordinal": 2
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "United States",
+      "funding_organization": "National Institutes of Health/National Institute of Diabetes and Digestive and Kidney Disease (NIH/NIDDK)",
+      "grant_number": "DK123194",
+      "ordinal": 1
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Cancer Prevention and Research Institute of Texas (CPRIT)",
+      "grant_number": "RR190106",
+      "ordinal": 2
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Welch Foundation",
+      "grant_number": "I-2046-20200401",
+      "ordinal": 3
+    },
+    {
+      "country": "United States",
+      "funding_organization": "Welch Foundation",
+      "grant_number": "I-2046-20230405",
+      "ordinal": 4
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "associated EM volume",
+      "db_id": "EMD-42892",
+      "db_name": "EMDB",
+      "details": "composite map of AMPylated GlnA bound to hinT"
+    },
+    {
+      "content_type": "consensus EM volume",
+      "db_id": "EMD-42895",
+      "db_name": "EMDB"
+    },
+    {
+      "content_type": "focused EM volume",
+      "db_id": "EMD-42894",
+      "db_name": "EMDB"
+    },
+    {
+      "content_type": "other EM volume",
+      "db_id": "EMD-42896",
+      "db_name": "EMDB"
+    },
+    {
+      "content_type": "unspecified",
+      "db_id": "8V22",
+      "db_name": "PDB"
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2023-11-21T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "visualanalysis,mogul,buster-report,molprobity,validation-pack,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2026-03-29T10:30:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_em": [
+    {
+      "Q_score": 0.514,
+      "atom_inclusion_all_atoms": 0.773,
+      "atom_inclusion_backbone": 0.862,
+      "contour_level_primary_map": 0.15,
+      "exp_method": "electron microscopy"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.24,
+      "bonds_RMSZ": 0.09,
+      "clashscore": 5.39,
+      "num_H_reduce": 8719,
+      "num_angles_RMSZ": 12269,
+      "num_bonds_RMSZ": 9066,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 0.0
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2023-11-21T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2024-11-27T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 1,
+    "revision_date": "2025-12-10T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "emdb_ids": [
+      "EMD-42892"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "8V1Y",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "3"
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "pubmed_id": 40849408,
+    "rcsb_id": "8V1Y",
+    "related_emdb_ids": [
+      "EMD-42895",
+      "EMD-42894",
+      "EMD-42896"
+    ]
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 8918,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 1137,
+    "deposited_nonpolymer_entity_instance_count": 2,
+    "deposited_polymer_entity_instance_count": 4,
+    "deposited_polymer_monomer_count": 1196,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 59,
+    "disulfide_bond_count": 0,
+    "entity_count": 3,
+    "experimental_method": "EM",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 2,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 133.11,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "AMP"
+    ],
+    "nonpolymer_entity_count": 1,
+    "nonpolymer_molecular_weight_maximum": 0.35,
+    "nonpolymer_molecular_weight_minimum": 0.35,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 2,
+    "polymer_entity_taxonomy_count": 2,
+    "polymer_molecular_weight_maximum": 52.57,
+    "polymer_molecular_weight_minimum": 13.64,
+    "polymer_monomer_count_maximum": 474,
+    "polymer_monomer_count_minimum": 124,
+    "resolution_combined": [
+      2.7
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "COOT",
+      "GAUTOMATCH",
+      "GCTF",
+      "PHENIX",
+      "REFMAC",
+      "RELION",
+      "SERIALEM",
+      "UCSF CHIMERA"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10
+  },
+  "rcsb_external_references": [
+    {
+      "id": "EMD-42892",
+      "link": "https://www.emdataresource.org/EMD-42892",
+      "type": "EM DATA RESOURCE"
+    }
+  ],
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nat Commun",
+    "journal_id_ISSN": "2041-1723",
+    "journal_volume": "16",
+    "page_first": "7863",
+    "page_last": "7863",
+    "pdbx_database_id_DOI": "10.1038/s41467-025-63014-z",
+    "pdbx_database_id_PubMed": 40849408,
+    "rcsb_ORCID_identifiers": [
+      "0000-0002-6899-2021",
+      "?",
+      "?",
+      "0000-0002-5367-0935",
+      "0000-0002-1207-7756",
+      "0000-0001-9485-0214"
+    ],
+    "rcsb_authors": [
+      "Gonzalez, A.",
+      "Pon, A.",
+      "Servage, K.",
+      "Pawlowski, K.",
+      "Han, Y.",
+      "Sreelatha, A."
+    ],
+    "rcsb_journal_abbrev": "Nat Commun",
+    "title": "A repurposed AMP binding domain reveals mitochondrial protein AMPylation as a regulator of cellular metabolism.",
+    "year": 2025
+  },
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.008,
+      "dev_ideal_target": 0.012,
+      "number": 9116,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_bond_refined_d"
+    },
+    {
+      "dev_ideal": 0.0,
+      "dev_ideal_target": 0.016,
+      "number": 8543,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_bond_other_d"
+    },
+    {
+      "dev_ideal": 1.222,
+      "dev_ideal_target": 1.655,
+      "number": 12347,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_angle_refined_deg"
+    },
+    {
+      "dev_ideal": 0.374,
+      "dev_ideal_target": 1.576,
+      "number": 19693,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_angle_other_deg"
+    },
+    {
+      "dev_ideal": 4.64,
+      "dev_ideal_target": 5.0,
+      "number": 1125,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_dihedral_angle_1_deg"
+    },
+    {
+      "dev_ideal": 3.771,
+      "dev_ideal_target": 5.0,
+      "number": 60,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_dihedral_angle_2_deg"
+    },
+    {
+      "dev_ideal": 13.867,
+      "dev_ideal_target": 10.0,
+      "number": 1516,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_dihedral_angle_3_deg"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_dihedral_angle_4_deg"
+    },
+    {
+      "dev_ideal": 0.062,
+      "dev_ideal_target": 0.2,
+      "number": 1358,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.005,
+      "dev_ideal_target": 0.02,
+      "number": 10729,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_gen_planes_refined"
+    },
+    {
+      "dev_ideal": 0.001,
+      "dev_ideal_target": 0.02,
+      "number": 2055,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_gen_planes_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_nbd_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_nbd_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_nbtor_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_nbtor_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_xyhbond_nbd_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_xyhbond_nbd_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_metal_ion_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_metal_ion_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_symmetry_vdw_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_symmetry_vdw_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_symmetry_hbond_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_symmetry_hbond_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_symmetry_metal_ion_refined"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_symmetry_metal_ion_other"
+    },
+    {
+      "dev_ideal": 13.051,
+      "dev_ideal_target": 6.501,
+      "number": 4536,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_mcbond_it"
+    },
+    {
+      "dev_ideal": 13.051,
+      "dev_ideal_target": 6.501,
+      "number": 4536,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_mcbond_other"
+    },
+    {
+      "dev_ideal": 19.651,
+      "dev_ideal_target": 11.758,
+      "number": 5649,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_mcangle_it"
+    },
+    {
+      "dev_ideal": 19.652,
+      "dev_ideal_target": 11.761,
+      "number": 5650,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_mcangle_other"
+    },
+    {
+      "dev_ideal": 16.779,
+      "dev_ideal_target": 9.074,
+      "number": 4580,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_scbond_it"
+    },
+    {
+      "dev_ideal": 16.777,
+      "dev_ideal_target": 9.076,
+      "number": 4581,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_scbond_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_scangle_it"
+    },
+    {
+      "dev_ideal": 27.982,
+      "dev_ideal_target": 15.412,
+      "number": 6699,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_scangle_other"
+    },
+    {
+      "dev_ideal": 34.207,
+      "dev_ideal_target": 87.77,
+      "number": 36661,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_long_range_B_refined"
+    },
+    {
+      "dev_ideal": 34.206,
+      "dev_ideal_target": 87.78,
+      "number": 36662,
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_long_range_B_other"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_rigid_bond_restr"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_sphericity_free"
+    },
+    {
+      "pdbx_refine_id": "ELECTRON MICROSCOPY",
+      "type": "r_sphericity_bonded"
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Composite map of AMPylated GlnA bound to hinT"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "LIGASE/HYDROLASE",
+    "text": "AMPylation, adenyltransferase, nucleotide binding protein, LIGASE-HYDROLASE complex"
+  },
+  "rcsb_id": "8V1Y"
+}
