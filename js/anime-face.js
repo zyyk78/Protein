@@ -2,13 +2,14 @@
    Also loads the generated KEGG summaries. Browser only; the page gets `window.AnimeFace`. */
 (()=>{
 'use strict';
-const ART_DIR='assets/protein-cards/';
-const COMMON_ART=`${ART_DIR}common.webp`;
-const STRUCT_ART_DIR=`${ART_DIR}structures/`;
-// a picture this much taller than wide is a full-body picture: it is shown whole over a blurred copy of itself (fitShape)
-const TALL_RATIO=1.8;
-const WIDE_RATIO=.6; // wider than 5:3: cropping to the middle can lose the face, so it shows whole too
-const CUT_LIMIT=1.6; // cropping to the box would keep less than 1/1.6 of the picture's height or width
+// Resolve assets against this page, not the domain root. The same files therefore work at
+// http://localhost/ locally and at https://user.github.io/Protein/ on GitHub Pages.
+const STRUCT_ART_DIR=new URL('assets/protein-cards/structures/',document.baseURI).href;
+const STRUCT_THUMB_DIR=new URL('thumbs/',STRUCT_ART_DIR).href;
+const COMMON_ART=new URL('common.webp',STRUCT_ART_DIR).href;
+const ART_DIR=new URL('assets/protein-cards/',document.baseURI).href;
+// Binder and ten-pull previews use half-resolution copies of the same transparent structures.
+// Result cards still upgrade to the untouched 960x1280 originals.
 let artIds=new Set();
 let variants=new Map();
 const summaries=new Map();
@@ -32,52 +33,20 @@ function randomFor(id,salt=0){
 // so no placeholder comes out olive or brown
 function workHue(card){return 185+hash(card.work)%160;}
 function paintPlaceholder(canvas,card){
-  const g=canvas.getContext('2d'),w=canvas.width,h=canvas.height,u=Math.min(h/176,w/336),hue=workHue(card);
+  const g=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
   const tier=Math.max(0,Math.min(4,Number(card.tier)||0));
-  g.save();
-  if(tier===0){
-    // N: a quiet, flat grey-blue ground. No halo, ring, sheen or medallion.
-    g.fillStyle='#414957';g.fillRect(0,0,w,h);
-  }else if(tier===1){
-    // R: one restrained blue field, still without a halo.
-    g.fillStyle='#285b9e';g.fillRect(0,0,w,h);
-  }else{
-    const palettes=[
-      ['#203b78','#315f9e'],
-      ['#5b3510','#b77818'],
-      [`hsl(${hue} 52% 18%)`,`hsl(${(hue+34)%360} 58% 34%)`],
-    ];
-    const [from,to]=palettes[tier-2];
-    const bg=tier===4?g.createLinearGradient(0,0,w,h):g.createRadialGradient(w*.48,h*.4,0,w*.5,h*.48,Math.max(w,h)*.82);
-    if(tier===4){
-      // A temporary loading ground. It is deliberately dark so the transparent structure never
-      // disappears into rainbow stripes; .art-ready hides this canvas as soon as the image is ready.
-      bg.addColorStop(0,'#14112b');bg.addColorStop(.38,'hsl(220 42% 22%)');
-      bg.addColorStop(.72,'#141423');bg.addColorStop(1,'#080912');
-    }else{
-      bg.addColorStop(0,to);bg.addColorStop(1,from);
-    }
-    g.fillStyle=bg;g.fillRect(0,0,w,h);
-    // SR and above get a restrained ring; larger and more chromatic tiers get more atmosphere behind the protein.
-    const cx=w/2,cy=h*.43;
-    for(let i=0;i<tier-1;i++){
-      g.beginPath();g.arc(cx,cy,Math.min(w,h)*(.19+i*.075),0,Math.PI*2);
-      g.strokeStyle=`rgba(255,255,255,${.17-i*.045})`;g.lineWidth=(2.2-i*.45)*u;g.stroke();
-    }
-    if(tier>=3){
-      const r=randomFor(card.id,0xa11ce);
-      for(let i=0;i<(tier===4?72:36);i++){
-        g.globalAlpha=.12+r()*.28;g.fillStyle=i%3?'#ffffff':`hsl(${(hue+i*37)%360} 90% 76%)`;
-        g.beginPath();g.arc(r()*w,r()*h,(.5+r()*1.35)*u,0,Math.PI*2);g.fill();
-      }
-      g.globalAlpha=1;
-    }
-    // Sheen stays behind the structure image; it never recolours the protein itself.
-    g.globalAlpha=tier===4?.2:tier===3?.12:.08;g.fillStyle='#ffffff';
-    for(let x=-h;x<w+h;x+=70*u){g.beginPath();g.moveTo(x,0);g.lineTo(x+26*u,0);g.lineTo(x+26*u-h,h);g.lineTo(x-h,h);g.closePath();g.fill();}
-    g.globalAlpha=1;
-  }
-  g.restore();
+  // One loading field and final field per rarity: a plain colour gradient plus the structure.
+  // Rings, particles, stripes and sheens are intentionally absent from every view.
+  const fields=[
+    ['#9aa3b1','#596476','#323c4d'],
+    ['#4b82dc','#2a56a8','#17346f'],
+    ['#8d62e0','#5631a6','#34206c'],
+    ['#f7d77a','#d39c2d','#956512'],
+    ['#3d3552','#191724','#08080c'],
+  ];
+  const colors=fields[tier],bg=g.createLinearGradient(0,0,w,h);
+  bg.addColorStop(0,colors[0]);bg.addColorStop(.58,colors[1]);bg.addColorStop(1,colors[2]);
+  g.fillStyle=bg;g.fillRect(0,0,w,h);
 }
 // The published site keeps the art on other hosts (js/site-config.js); local dev reads assets/cards.
 const SITE=window.ANIME_SITE||null;
@@ -95,54 +64,52 @@ function sharedVariation(card){
     `--art-flip:${n>>>27&1?-1:1}`,
   ].join(';');
 }
-function urVariation(card){
-  const n=hash(`${card.id}:${card.work}:${card.tier}`);
-  const hue=(n>>>0)%360, hue2=(hue+65+(n>>>9)%95)%360;
-  const hue3=(hue2+52+(n>>>15)%121)%360;
-  const angle=Math.round((n>>>19)%360);
-  return `--ur-hue:${hue};--ur-hue-2:${hue2};--ur-hue-3:${hue3};--ur-angle:${angle}deg;--ur-turn:${((n>>>17)%61-30)}deg;--ur-x:${35+(n>>>23)%31}%;--ur-y:${31+(n>>>29)%26}%`;
+function artSrc(card,thumb){
+  if(hasArt(card.id))return artUrl(card.id);
+  const variant=variants.get(Number(card.id));
+  return variant?`${thumb?STRUCT_THUMB_DIR:STRUCT_ART_DIR}${variant}.webp`:COMMON_ART;
+}
+function artMarkup(card,{thumb=false,lazy=false,fetchPriority=null}={}){
+  const specific=hasArt(card.id),variant=variants.get(Number(card.id)),generic=!specific&&!variant;
+  return `<img class="card-art${generic?' common-art':''}" src="${artSrc(card,thumb)}" crossorigin="anonymous" alt="" decoding="async"${lazy?' loading="lazy"':''}${fetchPriority?` fetchpriority="${fetchPriority}"`:''}${generic?` style="${sharedVariation(card)}"`:''} data-generic="${generic?'true':'false'}" data-thumb="${thumb?'true':'false'}">`;
 }
 // The face of a card inside a box: a painted placeholder, with the card's picture over it when there is one.
 // size is the placeholder's canvas size; lazy waits to fetch the picture until it nears the screen.
-function markup(card,{size=[672,440],lazy=false}={}){
-  const specific=hasArt(card.id);
-  const functionArt=variants.get(Number(card.id));
-  const generic=!specific&&!functionArt;
-  const src=specific?artUrl(card.id):functionArt?`${STRUCT_ART_DIR}${functionArt}.webp`:COMMON_ART;
-  const art=`<img class="card-art${generic?' common-art':''}" src="${src}" crossorigin="anonymous" alt="" decoding="async"${lazy?' loading="lazy"':''}${generic?` style="${sharedVariation(card)}"`:''} data-generic="${generic?'true':'false'}">`;
+// A thumb may carry data-full-src and is upgraded by watchArt once its full card is visible.
+function markup(card,{size=[672,440],lazy=false,thumb=false,fetchPriority=null}={}){
+  const html=artMarkup(card,{thumb,lazy,fetchPriority});
+  const art=thumb?html.replace('<img ',`<img data-full-src="${artSrc(card,false)}" `):html;
   return `<canvas class="card-placeholder" width="${size[0]}" height="${size[1]}" data-card="${card.id}" aria-hidden="true"></canvas>${art}`;
 }
-// The UR poster is U+2192 card art with a live effect layer behind it.
-function urMarkup(card,{size=[480,640],lazy=false}={}){
-  const variant=variants.get(Number(card.id));
-  const src=variant?`${STRUCT_ART_DIR}${variant}.webp`:COMMON_ART;
-  const generic=!variant;
-  return `<div class="ur-card-art" style="${urVariation(card)}"><canvas class="card-placeholder" width="${size[0]}" height="${size[1]}" data-card="${card.id}" aria-hidden="true"></canvas>`+
-    `<img class="card-art${generic?' common-art':''}" src="${src}" crossorigin="anonymous" alt="" decoding="async"${lazy?' loading="lazy"':''}${generic?` style="${sharedVariation(card)}"`:''} data-generic="${generic?'true':'false'}">`+
-    '<span class="ur-art-fx" aria-hidden="true"><i></i><u></u><b></b></span></div>';
+// Kept as an API alias for old callers. UR now uses the exact same face markup as every tier.
+function urMarkup(card,{size=[480,640],lazy=false,thumb=false,fetchPriority=null}={}){
+  return markup(card,{size,lazy,thumb,fetchPriority});
 }
-// Whether a picture is shown whole (over a blurred copy of itself) or cropped to fill its box. A picture much taller
-// or wider than usual is always shown whole; so is one the box's own shape would cut much of away, like a squarish
-// headshot in a card's wide portrait box, which keeps only the eyes when cropped. The box's shape can change after
-// the card is built (it is often not on screen yet), so it is checked again whenever the box resizes.
-function fitShape(box){
-  const img=box.querySelector('img.card-art');
-  if(!img||!img.naturalWidth)return;
-  if(img.dataset.generic==='true')return; // the shared art is transparent and stays contained
-  const ratio=img.naturalHeight/img.naturalWidth,boxRatio=box.clientWidth?box.clientHeight/box.clientWidth:0;
-  const cut=boxRatio?Math.max(ratio/boxRatio,boxRatio/ratio):1;
-  const whole=ratio>TALL_RATIO||ratio<WIDE_RATIO||cut>CUT_LIMIT;
-  if(whole&&!box.querySelector('.card-art-blur')){
-    const backdrop=document.createElement('img');
-    backdrop.className='card-art-blur';backdrop.alt='';backdrop.decoding='async';backdrop.setAttribute('aria-hidden','true');
-    backdrop.src=img.currentSrc||img.src;
-    img.before(backdrop);
-  }
-  box.classList.toggle('art-tall',whole);
+// A visible result card starts on the lightweight copy, then swaps to the original once it
+// has been fetched and decoded. The swap does not wait for the entrance ceremony.
+function upgradeArt(img){
+  const src=img.dataset.fullSrc;
+  if(!src||img.dataset.upgrading==='true')return;
+  img.dataset.upgrading='true';img.removeAttribute('data-full-src');
+  const full=new Image();
+  full.crossOrigin='anonymous';full.decoding='async';
+  const decode=element=>typeof element.decode==='function'?element.decode():Promise.resolve();
+  const settle=()=>decode(img).catch(()=>{}).then(()=>{
+    if(!img.isConnected)return;
+    img.dataset.thumb='false';
+    img.dataset.fullReady='true';
+    // watchArt may already have marked the thumbnail ready. Keep the class in place, but tell
+    // the browser to repaint only after the full-size bitmap is decoded and drawable.
+    img.closest('.portrait,.thumb')?.classList.add('art-ready');
+  });
+  full.onload=()=>{
+    if(!img.isConnected)return;
+    img.src=src;
+    if(img.complete)settle();
+  };
+  full.onerror=()=>{img.dataset.upgrading='false';img.dataset.fullReady='true';};
+  full.src=src;
 }
-const shapeWatch=typeof ResizeObserver==='function'?new ResizeObserver(entries=>{
-  for(const {target} of entries){if(target.isConnected)fitShape(target);else shapeWatch.unobserve(target);}
-}):null;
 function watchArt(img){
   const box=img.closest('.ur-card-art')||img.parentElement;
   let done=false;
@@ -152,7 +119,6 @@ function watchArt(img){
     const decoded=typeof img.decode==='function'?img.decode():Promise.resolve();
     decoded.catch(()=>{}).then(()=>{
       if(!img.isConnected)return;
-      fitShape(box);shapeWatch?.observe(box);
       box.classList.add('art-ready');
     });
   };
@@ -165,7 +131,7 @@ function mount(root,cardOf){
   for(const canvas of root.querySelectorAll('canvas.card-placeholder')){
     const card=cardOf(canvas.dataset.card);
     if(card)paintPlaceholder(canvas,card);
-    const img=(canvas.closest('.ur-card-art')||canvas.parentElement)?.querySelector('img.card-art');
+    const img=canvas.parentElement?.querySelector('img.card-art');
     if(img?.classList.contains('card-art'))watchArt(img);
   }
 }
@@ -181,7 +147,10 @@ function image(id){
 // Generated KEGG summaries, split into 256 shards by id % 256 (two hex digits).
 function summary(id){
   const shard=(Number(id)%256).toString(16).padStart(2,'0');
-  if(!summaries.has(shard))summaries.set(shard,fetch(`data/summary/${shard}.json`).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).catch(error=>{summaries.delete(shard);throw error;}));
+  if(!summaries.has(shard)){
+    const path=new URL(`data/summary/${shard}.json`,document.baseURI).href;
+    summaries.set(shard,fetch(path).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).catch(error=>{summaries.delete(shard);throw error;}));
+  }
   return summaries.get(shard).then(map=>map[id]??'');
 }
 // Kept for API compatibility with the original card renderer.
@@ -190,6 +159,6 @@ const isJapanese=text=>/[ぁ-ゖ]/.test(text)&&!/[的是了们这个她他]/.tes
 window.AnimeFace={
   setArt(ids){artIds=new Set((ids??[]).map(Number));},
   setVariants(map){variants=new Map(Object.entries(map??{}).map(([id,v])=>[Number(id),v]));},
-  hasArt,artUrl,sharedVariation,markup,urMarkup,mount,image,summary,isJapanese,paintPlaceholder,workHue,TALL_RATIO,
+  hasArt,artUrl,sharedVariation,markup,urMarkup,mount,image,upgradeArt,summary,isJapanese,paintPlaceholder,workHue,
 };
 })();

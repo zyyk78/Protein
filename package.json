@@ -11,6 +11,7 @@
     "fetch:variants": "node scripts/fetch-structure-variants.mjs",
     "render:cards": "node scripts/render-protein-cards.mjs",
     "render:common": "node scripts/render-protein-cards.mjs --common-only",
+    "build:thumbs": "node scripts/make-structure-thumbs.mjs",
     "check": "node scripts/check-pool.mjs"
   }
 }

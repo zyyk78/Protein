@@ -15,10 +15,10 @@ import {fileURLToPath} from 'node:url';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const CHROME=process.env.CHROME_BIN||'/usr/bin/google-chrome';
-const PORT=9333;
+const PORT=Number(process.env.SMOKE_CHROME_PORT||9333);
 const PROFILE=path.join(ROOT,'.render',`browser-${process.pid}`);
 const ART=path.join(ROOT,'test-artifacts');
-const BASE='http://127.0.0.1:8787/';
+const BASE=process.env.SMOKE_BASE||'http://127.0.0.1:8787/';
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const assert=(ok,message)=>{if(!ok)throw new Error(message);};
 const clearCeremony=`(()=>{
@@ -32,6 +32,11 @@ const clearCeremony=`(()=>{
   document.getElementById('flash')?.classList.remove('go');
   document.getElementById('levelBlock')?.setAttribute('hidden','');
   document.querySelectorAll('.exp-tag').forEach(node=>node.remove());
+})()`;
+const seedLevel=`(()=>{
+  const key='anime-archive-1',raw=JSON.parse(localStorage.getItem(key)||'{}');
+  raw.level={lv:1,charge:0,carry:0,tints:[]};
+  localStorage.setItem(key,JSON.stringify(raw));
 })()`;
 
 async function json(url,options){
@@ -112,7 +117,10 @@ async function main(){
     });
     const evaluate=async expression=>{
       const result=await send('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});
-      if(result.exceptionDetails)throw new Error(result.exceptionDetails.text||'page exception');
+      if(result.exceptionDetails){
+        const detail=result.exceptionDetails,description=detail.exception?.description||detail.text||'page exception';
+        throw new Error(`${description}${detail.lineNumber!==undefined?` (line ${detail.lineNumber+1}:${detail.columnNumber+1})`:''}`);
+      }
       return result.result.value;
     };
     cdp.on('Runtime.consoleAPICalled',params=>{
@@ -204,6 +212,9 @@ async function main(){
     assert(servedGame.includes('const BINDER_HELP='),'the preview server has no in-page binder help');
     assert(background.body.includes('map01100.webp'),`site background is missing: ${JSON.stringify(background)}`);
     assert(background.viewAfter==='none','home still has a coloured overlay layer');
+    const expectedBase=new URL('assets/map01100.webp',BASE).href;
+    assert(background.body.includes(expectedBase),
+      `home background ignores the deployment base: expected ${expectedBase}, got ${JSON.stringify(background)}`);
 
     await evaluate(`document.getElementById('mapButton').click()`);
     for(let i=0;i<60;i++){
@@ -264,6 +275,7 @@ async function main(){
       cardText:document.getElementById('personCard')?.innerText.slice(0,1000),
       radar:document.querySelector('.radar-label:nth-of-type(4)')?.innerText||document.querySelector('.radar')?.innerText||'',
       art:document.querySelector('#personCard img.card-art')?.getAttribute('src')||'',
+      artThumb:document.querySelector('#personCard img.card-art')?.dataset.thumb||'',
       artLoaded:Boolean(document.querySelector('#personCard img.card-art')?.naturalWidth),
       keys:JSON.parse(localStorage.getItem('anime-archive-1')||'{}').keys?.length??0,
       packs:Object.values(JSON.parse(localStorage.getItem('anime-archive-1')||'{}').packs||{}).reduce((a,b)=>a+b,0)
@@ -273,6 +285,13 @@ async function main(){
     assert(result.keys>=1,'collection did not gain a protein');
     assert(result.cardText.includes('KEGG')&&result.cardText.includes('aa'),'card lacks KEGG annotation');
     assert(result.artLoaded,'card structure/placeholder did not load');
+    const artLoad=await evaluate(`(()=>{
+      const img=document.querySelector('#personCard img.card-art');
+      return {src:img?.getAttribute('src')||'',thumb:img?.dataset.thumb||'',priority:img?.getAttribute('fetchpriority')||''};
+    })()`);
+    assert(artLoad.priority==='high',`result image is not high priority: ${JSON.stringify(artLoad)}`);
+    assert(artLoad.thumb==='false'&&artLoad.src.includes('/structures/')&&!artLoad.src.includes('/thumbs/'),
+      `result image did not finish upgrading to full resolution: ${JSON.stringify(artLoad)}`);
     const share=await evaluate(`(()=>new Promise(resolve=>{
       document.getElementById('shareButton').click();
       const finish=()=>{
@@ -587,12 +606,21 @@ async function main(){
       });
     })()`);
     assert(high.name==='crp'&&high.grade==='UR',`high-rarity card mismatch: ${JSON.stringify(high)}`);
-    assert(high.src.includes('assets/protein-cards/structures/1G6N-3357.webp'),`UR card uses wrong structure poster: ${high.src}`);
-    assert(high.loaded&&high.width===960&&high.height===1280,`UR art did not load: ${JSON.stringify(high)}`);
+    assert(high.src.includes('assets/protein-cards/structures/thumbs/1G6N-3357.webp'),`UR card uses wrong lightweight structure: ${high.src}`);
+    assert(high.loaded&&high.width===480&&high.height===640,`UR lightweight art did not load first: ${JSON.stringify(high)}`);
+    const highUpgrade=await evaluate(`(()=>new Promise(resolve=>{
+      const img=document.querySelector('#personCard img.card-art');
+      let tries=0;
+      const done=()=>resolve({src:img?.getAttribute('src')||'',thumb:img?.dataset.thumb||'',width:img?.naturalWidth||0,height:img?.naturalHeight||0});
+      const poll=()=>{if(img?.dataset.thumb==='false'||++tries>50)done();else setTimeout(poll,100);};
+      poll();
+    }))()`);
+    assert(highUpgrade.thumb==='false'&&highUpgrade.src.includes('/structures/')&&!highUpgrade.src.includes('/thumbs/')&&highUpgrade.width===960&&highUpgrade.height===1280,
+      `UR preview did not upgrade to the full structure: ${JSON.stringify(highUpgrade)}`);
     const highShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
     await fs.writeFile(path.join(ART,'smoke-ur-desktop.png'),Buffer.from(highShot.data,'base64'));
 
-    const urPalettes=[];
+    const urFields=[];
     for(const tc of [
       {id:'4143',name:'groL'},
       {id:'2699',name:'recA'},
@@ -603,75 +631,73 @@ async function main(){
         if(await evaluate(`document.body.dataset.screen==='binder'&&Boolean(document.querySelector('[data-person="${tc.id}"]'))`))break;
         await wait(100);
       }
-      const urCard=await evaluate(`(()=>{
-        document.querySelector('[data-person="${tc.id}"]').click();
-        const img=document.querySelector('#personCard img.card-art');
-        return new Promise(resolve=>{
-        const box=document.querySelector('#personCard .ur-card-art');
-        const canvas=box?.querySelector('.card-placeholder');
-        const fx=document.querySelector('#personCard .ur-art-fx');
-          const done=()=>{
-            const boxRect=box?.getBoundingClientRect();
-            const imgRect=img?.getBoundingClientRect();
-            const margins=boxRect&&imgRect?{
-              left:(imgRect.left-boxRect.left)/boxRect.width,
-              right:(boxRect.right-imgRect.right)/boxRect.width,
-              top:(imgRect.top-boxRect.top)/boxRect.height,
-              bottom:(boxRect.bottom-imgRect.bottom)/boxRect.height
-            }:null;
-            resolve({
-              name:document.getElementById('personName')?.textContent,
-              grade:document.querySelector('.name-grade')?.textContent,
-              src:img?.getAttribute('src')||'',
-              loaded:Boolean(img?.naturalWidth),
-              width:img?.naturalWidth||0,
-              height:img?.naturalHeight||0,
-              ready:box?.classList.contains('art-ready')||false,
-              imageZ:img?getComputedStyle(img).zIndex:'',
-              imageBlend:img?getComputedStyle(img).mixBlendMode:'',
-              canvasZ:canvas?getComputedStyle(canvas).zIndex:'',
-              canvasDisplay:canvas?getComputedStyle(canvas).display:'',
-              canvasOpacity:canvas?getComputedStyle(canvas).opacity:'',
-              canvasVisibility:canvas?getComputedStyle(canvas).visibility:'',
-              fx:Boolean(fx),fxZ:fx?getComputedStyle(fx).zIndex:'',
-              beforeZ:box?getComputedStyle(box,'::before').zIndex:'',
-              afterZ:box?getComputedStyle(box,'::after').zIndex:'',
-              hue:box?.style.getPropertyValue('--ur-hue')||'',
-              hue2:box?.style.getPropertyValue('--ur-hue-2')||'',
-              hue3:box?.style.getPropertyValue('--ur-hue-3')||'',
-              margins
-            });
-          };
-          if(!img)return done();
-          const started=Date.now();
-          const settle=()=>{
-            if((box?.classList.contains('art-ready')||Date.now()-started>3000)&&img.complete&&img.naturalWidth){
-              return requestAnimationFrame(()=>requestAnimationFrame(done));
-            }
-            return setTimeout(settle,50);
-          };
-          if(img.complete&&img.naturalWidth)return settle();
-          img.addEventListener('load',settle,{once:true});
-          img.addEventListener('error',done,{once:true});
-          setTimeout(done,3000);
-        });
-      })()`);
-      assert(urCard.name===tc.name&&urCard.grade==='UR',`UR regression mismatch for ${tc.name}: ${JSON.stringify(urCard)}`);
-      assert(urCard.loaded&&urCard.width===960&&urCard.height===1280,`UR art did not load for ${tc.name}: ${JSON.stringify(urCard)}`);
-      assert(urCard.src.includes(`structures/`)||urCard.src.includes(`/protein-cards/`),`UR card ${tc.name} has no protein artwork: ${urCard.src}`);
-      assert(urCard.ready&&urCard.canvasDisplay==='none',
-        `UR placeholder still covers the protein for ${tc.name}: ${JSON.stringify(urCard)}`);
-      assert(urCard.imageBlend==='normal',`UR protein is recoloured by a blend mode for ${tc.name}: ${JSON.stringify(urCard)}`);
-      assert(urCard.fx&&[urCard.fxZ,urCard.canvasZ,urCard.beforeZ,urCard.afterZ].every(z=>Number(urCard.imageZ)>Number(z)),
-        `UR atmosphere is not fully behind the protein for ${tc.name}: ${JSON.stringify(urCard)}`);
-      assert(urCard.margins&&Object.values(urCard.margins).every(value=>value>=.09),
-        `UR protein does not keep a safe margin for ${tc.name}: ${JSON.stringify(urCard.margins)}`);
-      assert(urCard.hue&&urCard.hue2&&urCard.hue3,`UR palette is incomplete for ${tc.name}: ${JSON.stringify(urCard)}`);
-      urPalettes.push(`${urCard.hue}/${urCard.hue2}/${urCard.hue3}`);
+      const detailSnapshot=`(()=>{
+        const portrait=document.querySelector('#personCard .portrait');
+        const img=portrait?.querySelector('img.card-art');
+        const canvas=portrait?.querySelector('.card-placeholder');
+        return {
+          name:document.getElementById('personName')?.textContent,
+          grade:document.querySelector('.name-grade')?.textContent,
+          src:img?.getAttribute('src')||'',
+          thumb:img?.dataset.thumb||'',
+          loaded:Boolean(img?.naturalWidth),
+          width:img?.naturalWidth||0,
+          height:img?.naturalHeight||0,
+          ready:Boolean(portrait?.classList.contains('art-ready')),
+          fit:img?getComputedStyle(img).objectFit:'',
+          position:img?getComputedStyle(img).objectPosition:'',
+          imageZ:img?getComputedStyle(img).zIndex:'',
+          imageBlend:img?getComputedStyle(img).mixBlendMode:'',
+          canvasDisplay:canvas?getComputedStyle(canvas).display:'',
+          field:portrait?getComputedStyle(portrait).backgroundImage:'',
+          effectCount:portrait?.querySelectorAll('.ur-card-art,.ur-art-fx,.twinkles,.ur-motes,.foil-skin,.binder-pattern,.tc-holo,.tc-glow').length||0,
+          frameEffects:document.querySelectorAll('#personCard .twinkles,#personCard .ur-motes,#personCard .foil-skin').length
+        };
+      })()`;
+      await evaluate(`document.querySelector('[data-person="${tc.id}"]').click()`);
+      let urThumb=null;
+      for(let i=0;i<100;i++){
+        const snapshot=await evaluate(detailSnapshot);
+        if(snapshot.name===tc.name&&snapshot.loaded&&snapshot.width===480&&snapshot.height===640){
+          urThumb=snapshot;
+          break;
+        }
+        await wait(25);
+      }
+      if(!urThumb)throw new Error(`UR light artwork never reached the expected stage for ${tc.name}`);
+      let urFull=null;
+      for(let i=0;i<120;i++){
+        const snapshot=await evaluate(detailSnapshot);
+        if(snapshot.thumb==='false'&&snapshot.loaded&&snapshot.width===960&&snapshot.height===1280){
+          await evaluate(`new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);
+          urFull=await evaluate(detailSnapshot);
+          break;
+        }
+        await wait(25);
+      }
+      if(!urFull)throw new Error(`UR full artwork never reached the expected stage for ${tc.name}`);
+      assert(urFull.name===tc.name&&urFull.grade==='UR',`UR regression mismatch for ${tc.name}: ${JSON.stringify({thumb:urThumb,full:urFull})}`);
+      assert(urThumb.src.includes('/structures/thumbs/')&&urThumb.thumb==='true'&&
+        urThumb.loaded&&urThumb.width===480&&urThumb.height===640,
+        `UR lightweight art did not load first for ${tc.name}: ${JSON.stringify(urThumb)}`);
+      assert(urFull.thumb==='false'&&urFull.src.includes('/structures/')&&
+        !urFull.src.includes('/thumbs/')&&urFull.width===960&&urFull.height===1280,
+        `UR detail did not upgrade to the full structure for ${tc.name}: ${JSON.stringify(urFull)}`);
+      assert(urFull.ready&&urFull.canvasDisplay==='none',
+        `UR placeholder still covers the protein for ${tc.name}: ${JSON.stringify(urFull)}`);
+      assert(urFull.fit==='contain'&&urFull.position==='50% 50%',
+        `UR structure is not contained and centred for ${tc.name}: ${JSON.stringify(urFull)}`);
+      assert(urFull.imageBlend==='normal'&&urFull.imageZ==='5',
+        `UR structure is not foremost for ${tc.name}: ${JSON.stringify(urFull)}`);
+      assert(urFull.effectCount===0&&urFull.frameEffects===0,
+        `UR card still has a decorative layer for ${tc.name}: ${JSON.stringify(urFull)}`);
+      assert(/61,\s*53,\s*82|25,\s*23,\s*36|8,\s*8,\s*12/.test(urFull.field),
+        `UR field is not the shared dark neutral gradient for ${tc.name}: ${JSON.stringify(urFull)}`);
+      urFields.push(urFull.field);
       const urShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
       await fs.writeFile(path.join(ART,`smoke-ur-${tc.name}.png`),Buffer.from(urShot.data,'base64'));
     }
-    assert(new Set(urPalettes).size===urPalettes.length,`UR cards share the same background palette: ${urPalettes.join(' | ')}`);
+    assert(new Set(urFields).size===1,`UR cards do not share the simplified neutral field: ${urFields.join(' | ')}`);
 
     await evaluate(`document.getElementById('resultBack').click()`);
     for(let i=0;i<60;i++){
@@ -698,8 +724,8 @@ async function main(){
       });
     })()`);
     assert(rCard.name==='evgS'&&rCard.grade==='SR',`evgS card mismatch: ${JSON.stringify(rCard)}`);
-    assert(rCard.src.includes('structures/AF-P30855-F1.webp'),`R card is not using its exact AlphaFold model: ${JSON.stringify(rCard)}`);
-    assert(rCard.loaded&&rCard.width===960&&rCard.height===1280,`R card art did not load: ${JSON.stringify(rCard)}`);
+    assert(rCard.src.includes('structures/thumbs/AF-P30855-F1.webp'),`SR card is not using its lightweight AlphaFold model: ${JSON.stringify(rCard)}`);
+    assert(rCard.loaded&&rCard.width===480&&rCard.height===640,`SR card preview did not load: ${JSON.stringify(rCard)}`);
     const rShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
     await fs.writeFile(path.join(ART,'smoke-r-evgS-desktop.png'),Buffer.from(rShot.data,'base64'));
 
@@ -707,6 +733,18 @@ async function main(){
     await wait(600);
     const pageErrors=await evaluate(`window.__smokeErrors||[]`);
     assert(!pageErrors.length,`page errors while loading structures: ${pageErrors.join(' | ')}`);
+    const cachePolicy=await evaluate(`(()=>{
+      const game=document.querySelector('script[src*="js/game.js"]')?.src||'';
+      return {
+        baseURI:document.baseURI,
+        game,
+        art:document.querySelector('#personCard img.card-art')?.src||''
+      };
+    })()`);
+    assert(cachePolicy.baseURI.startsWith(BASE),`the page loaded from the wrong deployment base: ${JSON.stringify(cachePolicy)}`);
+    assert(cachePolicy.game.includes('/js/game.js?v=20261210-10'),`the boot script has no versioned game URL: ${JSON.stringify(cachePolicy)}`);
+    assert(cachePolicy.art.startsWith(new URL('assets/protein-cards/',BASE).href),
+      `card art escaped the deployment subpath: ${JSON.stringify(cachePolicy)}`);
     await evaluate(`document.getElementById('binderButton').click()`);
     for(let i=0;i<60;i++){
       if(await evaluate(`document.body.dataset.screen==='binder'&&Boolean(document.getElementById('tierFilter'))`))break;
@@ -751,8 +789,8 @@ async function main(){
       });
     })()`);
     assert(nCard.present&&nCard.name==='rpsF'&&nCard.grade==='N',`N card mismatch: ${JSON.stringify(nCard)}`);
-    assert(nCard.src.includes('structures/AF-P02358-F1.webp'),`N card is not using its own AlphaFold model: ${JSON.stringify(nCard)}`);
-    assert(nCard.loaded&&nCard.width===960&&nCard.height===1280,`N card art did not load: ${JSON.stringify(nCard)}`);
+    assert(nCard.src.includes('structures/thumbs/AF-P02358-F1.webp'),`N card is not using its own lightweight AlphaFold model: ${JSON.stringify(nCard)}`);
+    assert(nCard.loaded&&nCard.width===480&&nCard.height===640,`N card preview did not load: ${JSON.stringify(nCard)}`);
     assert(!nCard.generic,'N card still uses the shared generic art');
     await wait(700);
     const nShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
@@ -760,7 +798,84 @@ async function main(){
 
     assert(!browserConsole.length,`console errors: ${browserConsole.join(' | ')}`);
     assert(!failedRequests.length,`failed network requests: ${failedRequests.map(item=>item.errorText).join(' | ')}`);
-    console.log(JSON.stringify({home,atlas,mobileAtlas,draw:result,binder,mobile,srStructure:sr,highRarity:high,rStructure:rCard,nStructure:nCard,consoleErrors:browserConsole,failedRequests:failedRequests.length},null,2));
+
+    // Start from a complete fresh save. A first-time player gets a fixed N card, whose
+    // reduced reward is 0.1 EXP: it must survive the return-home animation without
+    // lighting a whole level cell or leaving a queued animation behind.
+    const freshSave=`(()=>{
+      localStorage.setItem('anime-archive-1',JSON.stringify({
+        pool:'eco-kegg-v1',keys:[],favorites:[],pending:null,draws:0,sound:false,
+        guideSeen:true,packs:{'base:1':10},baseLimited:true,chests:0,stardust:0,
+        dupes:{},currentPack:'base:1',market:null,gifted:[],bought:[],shopPicks:[],
+        pastLives:{},nameOverrides:{},freeUsed:[],giftDay:null,trophy:null,
+        level:{lv:1,charge:0,carry:0,tints:[]},parked:{},tenMode:'quick',newsSeen:''
+      }));
+      location.reload();
+    })()`;
+    // The first draw also crosses collection trophies, and trophies grant their own EXP.
+    // Seed every existing trophy as already seen so this assertion measures the card reward only.
+    const isolatedExpSave=`(()=>{
+      const seen={};
+      for(const id of [
+        'open','cards','level','r','sr','ssr','ur','rainbow','places','home','eras','old','now',
+        'roles','elders','century','babies','talents','gifted','genius','peak','hex','body','mind',
+        'joy','fame','looks','luck','kinds','ten','gold','blue','twin','hot','dry','night','dawn',
+        'streak','market','refresh','past','namesake','fav','shares','gifts','ads','stardust',
+        'exchange','total'
+      ])seen[id]=19;
+      localStorage.setItem('anime-archive-1',JSON.stringify({
+        pool:'eco-kegg-v1',keys:[],favorites:[],pending:null,draws:0,sound:false,
+        guideSeen:true,packs:{'base:1':10},baseLimited:true,chests:0,stardust:0,
+        dupes:{},currentPack:'base:1',market:null,gifted:[],bought:[],shopPicks:[],
+        pastLives:{},nameOverrides:{},freeUsed:[],giftDay:null,
+        trophy:{seen,n:{hot:0,dry:0,hotMax:0,dryMax:0},kinds:['base'],day:''},
+        level:{lv:1,charge:0,carry:0,tints:[]},parked:{},tenMode:'quick',newsSeen:''
+      }));
+      location.reload();
+    })()`;
+    await evaluate(isolatedExpSave);
+    for(let i=0;i<120;i++){
+      if(await evaluate(`Boolean(window.ANIME&&document.getElementById('pouch')&&document.body.dataset.screen==='home')`).catch(()=>false))break;
+      await wait(100);
+      if(i===119)throw new Error('fresh-exp page did not finish booting');
+    }
+    await evaluate(`document.getElementById('pouch').click()`);
+    for(let i=0;i<120;i++){
+      if(await evaluate(`document.body.dataset.screen==='result'`))break;
+      await wait(100);
+      if(i===119)throw new Error('fresh-exp draw did not finish');
+    }
+    await evaluate(clearCeremony);
+    await evaluate(`document.getElementById('resultBack').click()`);
+    for(let i=0;i<120;i++){
+      if(await evaluate(`document.body.dataset.screen==='home'`))break;
+      await wait(100);
+    }
+    await wait(1600);
+    const fractionalExp=await evaluate(`(()=>{
+      const level=JSON.parse(localStorage.getItem('anime-archive-1')||'{}').level||{};
+      return {
+        lv:level.lv,
+        carry:level.carry,
+        charge:level.charge,
+        on:document.querySelectorAll('#levelBar i.on').length,
+        cells:document.querySelectorAll('#levelBar i').length
+      };
+    })()`);
+    assert(fractionalExp.lv===1,`the first N card unexpectedly changed level: ${JSON.stringify(fractionalExp)}`);
+    assert(Math.abs(Number(fractionalExp.carry)-.1)<.0001,
+      `the first N card did not credit 0.1 EXP: ${JSON.stringify(fractionalExp)}`);
+    assert(fractionalExp.charge===0&&fractionalExp.on===0,
+      `0.1 EXP incorrectly lit a level cell: ${JSON.stringify(fractionalExp)}`);
+
+    // Leave the isolated browser in a clean state for any follow-up visual run.
+    await evaluate(freshSave);
+    for(let i=0;i<120;i++){
+      if(await evaluate(`Boolean(window.ANIME&&document.getElementById('pouch')&&document.body.dataset.screen==='home')`).catch(()=>false))break;
+      await wait(100);
+    }
+
+    console.log(JSON.stringify({home,atlas,mobileAtlas,draw:result,binder,mobile,srStructure:sr,highRarity:high,rStructure:rCard,nStructure:nCard,fractionalExp,consoleErrors:browserConsole,failedRequests:failedRequests.length},null,2));
   }finally{
     cdp.close();
     child.kill('SIGTERM');

@@ -37,9 +37,11 @@ jobs:
             --include='css/***' \
             --include='js/***' \
             --include='fonts/***' \
+            --exclude='/assets/cards/***' \
+            --exclude='/data/structures/pdb/***' \
+            --exclude='/data/structures/rcsb/***' \
             --include='data/***' \
             --include='assets/***' \
-            --exclude='assets/cards/***' \
             --exclude='*' \
             ./ _site/
           du -sh _site

@@ -1173,7 +1173,7 @@ function migratePool(raw){
 }
 const LEGACY_KINDS=new Set(AnimePool.COUNTRY_KEYS.flatMap(k=>[k,k+'Rare'])); // still count for the 尝鲜 trophy
 function load(){
-  const fresh={pool:ANIME.poolTag,keys:[],favorites:[],pending:null,draws:0,sound:true,guideSeen:false,packs:{'base:1':BASE_START},baseLimited:true,chests:0,stardust:0,dupes:{},currentPack:'base:1',market:null,gifted:[],bought:[],shopPicks:[],pastLives:{},nameOverrides:{},freeUsed:[],giftDay:null,trophy:null,level:{lv:1,charge:0},parked:{},tenMode:'quick',newsSeen:''};
+  const fresh={pool:ANIME.poolTag,keys:[],favorites:[],pending:null,draws:0,sound:true,guideSeen:false,packs:{'base:1':BASE_START},baseLimited:true,chests:0,stardust:0,dupes:{},currentPack:'base:1',market:null,gifted:[],bought:[],shopPicks:[],pastLives:{},nameOverrides:{},freeUsed:[],giftDay:null,trophy:null,level:{lv:1,charge:0,carry:0},parked:{},tenMode:'quick',newsSeen:''};
   try{
     const raw=JSON.parse(localStorage.getItem(STORE));
     if(!raw)return fresh;
@@ -1191,7 +1191,7 @@ function load(){
     const market=rm&&Array.isArray(rm.offers)&&rm.offers.length===6&&rm.offers.every(validPackKey)?{slot:str(rm.slot),offers:rm.offers.slice(),claimed:Array.isArray(rm.claimed)?rm.claimed.filter(i=>Number.isInteger(i)&&i>=0&&i<6):[],works,goldClaimLevel:readGoldClaimLevel(rm),baseAt:Number.isFinite(rm.baseAt)?rm.baseAt:0}:null;
     const rt=raw.trophy,cnt=v=>Number.isSafeInteger(v)&&v>=0?v:0,cmap=(o,max)=>Object.fromEntries(Object.entries(o&&typeof o==='object'?o:{}).filter(([k,v])=>k.length<12&&Number.isSafeInteger(v)&&v>=0&&v<max).slice(0,80));
     const trophy=rt&&typeof rt==='object'?{seen:cmap(rt.seen,20),n:rt.n&&typeof rt.n==='object'?cmap(rt.n,1e9):null,legacy:rt.n?undefined:{market:cnt(rt.market),gifts:cnt(rt.gifts),ads:cnt(rt.ads),streak:cnt(rt.streak)},kinds:Array.isArray(rt.kinds)?rt.kinds.filter(k=>typeof k==='string'&&(!!PACK_KINDS[k]||LEGACY_KINDS.has(k))).slice(0,200):[],day:typeof rt.day==='string'?rt.day.slice(0,12):''}:null;
-    const level=raw.level&&Number.isSafeInteger(raw.level.lv)&&raw.level.lv>=1&&Number.isInteger(raw.level.charge)&&raw.level.charge>=0&&raw.level.charge<10?{lv:raw.level.lv,charge:raw.level.charge,tints:Array.isArray(raw.level.tints)?raw.level.tints.slice(0,raw.level.charge).map(t=>Math.max(0,Math.min(4,t|0))):[]}:{lv:1,charge:0,tints:[]};
+    const level=raw.level&&Number.isSafeInteger(raw.level.lv)&&raw.level.lv>=1&&Number.isInteger(raw.level.charge)&&raw.level.charge>=0&&raw.level.charge<10?{lv:raw.level.lv,charge:raw.level.charge,tints:Array.isArray(raw.level.tints)?raw.level.tints.slice(0,raw.level.charge).map(t=>Math.max(0,Math.min(4,t|0))):[],carry:Number.isFinite(raw.level.carry)?Math.max(0,raw.level.carry):0}:{lv:1,charge:0,tints:[],carry:0};
     const freeUsed=Array.isArray(raw.freeUsed)?raw.freeUsed.filter(k=>typeof k==='string'&&k.length<20).slice(0,20):[];
     const giftDay=raw.giftDay&&typeof raw.giftDay.day==='string'&&Number.isInteger(raw.giftDay.count)?{day:raw.giftDay.day.slice(0,12),count:Math.max(0,raw.giftDay.count)}:null;
     const pastLives=Object.fromEntries(Object.entries(raw.pastLives??{}).filter(([key,name])=>present.has(key)&&typeof name==='string').map(([key,name])=>[key,name.slice(0,20)]));
@@ -1219,8 +1219,11 @@ function storeSave(){
   try{localStorage.setItem(STORE,JSON.stringify(save));storageIssue=false;}
   catch{storageIssue=true;}
 }
-const LEVEL_CELLS=10,LEVEL_CHARGE=[1,2,5,10,50];
-save.level??={lv:1,charge:0};
+// A card grants one tenth of its former experience. `carry` remembers the fractions:
+// ten N cards fill one cell, and one SSR fills a cell immediately.
+const LEVEL_CELLS=10,CHARGE_POINTS=[1,2,5,10,50],EXP_SCALE=10;
+const LEVEL_CHARGE=CHARGE_POINTS.map(points=>points/EXP_SCALE);
+save.level??={lv:1,charge:0,carry:0};
 
 /* ===================== presentation layer: sound, motion, interface ===================== */
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -1957,16 +1960,6 @@ document.addEventListener('keydown',e=>{
   // Escape on a card opened from the ten-pull grid goes back to the grid
   if(e.key==='Escape'&&screen==='result'&&resultSource==='grid'&&ten){e.preventDefault();sfx('nav');showTen();}
 },{capture:true});
-function setupTwinkles(){
-  card.querySelectorAll('.twinkles i').forEach(star=>{
-    const place=()=>{
-      star.style.left=(6+Math.random()*88).toFixed(1)+'%';star.style.top=(4+Math.random()*92).toFixed(1)+'%';
-      star.style.setProperty('--s',(9+Math.random()*13).toFixed(1)+'px');star.style.setProperty('--d',(1.5+Math.random()*1.9).toFixed(2)+'s');
-    };
-    place();star.style.setProperty('--delay',(-Math.random()*3).toFixed(2)+'s');
-    star.addEventListener('animationiteration',place);
-  });
-}
 /* ---------- interface ---------- */
 const safe=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const badge=tier=>tier?`<span class="rarity ${RARITIES[tier].key}">${RARITIES[tier].key}</span>`:'';
@@ -1976,10 +1969,10 @@ function cardGrade({tier,score},key=''){
 }
 const serial=p=>`<span class="serial">${p.anime.keggId||p.anime.proteinId||('b'+String(p.id).padStart(4,'0'))}</span>`; // stable KEGG locus tag
 const GENDER_NAMES={'信号感知与转导':'信号与转导','基因表达调控':'转录调控','膜运输':'膜运输','代谢催化':'催化','膜与细胞结构':'膜与结构','辅助与连接':'辅助'};
-// a card's picture (or placeholder) inside a .portrait or .thumb box
-const cardArt=(p,size,lazy=false)=>p.tier===4&&size[0]>=240
-  ?AnimeFace.urMarkup(p.anime,{size,lazy})
-  :AnimeFace.markup(p.anime,{size,lazy});
+// Every card uses the same structure face: a rarity-coloured field plus the protein image.
+// There are no UR/SR-specific wrappers or effect layers in the DOM.
+const cardArt=(p,size,lazy=false,{thumb=false,fetchPriority=null}={})=>
+  AnimeFace.markup(p.anime,{size,lazy,thumb,fetchPriority});
 const mountArt=root=>AnimeFace.mount(root,id=>ANIME.card(id));
 const views={home:byId('homeView'),map:byId('mapView'),result:byId('resultView'),binder:byId('binderView'),market:byId('marketView'),trophy:byId('trophyView'),grid:byId('gridView')};
 const stage=byId('stage'),pouch=byId('pouch'),card=byId('personCard'),cardStage=byId('cardStage'),dialog=byId('dialog'),packWrap=byId('packWrap');
@@ -2149,13 +2142,10 @@ function fitCardBody(){
       return;
     }
   }
-  // on a very small card the picture may go below the original's height too, so nothing is cut off at the smallest text
-  // a UR picture keeps its 3:4 shape: it gets narrower instead of shorter
-  const ur=card.classList.contains('UR');
-  card.style.removeProperty('--ur-art-w');
-  for(const [height,width] of [[49,92],[43,78],[37,66],[31,56]]){ // the last step: a 3-line UR name on a 320x568 phone
+  // On a very small card the picture may go below the original's height too, so nothing is cut off at the
+  // smallest text. Every tier keeps the same landscape 4:3 field; only normal text scaling remains.
+  for(const height of [49,43,37,31]){
     card.style.setProperty('--portrait-h',height+'cqi');
-    if(ur)card.style.setProperty('--ur-art-w',width+'cqi');
     let low=16,high=25;
     while(high-low>1){
       const step=Math.floor((low+high)/2);
@@ -2175,7 +2165,6 @@ function allTags(){
   if(!viewed)return;
   openDialog('天赋',`<div class="tag-row all-tags">${viewed.tags.map(tagMarkup).join('')}</div>`);
 }
-const UR_MOTES=Array.from({length:16},(_,i)=>{const r=randomFor(77+i,0x51);return `<i class="${r()<.35?'star':''}" style="--x:${(4+r()*92).toFixed(1)}%;--d:${(5+r()*5).toFixed(2)}s;--t:${(-r()*10).toFixed(2)}s;--s:${(.6+r()*.9).toFixed(2)};--h:${Math.floor(r()*360)}deg;--w:${((r()-.5)*24).toFixed(1)}px"></i>`;}).join('');
 const nameOf=p=>p.name;
 // Long names get a smaller size (up to three lines); a name still cut off opens in full on tap. A word joiner keeps "·" on the line before.
 const nameClass=name=>{const n=[...name].length;return n>14?' class="name-xl"':n>8?' class="name-l"':'';};
@@ -2210,7 +2199,7 @@ function renderPerson(p,source,animate=false,gain=0){
   cardStage.className='card-stage '+grade+(reveal?'':' lit');
   card.className=`card rarity-frame ${grade}${reveal?' hold':''}`;
   renderCardStack(source==='home'&&revealTotal>1?revealTotal:0,reveal);
-  card.innerHTML=`<div class="card-body">${[1,2,3].map(z=>`<i class="edge" style="--z:-${z}px"></i>`).join('')}${reveal&&p.tier?'<div class="card-back" aria-hidden="true"></div>':''}<div class="card-inner">${reveal&&p.tier===4?'<div class="foil-skin" aria-hidden="true"><i></i></div>':''}<div class="portrait">${p.tier===3?`<div class="twinkles" aria-hidden="true">${'<i></i>'.repeat(11)}</div>`:''}${p.tier===4?`<div class="ur-motes" aria-hidden="true">${UR_MOTES}</div>`:''}${cardArt(p,p.tier===4?[480,640]:[672,480])}<div class="portrait-meta">${serial(p)}</div>${gain?`<span class="dupe-tag">重复 · +${gain} 氨基酸</span>`:''}</div>
+  card.innerHTML=`<div class="card-body">${[1,2,3].map(z=>`<i class="edge" style="--z:-${z}px"></i>`).join('')}${reveal&&p.tier?'<div class="card-back" aria-hidden="true"></div>':''}<div class="card-inner"><div class="portrait">${cardArt(p,[640,480],false,{thumb:true,fetchPriority:'high'})}<div class="portrait-meta">${serial(p)}</div>${gain?`<span class="dupe-tag">重复 · +${gain} 氨基酸</span>`:''}</div>
     <div class="record"><div class="record-content"><div class="name-row"><span class="rarity name-grade ${grade}">${grade}</span><h2 id="personName" tabindex="-1"${nameClass(nameOf(p))} title="${safe(nameOf(p))}">${safe(nameOf(p)).replaceAll('·','⁠·')}</h2><span class="card-score" aria-label="${p.score} 分">${p.score}</span></div><p class="origin">${first}${second?'<br>'+second:''}</p>
     <dl class="life"><div><dt>知名度</dt><dd>第<strong>${number(a.rank)}</strong>名</dd></div><div><dt>通路内排名</dt><dd><strong>${number(a.workRank)}</strong> / ${number(a.workSize)}</dd></div><div><dt>蛋白长度</dt><dd>${a.length?`<strong>${number(a.length)}</strong> aa`:'未详'}</dd></div></dl>
     ${wish}
@@ -2218,6 +2207,10 @@ function renderPerson(p,source,animate=false,gain=0){
     <div class="tags-heading"><strong>天赋</strong></div>${tags?`<div class="tag-row${shown===2?' two':''}">${tags}</div>`:`<p class="no-rare">无</p>`}</div></div></div></div>`;
   if(reveal&&p.tier)prepareCardBackArt(p.tier);
   mountArt(card);
+  // Binder previews already carry the half-resolution image. Once the full card opens,
+  // upgrade that same <img> to the original file without rebuilding or reordering the face.
+  const detailArt=card.querySelector('.portrait img.card-art');
+  if(detailArt)AnimeFace.upgradeArt(detailArt);
   fillSummary(card,p);
   byId('resultBackLabel').textContent=source==='binder'?'返回图鉴':source==='gift'?'返回':source==='grid'?(ten?.summary?'返回连开结果':'返回十连'):source==='shop'?'返回商店':'返回开包';
   updateAgain(source);
@@ -2226,7 +2219,6 @@ function renderPerson(p,source,animate=false,gain=0){
   favoriteState();counters();show('result');
   fitCardText();
   byId('personName').focus({preventScroll:true});
-  setupTwinkles();
   ctaRow.classList.toggle('waiting',reveal);
   if(reveal)ceremony(p);
   else if(source==='home'&&!revealQueue.length)checkTrophies();
@@ -2615,12 +2607,19 @@ function pagerJump(){
   sfx('tick');renderBinder();mainViewport.scrollTop=0;tabScroll.binder=0;
 }
 // One owned card in the binder grid.
+function binderStyle(p,i){
+  const id=Number(p.id),base=AnimeFace.workHue(p.anime),hue=(base+(id%17)-8+360)%360;
+  const hue2=(hue+46+id%37)%360,hue3=(hue2+54+(id*3)%41)%360;
+  return `--i:${Math.min(i,12)};--binder-hue:${hue};--binder-hue-2:${hue2};--binder-hue-3:${hue3};`+
+    `--binder-angle:${118+id%73}deg;--binder-x:${35+id%31}%;--binder-y:${34+(id*7)%27}%`;
+}
 function binderTile(p,i,favored){
   const key=personKey(p),active=favored.has(key);
   const label=active?'取消收藏':'收藏这个蛋白';
-  return `<article class="binder-card rarity-frame ${RARITIES[p.tier].key}" style="--i:${Math.min(i,12)}">
+  const grade=RARITIES[p.tier].key;
+  return `<article class="binder-card ${grade}" data-grade="${grade}" data-name="${safe(nameOf(p))}" style="${binderStyle(p,i)}">
       <button type="button" class="binder-open" data-person="${key}">
-        <span class="thumb">${cardArt(p,[336,252],true)}</span>
+        <span class="thumb">${cardArt(p,[336,252],true,{thumb:true})}</span>
         <span class="binder-meta"><strong>${safe(nameOf(p))}</strong><small>${safe(p.anime.work)}${p.anime.length?' · '+p.anime.length+' aa':''}</small></span>
       </button>
       <div class="portrait-meta binder-portrait-meta">${serial(p)}${cardGrade(p,key)}</div>${save.dupes[key]?`<span class="dupe-count" aria-label="抽到过 ${save.dupes[key]+1} 次">×${save.dupes[key]+1}</span>`:''}
@@ -2630,8 +2629,8 @@ function binderTile(p,i,favored){
 // A card the player has not met: a silhouette with its rarity, no name (like 指定兑换's SSR and UR).
 function veiledTile(p,i){
   const grade=RARITIES[p.tier].key;
-  return `<article class="binder-card binder-veiled rarity-frame ${grade}" style="--i:${Math.min(i,12)}" aria-label="未收集的 ${grade}">
-      <div class="binder-open"><span class="thumb pick-veiled">${cardArt(p,[336,252],true)}<span class="pv-mark" aria-hidden="true">?</span><span class="rarity ${grade}">${grade}</span></span>
+  return `<article class="binder-card binder-veiled ${grade}" data-grade="${grade}" style="${binderStyle(p,i)}" aria-label="未收集的 ${grade}">
+      <div class="binder-open"><span class="thumb pick-veiled">${cardArt(p,[336,252],true,{thumb:true})}<span class="pv-mark" aria-hidden="true">?</span><span class="rarity ${grade}">${grade}</span></span>
       <span class="binder-meta"><strong>???</strong><small>${safe(p.anime.work)}${p.anime.length?' · '+p.anime.length+' aa':''}</small></span></div>
     </article>`;
 }
@@ -2654,7 +2653,7 @@ function renderWorksList(){
   if(!rows.length){list.innerHTML='<p class="empty">没有找到通路</p>';return;}
   list.innerHTML=rows.slice(worksPage*WORKS_PAGE,(worksPage+1)*WORKS_PAGE).map(({w,info,total,mine},i)=>{
     const n=mine?.owned??0,meta=workMeta(info),p=mine?loadPerson(mine.best):null;
-    const thumb=p?`<span class="work-thumb">${cardArt(p,[120,160],true)}</span>`:'<span class="work-thumb work-thumb-empty" aria-hidden="true">?</span>';
+    const thumb=p?`<span class="work-thumb ${RARITIES[p.tier].key}">${cardArt(p,[120,160],true,{thumb:true})}</span>`:'<span class="work-thumb work-thumb-empty" aria-hidden="true">?</span>';
     return `<button type="button" class="work-row${n?'':' work-row-new'}${n===total?' work-row-done':''}" data-work="${w}" style="--i:${Math.min(i,12)}">${thumb}<span class="wr-main"><b class="wr-title">${safe(info.title)}</b>${meta?`<small class="wr-meta">${safe(meta)}</small>`:''}${workBar(n,total)}</span><span class="wr-count" aria-label="已收集 ${n} / ${total}"><b>${number(n)}</b>/${number(total)}</span></button>`;
   }).join('');
   mountArt(list);
@@ -3028,9 +3027,9 @@ const tenTile=i=>tenCards.children[i];
 function tenTileMarkup(p,i,gain){
   const grade=RARITIES[p.tier].key,name=nameOf(p);
   return `<button type="button" class="ten-card ${grade}${ten.up[i]?' up':' down'}" data-ten="${i}" role="listitem" style="--i:${i}" aria-label="${ten.up[i]?safe(grade+' '+name):'未翻开'}">`+
-    `<span class="tc-flip"><span class="tc-face rarity-frame ${grade}"><span class="tc-art">${cardArt(p,[240,320])}${gain?`<span class="tc-dupe">+${gain} 氨基酸</span>`:''}</span>`+
-    `${p.tier>=3?'<span class="tc-holo" aria-hidden="true"></span>':''}<span class="rarity tc-grade ${grade}">${grade}</span><span class="tc-name">${safe(name)}</span></span>`+
-    `<span class="tc-back" aria-hidden="true"><b>${p.tier>=3?'点击揭晓':''}</b></span></span><span class="tc-glow" aria-hidden="true"></span></button>`;
+    `<span class="tc-flip"><span class="tc-face rarity-frame ${grade}"><span class="tc-art ${grade}">${cardArt(p,[240,320],false,{thumb:true})}${gain?`<span class="tc-dupe">+${gain} 氨基酸</span>`:''}</span>`+
+    `<span class="rarity tc-grade ${grade}">${grade}</span><span class="tc-name">${safe(name)}</span></span>`+
+    `<span class="tc-back" aria-hidden="true"><b>${p.tier>=3?'点击揭晓':''}</b></span></span></button>`;
 }
 function renderTen(){
   // The grid's width comes from its `many` class, and the section's padding from `grid-many`: set both before the tiles
@@ -3119,7 +3118,6 @@ function tenFastIn(){
   ten.phase='flip';tenButtons();tenEnter(22);
   const top=Math.max(0,...ten.cards.filter(p=>p.tier<3).map(p=>p.tier));
   sfx(top>=2?'bloop':'pop',top);
-  ten.cards.forEach((p,i)=>{if(p.tier===2)tenTimer(240,()=>{const t=tenTile(i);t.classList.remove('sr-glow');void t.offsetWidth;t.classList.add('sr-glow');});});
   tenTimer(320,tenFlipNext);
 }
 // 1. the beam: a pillar of light in the best card's colour, motes rising up it
@@ -3182,11 +3180,6 @@ function tenFlip(i,quiet=false){
   tile.setAttribute('aria-label',RARITIES[p.tier].key+' '+nameOf(p));
   if(quiet)return;
   sfx(p.tier>=2?'bloop':'pop',p.tier);
-  if(p.tier===2){ // SR: a ring of violet light
-    tile.classList.remove('sr-glow');void tile.offsetWidth;tile.classList.add('sr-glow');
-    const r=tile.getBoundingClientRect();
-    emit(r.x+r.width/2,r.y+r.height/2,12,{colors:TIER_COLORS[2],spread:TAU,speed:[40,140],life:[.35,.7],size:[1.2,2.6],gravity:-20,drag:2.2,jitter:r.width*.4});
-  }
 }
 // The close-up shared by the SSR and UR shows: the card large in the middle, then it flies back into its tile.
 function tenFeatureIn(p){
@@ -3194,7 +3187,7 @@ function tenFeatureIn(p){
   const box=tenFeature.querySelector('.tf-card');
   box.getAnimations?.().forEach(a=>a.cancel());
   box.className='tf-card rarity-frame '+grade;
-  box.innerHTML=`<div class="tf-art">${cardArt(p,[480,640])}</div><div class="tf-name"><span class="rarity ${grade}">${grade}</span><b>${safe(nameOf(p))}</b></div><small class="tf-work">${safe(p.anime.work)}</small>`;
+  box.innerHTML=`<div class="tf-art ${grade}">${cardArt(p,[480,640],false,{thumb:true})}</div><div class="tf-name"><span class="rarity ${grade}">${grade}</span><b>${safe(nameOf(p))}</b></div><small class="tf-work">${safe(p.anime.work)}</small>`;
   mountArt(box);
   tenFeature.className='ten-feature shade '+grade;void tenFeature.offsetWidth;tenFeature.classList.add('go');
 }
@@ -3800,14 +3793,14 @@ function renderPicker(append=false){
   if(picker.kind==='works'){
     html=page.map(({w,info,counts,top})=>{
       const p=top?loadPerson(top):null,meta=[info.mediaName,info.year].filter(Boolean).join(' · ');
-      return `<div class="pick-work">${p?`<span class="pick-thumb">${cardArt(p,[120,160],true)}</span>`:''}<div class="pw-main"><b class="pw-title">${safe(info.title)}</b><span class="pw-meta">${meta?safe(meta)+' · ':''}<span class="pw-size">共 ${number(info.size)} 张</span></span><span class="pw-tiers">${tierCountsMarkup(counts)}</span></div><button type="button" class="claim pick-buy" data-pick="${w}" data-cost="${E.SHOP.pickWork}" aria-label="${safe(info.title)}，${E.SHOP.pickWork} 氨基酸">${price(E.SHOP.pickWork)}</button></div>`;
+      return `<div class="pick-work">${p?`<span class="pick-thumb ${RARITIES[p.tier].key}">${cardArt(p,[120,160],true,{thumb:true})}</span>`:''}<div class="pw-main"><b class="pw-title">${safe(info.title)}</b><span class="pw-meta">${meta?safe(meta)+' · ':''}<span class="pw-size">共 ${number(info.size)} 张</span></span><span class="pw-tiers">${tierCountsMarkup(counts)}</span></div><button type="button" class="claim pick-buy" data-pick="${w}" data-cost="${E.SHOP.pickWork}" aria-label="${safe(info.title)}，${E.SHOP.pickWork} 氨基酸">${price(E.SHOP.pickWork)}</button></div>`;
     }).join('');
     byId('pickCount').textContent=picker.query?`找到 ${number(rows.length)} 条通路`:'';
   }else{
     html=page.map(({id})=>{
       const p=loadPerson(id),grade=RARITIES[p.tier].key,cost=E.cardPrice(p.tier);
-      if(veiled(p.tier))return `<div class="pick-card rarity-frame ${grade}"><span class="pick-thumb pick-veiled">${cardArt(p,[180,240],true)}<span class="pv-mark" aria-hidden="true">?</span><span class="rarity ${grade}">${grade}</span></span><b class="pc-name">???</b><small class="pc-work" title="${safe(p.anime.work)}">${safe(p.anime.work)}</small><button type="button" class="claim pick-buy" data-buy="${id}" data-cost="${cost}" aria-label="兑换《${safe(p.anime.work)}》的一张 ${grade}，${cost} 氨基酸">${price(cost)}</button></div>`;
-      return `<div class="pick-card rarity-frame ${grade}"><span class="pick-thumb">${cardArt(p,[180,240],true)}<span class="rarity ${grade}">${grade}</span></span><b class="pc-name" title="${safe(p.name)}">${safe(p.name)}</b><small class="pc-work" title="${safe(p.anime.work)}">${safe(p.anime.work)}</small><button type="button" class="claim pick-buy" data-buy="${id}" data-cost="${cost}" aria-label="兑换 ${safe(p.name)}，${cost} 氨基酸">${price(cost)}</button></div>`;
+      if(veiled(p.tier))return `<div class="pick-card rarity-frame ${grade}"><span class="pick-thumb pick-veiled ${grade}">${cardArt(p,[180,240],true,{thumb:true})}<span class="pv-mark" aria-hidden="true">?</span><span class="rarity ${grade}">${grade}</span></span><b class="pc-name">???</b><small class="pc-work" title="${safe(p.anime.work)}">${safe(p.anime.work)}</small><button type="button" class="claim pick-buy" data-buy="${id}" data-cost="${cost}" aria-label="兑换《${safe(p.anime.work)}》的一张 ${grade}，${cost} 氨基酸">${price(cost)}</button></div>`;
+      return `<div class="pick-card rarity-frame ${grade}"><span class="pick-thumb ${grade}">${cardArt(p,[180,240],true,{thumb:true})}<span class="rarity ${grade}">${grade}</span></span><b class="pc-name" title="${safe(p.name)}">${safe(p.name)}</b><small class="pc-work" title="${safe(p.anime.work)}">${safe(p.anime.work)}</small><button type="button" class="claim pick-buy" data-buy="${id}" data-cost="${cost}" aria-label="兑换 ${safe(p.name)}，${cost} 氨基酸">${price(cost)}</button></div>`;
     }).join('');
     byId('pickCount').textContent=rows.length?`${number(rows.length)} 张未拥有`:'';
   }
@@ -4093,17 +4086,12 @@ const GIFT_W=600,GIFT_H=800,MARK={x:228,y:576,cell:12,n:12},GIFT_ART={x:48,y:44,
 function giftPicture(person,code,displayName=nameOf(person),picture=null){
   const c=document.createElement('canvas');c.width=GIFT_W;c.height=GIFT_H;const g=c.getContext('2d');
   const tier=person.tier,F='system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif';
-  const TINT=[['#eef1f6','#c7cfdc','#5d6678'],['#8cc4ff','#2f6fe0','#163f99'],['#d2b0ff','#7a3fe0','#3f1a8f'],['#ffe08a','#f39a1c','#9a4e05'],null][tier];
+  const TINT=[['#9aa3b1','#596476','#323c4d'],['#4b82dc','#2a56a8','#17346f'],['#8d62e0','#5631a6','#34206c'],['#f7d77a','#d39c2d','#956512'],['#3d3552','#191724','#08080c']][tier];
   let bg;
-  if(TINT){bg=g.createLinearGradient(0,0,GIFT_W*.4,GIFT_H);bg.addColorStop(0,TINT[0]);bg.addColorStop(1,TINT[1]);}
-  else{bg=g.createLinearGradient(0,0,GIFT_W,GIFT_H);['#ff4f8b','#ffa02e','#ffe03a','#3ddc97','#38a8ff','#a35cff','#ff4f8b'].forEach((c,i,a)=>bg.addColorStop(i/(a.length-1),c));}
+  bg=g.createLinearGradient(0,0,GIFT_W*.4,GIFT_H);
+  bg.addColorStop(0,TINT[0]);bg.addColorStop(.58,TINT[1]);bg.addColorStop(1,TINT[2]);
   g.fillStyle=bg;g.fillRect(0,0,GIFT_W,GIFT_H);
-  if(tier>0){ // diagonal sheen bands so the rarity reads at a glance
-    g.save();g.globalAlpha=tier===4?.28:.18;g.fillStyle='#ffffff';
-    for(let i=-3;i<8;i++){g.beginPath();const x=i*120;g.moveTo(x,0);g.lineTo(x+46,0);g.lineTo(x+46-260,GIFT_H);g.lineTo(x-260,GIFT_H);g.closePath();g.fill();}
-    g.restore();
-  }
-  const dark=TINT?TINT[2]:'#2a1450',light=tier>0;
+  const dark=TINT[2],light=tier>0;
   g.fillStyle=dark;g.fillRect(0,0,GIFT_W,14);g.fillRect(0,GIFT_H-14,GIFT_W,14);
   // Keep the complete portrait structure visible. The old landscape crop removed most of a 3:4 model.
   const {x:ax,y:ay,w:aw,h:ah}=GIFT_ART;
@@ -4112,9 +4100,6 @@ function giftPicture(person,code,displayName=nameOf(person),picture=null){
    if(picture){
      const w=picture.naturalWidth,h=picture.naturalHeight;
      g.save();g.beginPath();g.rect(ax,ay,aw,ah);g.clip();
-     const cover=Math.max(aw/w,ah/h),coverW=w*cover,coverH=h*cover;
-     g.globalAlpha=.28;g.drawImage(picture,(aw-coverW)/2,(ah-coverH)/2,coverW,coverH);
-     g.globalAlpha=1;g.fillStyle='#090d1b99';g.fillRect(ax,ay,aw,ah);
      const fit=Math.min(aw/w,ah/h),drawW=w*fit,drawH=h*fit;
      g.drawImage(picture,ax+(aw-drawW)/2,ay+(ah-drawH)/2,drawW,drawH);
      g.restore();
@@ -4306,13 +4291,18 @@ function renderLevel(){
 }
 // the save moves at once; the bar on screen catches up when the player is home
 function gainExp(tier){
-  const L=save.level;L.tints??=[];
+  const L=save.level;L.tints??=[];L.carry=Number.isFinite(L.carry)?L.carry:0;
   const up=()=>{L.charge=0;L.lv++;L.tints=[];save.chests=(save.chests??0)+1;}; // every level drops a chest
-  for(let n=LEVEL_CHARGE[tier]??0;n>0;n--){if(L.charge>=LEVEL_CELLS)up();L.charge++;L.tints.push(tier);}
+  L.carry+=(LEVEL_CHARGE[tier]??0);
+  let cells=0;
+  // The small epsilon absorbs binary fractions such as 0.1 * 10.
+  while(L.carry>=1-1e-9){L.carry=Math.max(0,L.carry-1);if(L.charge>=LEVEL_CELLS)up();L.charge++;L.tints.push(tier);cells++;}
   if(L.charge>=LEVEL_CELLS)up();
+  return cells;
 }
-const chargeItem=(tier,from,name)=>({tier,from,label:(name??EXP_NAMES[tier])+' exp+'+LEVEL_CHARGE[tier]});
-function addCharge(tiers){for(const tier of tiers){gainExp(tier);chargeQueue.push(chargeItem(tier,'pack'));}}
+const expLabel=value=>Number.isInteger(value)?String(value):String(Number(value.toFixed(1)));
+const chargeItem=(tier,from,name,cells)=>({tier,from,cells,label:(name??EXP_NAMES[tier])+' exp+'+expLabel(LEVEL_CHARGE[tier])});
+function addCharge(tiers){for(const tier of tiers){const cells=gainExp(tier);chargeQueue.push(chargeItem(tier,'pack',undefined,cells));}}
 function levelUpFx(){
   levelRow.classList.remove('up');void levelRow.offsetWidth;levelRow.classList.add('up');sfx('levelUp');
   const bar=levelBar.getBoundingClientRect(),num=levelNum.getBoundingClientRect(),cx=bar.x+bar.width/2,cy=bar.y+bar.height/2,gold=['#ffe9a6','#f6c84e','#ffffff','#8fe07a','#35b04f'];
@@ -4368,7 +4358,7 @@ function clearTrophyText(){
 function shownFromSave(){
   const L=save.level;let lv=L.lv,charge=L.charge,tints=(L.tints??=[]).slice();
   const pending=[...chargeQueue,...activeChargeItems,...dockCharges,...fastTrophyItems].filter(item=>!item.credited);
-  for(const item of pending.reverse())for(let n=Math.max(0,(LEVEL_CHARGE[item.tier]??0)-(item.filled??0));n>0;n--){if(charge===0){if(lv<=1)break;lv--;charge=LEVEL_CELLS;tints=Array(LEVEL_CELLS).fill(0);}charge--;tints.pop();}
+  for(const item of pending.reverse())for(let n=Math.max(0,(item.cells??0)-(item.filled??0));n>=1;n--){if(charge===0){if(lv<=1)break;lv--;charge=LEVEL_CELLS;tints=Array(LEVEL_CELLS).fill(0);}charge--;tints.pop();}
   levelShown.lv=lv;levelShown.charge=charge;levelShown.tints=tints;
 }
 // Trophy rewards are saved by gainExp once. Their fast visuals never block card exp.
@@ -4379,7 +4369,7 @@ function announceTrophyUpgrade(){
   // A trophy crossed a saved level boundary. Earlier earned card exp may still be in flight:
   // settle those units now as part of the same level, but let their original visuals finish.
   for(const item of [...chargeQueue,...activeChargeItems,...dockCharges,...fastTrophyItems]){
-    item.credited=true;item.filled=LEVEL_CHARGE[item.tier]??0;
+    item.credited=true;item.filled=item.cells??0;
   }
   clearTimeout(levelSoon);levelSoon=null;
   for(const cell of levelBar.children)clearTint(cell);
@@ -4400,8 +4390,8 @@ function flushTrophyExp(){
   if(motion.matches){const before=levelShown.lv;shownFromSave();renderLevel();if(levelShown.lv>before){levelFrom??=before;levelUpFx();levelUpDialog();}return;}
   const now=performance.now(),src=chargeSource('dock');
   for(const item of exp){
-    const units=LEVEL_CHARGE[item.tier]??0,count=Math.min(mobileRender?28:54,18+units*2),shades=EXP_SHADES[item.tier];
-    item.start=now;item.filled=item.credited?units:0;item.arrived=0;
+    const cells=item.cells??0,count=Math.min(mobileRender?28:54,18+cells*2),shades=EXP_SHADES[item.tier];
+    item.start=now;item.filled=item.credited?cells:0;item.arrived=0;
     item.parts=Array.from({length:count},(_,i)=>({sx:src.x+(Math.random()-.5)*src.w*.35,sy:src.y+(Math.random()-.5)*8,leave:CHARGE_T.depart*.5*i/count,bend:(Math.random()-.5)*110,size:(1.8+Math.random()*2.4)*(item.tier>=3?1.2:1),color:shades[Math.floor(Math.random()*shades.length)],star:i%3===0,hist:[],done:false}));
     showTrophyText(item,src);
     fastTrophyItems.push(item);
@@ -4414,7 +4404,7 @@ function flushTrophyExp(){
     }
     const time=performance.now();
     for(const item of fastTrophyItems){
-      const t=(time-item.start)/1000,units=LEVEL_CHARGE[item.tier]??0;
+      const t=(time-item.start)/1000,cells=item.cells??0;
       const cell=levelBar.children[Math.min(LEVEL_CELLS-1,levelShown.charge>=LEVEL_CELLS?0:levelShown.charge)].getBoundingClientRect(),tx=cell.x+cell.width/2,ty=cell.y+cell.height/2;
       for(const p of item.parts){
         if(p.done||t<p.leave)continue;
@@ -4426,7 +4416,7 @@ function flushTrophyExp(){
         for(let h=0;h<p.hist.length-2;h+=2){const f=(h/2+1)/(p.hist.length/2);mote(p.hist[h],p.hist[h+1],size*f*.7,p.color,f*.35,false);}
         mote(x,y,size,p.color,Math.min(1,k*8),p.star);
       }
-      const due=Math.floor(item.arrived/item.parts.length*units+1e-6);
+      const due=Math.floor(item.arrived/item.parts.length*cells+1e-6);
       while(item.filled<due){item.filled++;levelUnit(item.tier);sfx('cell',(levelShown.charge+LEVEL_CELLS-1)%LEVEL_CELLS);}
       item.done=item.arrived>=item.parts.length;
     }
@@ -4450,7 +4440,7 @@ function playCharge(){
   if(save.level.lv>levelShown.lv)blockForLevel(true); // a level-up is coming: hold the player still until its window is closed
   const T=CHARGE_T,streamAt=T.burst+T.gather+T.hold,items=[];activeChargeItems=items;let clock=0;
   const take=()=>{const gap=chargeQueue.length>=3?T.gap*.35:T.gap; // a pile of exp at once (several trophies) streams in quicker
-    while(chargeQueue.length){const item=chargeQueue.shift();items.push({...item,start:Math.max(clock,items.length?items.at(-1).start+gap:0),parts:null,done:false,filled:item.credited?LEVEL_CHARGE[item.tier]:0,arrived:0});}};
+    while(chargeQueue.length){const item=chargeQueue.shift();items.push({...item,start:Math.max(clock,items.length?items.at(-1).start+gap:0),parts:null,done:false,filled:item.credited?item.cells:0,arrived:0});}};
   const finish=()=>{if(epoch!==chargeEpoch)return;for(const item of items)expBubbleGone(item,true);activeChargeItems=[];chargeBusy=false;settle();if(chargeQueue.length)playCharge();else levelUpDialog();};
   take();
   let last=performance.now();
@@ -4464,7 +4454,7 @@ function playCharge(){
     for(const item of items){
       const t=clock-item.start;if(t<0||item.done)continue;
       if(!item.parts){ // born: a burst out of the entry, and its bubble above it
-        const src=chargeSource(item.from),units=LEVEL_CHARGE[item.tier],count=Math.min(54,18+units*2),shades=EXP_SHADES[item.tier];
+        const src=chargeSource(item.from),cells=item.cells??0,count=Math.min(54,18+cells*2),shades=EXP_SHADES[item.tier];
         item.parts=Array.from({length:count},(_,i)=>{const ang=-Math.PI/2+(Math.random()-.5)*2.4;return {sx:src.x+(Math.random()-.5)*src.w*.4,sy:src.y,vx:Math.cos(ang),vy:Math.sin(ang),reach:40+Math.random()*60,
           spin:(Math.random()<.5?-1:1)*(1.2+Math.random()*1.4),phase:Math.random()*TAU,orbit:.75+Math.random()*.55,
           size:(1.8+Math.random()*2.4)*(item.tier>=3?1.2:1),color:shades[Math.floor(Math.random()*shades.length)],star:i%3===0,
@@ -4495,12 +4485,12 @@ function playCharge(){
         mote(x,y,size,p.color,alpha*(.85+.15*Math.sin(clock*10+p.phase)),p.star);
       }
       // the bar fills as the stream lands, one cell per share of the motes
-      const units=LEVEL_CHARGE[item.tier],due=Math.floor(item.arrived/item.count*units+1e-6);
-      while(item.filled<Math.min(units,due)){item.filled++;levelUnit(item.tier);sfx('cell',(levelShown.charge+LEVEL_CELLS-1)%LEVEL_CELLS);
+      const cells=item.cells??0,due=Math.floor(item.arrived/item.count*cells+1e-6);
+      while(item.filled<Math.min(cells,due)){item.filled++;levelUnit(item.tier);sfx('cell',(levelShown.charge+LEVEL_CELLS-1)%LEVEL_CELLS);
         const c=levelBar.children[(levelShown.charge+LEVEL_CELLS-1)%LEVEL_CELLS].getBoundingClientRect();
         emit(c.x+c.width/2,c.y+c.height/2,6,{colors:EXP_SHADES[item.tier],spread:TAU,speed:[40,140],life:[.25,.5],size:[1,2.4],gravity:40,drag:3});}
       if(item.el&&item.parts.every(p=>p.done||p.fx!==undefined))expBubbleGone(item); // the bubble fades once its last mote has left
-      if(item.arrived>=item.count){while(item.filled<units){item.filled++;levelUnit(item.tier);}item.done=true;expBubbleGone(item);}
+      if(item.arrived>=item.count){while(item.filled<cells){item.filled++;levelUnit(item.tier);}item.done=true;expBubbleGone(item);}
     }
     // the bar is full: the level-up and its window come at once, without waiting for the rest of the exp
     if(levelShown.charge>=LEVEL_CELLS&&save.level.lv>levelShown.lv&&!levelSoon)levelSoon=setTimeout(()=>{
@@ -4868,7 +4858,7 @@ function checkTrophies(quiet=false){
     const seen=save.trophy.seen[s.track.id]??0;
     if(s.reached>seen){
       save.trophy.seen[s.track.id]=s.reached;changed=true;
-      if(!quiet){for(let step=seen;step<s.reached;step++){const tier=stepGrade(s.track,step),before=save.level.lv;gainExp(tier);if(save.level.lv>before)trophyUpgradePending=true;dockCharges.push(chargeItem(tier,'dock','奖杯'));}bannerQueue.push({track:s.track,level:s.reached-1});}
+      if(!quiet){for(let step=seen;step<s.reached;step++){const tier=stepGrade(s.track,step),before=save.level.lv,cells=gainExp(tier);if(save.level.lv>before)trophyUpgradePending=true;dockCharges.push(chargeItem(tier,'dock','奖杯',cells));}bannerQueue.push({track:s.track,level:s.reached-1});}
     }
   }
   if(changed){storeSave();nextBanner();flushTrophyExp();}
@@ -5034,7 +5024,11 @@ function showBinderHelp(){
    data/news.json holds the notes, newest first ({id, date, items}). A player who has not seen the newest one gets it
    once on the home screen after loading (a first visit just marks it seen); 说明 opens it any time. */
 let newsNotes=null;
-const newsUrl=()=>'data/news.json'+(window.ANIME_VERSION?`?v=${encodeURIComponent(window.ANIME_VERSION)}`:'');
+const newsUrl=()=>{
+  const url=new URL('data/news.json',document.baseURI);
+  if(window.ANIME_VERSION)url.searchParams.set('v',window.ANIME_VERSION);
+  return url.href;
+};
 const loadNews=()=>newsNotes?Promise.resolve(newsNotes):fetch(newsUrl()).then(r=>r.ok?r.json():{notes:[]}).then(d=>newsNotes=Array.isArray(d?.notes)?d.notes:[]).catch(()=>[]);
 function showNews(back=null){
   loadNews().then(notes=>{
